@@ -177,7 +177,9 @@ Status     : [ ACTIVELY RECRUITING / OPEN TO WORK ]
 |---|---|---|---|
 | **CVE-2025-1889** | 🔥 UNKNOWN | 2025-03-03 | picklescan before 0.0.22 only considers standard pickle file extensions in the s... |
 | **CVE-2024-8309** | 🔥 UNKNOWN | 2024-11-05 | A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-commun... |
-| **DEBIAN-CVE-2026-97845** | 🔥 UNKNOWN |  | ... |
+| **DHI-23dh-exw4-m3zn-esf5** | 🔥 UNKNOWN | 2026-11-24 | The ToASCII and ToUnicode functions incorrectly accept Punycode-encoded labels t... |
+| **DHI-45sl-cfwx-s2ks-6z36** | 🔥 UNKNOWN | 2026-11-24 | When a server is configured to support unencrypted HTTP/2, it reads a few bytes ... |
+| **DHI-lv6t-nzut-y25d-trtb** | 🔥 UNKNOWN | 2026-11-11 | Uncontrolled recursion in .NET allows an unauthorized attacker to deny service o... |
 
 <!-- THREAT_FEED_END -->
 
