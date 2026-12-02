@@ -177,9 +177,9 @@ Status     : [ ACTIVELY RECRUITING / OPEN TO WORK ]
 |---|---|---|---|
 | **CVE-2025-1889** | 🔥 UNKNOWN | 2025-03-03 | picklescan before 0.0.22 only considers standard pickle file extensions in the s... |
 | **CVE-2024-8309** | 🔥 UNKNOWN | 2024-11-05 | A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-commun... |
-| **DEBIAN-CVE-2026-137080** | 🔥 UNKNOWN |  | ... |
-| **DHI-znf5-7etx-ba5v-ajqv** | 🔥 UNKNOWN | 2026-11-12 | ### Summary    When `qs.parse` is called with `comma: true` and `throwOnLimitExc... |
-| **DHI-z7ib-knki-fddt-uyo5** | 🔥 UNKNOWN | 2026-11-20 | In Bouncy Castle for Java before 1.85, Name Constraints bypass via trailing dot ... |
+| **DEBIAN-TEMP-0000000-15F782** | 🔥 UNKNOWN |  | ... |
+| **DEBIAN-CVE-2026-95835** | 🔥 UNKNOWN |  | ... |
+| **DEBIAN-CVE-2026-95832** | 🔥 UNKNOWN |  | ... |
 
 <!-- THREAT_FEED_END -->
 
