@@ -177,9 +177,9 @@ Status     : [ ACTIVELY RECRUITING / OPEN TO WORK ]
 |---|---|---|---|
 | **CVE-2025-1889** | 🔥 UNKNOWN | 2025-03-03 | picklescan before 0.0.22 only considers standard pickle file extensions in the s... |
 | **CVE-2024-8309** | 🔥 UNKNOWN | 2024-11-05 | A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-commun... |
-| **DEBIAN-TEMP-0000000-15F782** | 🔥 UNKNOWN |  | ... |
-| **DEBIAN-CVE-2026-95835** | 🔥 UNKNOWN |  | ... |
-| **DEBIAN-CVE-2026-95832** | 🔥 UNKNOWN |  | ... |
+| **CVE-2026-137198** | 🔥 HIGH | 2026-12-04 | ### Impact  On Windows, when `cross-spawn` runs a command through `cmd.exe`, it ... |
+| **CVE-2026-142610** | 🔥 HIGH | 2026-12-04 | ### Impact  The `multiple_of` validation rule, and the `gt`, `gte`, `lt` and `lt... |
+| **CVE-2026-142595** | 🔥 MODERATE | 2026-12-04 | ### Summary  Mongoose's `sanitizeFilter` option is meant to block query selector... |
 
 <!-- THREAT_FEED_END -->
 
