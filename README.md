@@ -177,6 +177,9 @@ Status     : [ ACTIVELY RECRUITING / OPEN TO WORK ]
 |---|---|---|---|
 | **CVE-2025-1889** | 🔥 UNKNOWN | 2025-03-03 | picklescan before 0.0.22 only considers standard pickle file extensions in the s... |
 | **CVE-2024-8309** | 🔥 UNKNOWN | 2024-11-05 | A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-commun... |
+| **GHSA-gq2c-q5xr-rfpv** | 🔥 UNKNOWN | 2026-11-18 |  --- _-= Per source details. Do not edit below this line.=-_  ## Source: ghsa-ma... |
+| **DHI-cv7n-555m-q6l2-35fz** | 🔥 UNKNOWN | 2026-11-30 | Capstone is a disassembly framework. In 6.0.0-Alpha9 and earlier, Capstone's arc... |
+| **DHI-im3d-mc7t-yyuy-j6lv** | 🔥 UNKNOWN | 2026-11-10 | Werkzeug is a comprehensive WSGI web application library. Prior to 3.1.9, the sa... |
 
 <!-- THREAT_FEED_END -->
 
