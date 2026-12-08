@@ -177,9 +177,8 @@ Status     : [ ACTIVELY RECRUITING / OPEN TO WORK ]
 |---|---|---|---|
 | **CVE-2025-1889** | 🔥 UNKNOWN | 2025-03-03 | picklescan before 0.0.22 only considers standard pickle file extensions in the s... |
 | **CVE-2024-8309** | 🔥 UNKNOWN | 2024-11-05 | A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-commun... |
-| **CVE-2026-145862** | 🔥 LOW | 2026-12-07 | A vulnerability was identified in Edimax BR-6288ACL 1.12. Impacted is an unknown... |
-| **CVE-2026-145863** | 🔥 MODERATE | 2026-12-07 | A security flaw has been discovered in itsourcecode Restaurant Management System... |
-| **CVE-2026-145861** | 🔥 HIGH | 2026-12-07 | A vulnerability was determined in Edimax BR-6288ACL 1.12. This issue affects som... |
+| **MAL-2026-21157** | 🔥 UNKNOWN | 2026-12-05 | This package is a repackaged copy of pyparsing that installs under the pyparsing... |
+| **MAL-2026-21154** | 🔥 UNKNOWN | 2026-12-04 | This package is a repackaged copy of pyparsing that installs under the pyparsing... |
 
 <!-- THREAT_FEED_END -->
 
