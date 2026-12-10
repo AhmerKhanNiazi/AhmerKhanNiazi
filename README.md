@@ -43,8 +43,7 @@
   <a href="#intelligence-hub">Intel Hub</a> ·
   <a href="#core-capabilities">Capabilities</a> ·
   <a href="#tech-stack">Stack</a> ·
-  <a href="#system-analytics">Analytics</a> ·
-  <a href="#theme-preview">Theme</a>
+  <a href="#system-analytics">Analytics</a>
 </p>
 
 <div align="center">
@@ -268,36 +267,6 @@
     <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/quote.svg" width="100%" alt="Daily Engineering Quote" />
   </picture>
 </div>
-
-<br/>
-
-<h3 id="theme-preview" align="center">Theme Mode</h3>
-
-<details>
-<summary><b>Theme Mode: Auto (Light / Dark) — Preview Both Themes</b></summary>
-
-<p align="center">
-  This profile automatically adapts to your GitHub appearance setting (<a href="https://github.com/settings/appearance">Switch GitHub Light / Dark Mode ↗</a>) or lets you toggle themes directly in the <a href="https://ahmerkhanniazi.github.io/AhmerKhanNiazi/">Interactive Portfolio</a>.
-</p>
-
-<table align="center" width="100%">
-  <tr>
-    <th width="50%">Dark Theme</th>
-    <th width="50%">Light Theme</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/header.svg" width="100%" alt="Dark Header Preview" /><br/><br/>
-      <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/stats.svg" width="100%" alt="Dark Stats Preview" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/header-light.svg" width="100%" alt="Light Header Preview" /><br/><br/>
-      <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/stats-light.svg" width="100%" alt="Light Stats Preview" />
-    </td>
-  </tr>
-</table>
-
-</details>
 
 <br/>
 
