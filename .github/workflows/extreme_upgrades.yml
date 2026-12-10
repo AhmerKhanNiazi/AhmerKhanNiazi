@@ -59,4 +59,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Auto-update Profile Feeds (Threats, News, Repos & SVGs)"
-          file_pattern: 'README.md assets/stats.svg assets/activity_matrix.svg assets/quote.svg docs/data/github_data.json docs/data/threats.json docs/data/infosec_news.json'
+          file_pattern: 'README.md assets/stats.svg assets/stats-light.svg assets/activity_matrix.svg assets/activity_matrix-light.svg assets/quote.svg assets/quote-light.svg docs/data/github_data.json docs/data/threats.json docs/data/infosec_news.json'

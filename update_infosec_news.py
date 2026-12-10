@@ -150,8 +150,8 @@ def render_news_markdown(articles: list[dict[str, str]], sources: list[str], syn
     lines.append("")
     lines.append(
         '<p align="center">'
-        f"<code>📰 Sources: {html.escape(sources_label)}</code> · "
-        f"<code>🕒 Synced {sync_date} (PKT)</code>"
+        f"<code>Sources: {html.escape(sources_label)}</code> · "
+        f"<code>Synced {sync_date} (PKT)</code>"
         "</p>"
     )
     return "\n".join(lines)

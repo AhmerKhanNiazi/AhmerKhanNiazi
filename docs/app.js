@@ -6,6 +6,13 @@
   const THREATS_URL = "./data/threats.json";
   const NEWS_URL = "./data/infosec_news.json";
   const API_BASE = "https://api.github.com";
+  const PREFS_KEY = "akn_mono_theme_v1";
+
+  const THEMES = ["light", "dark"];
+  const THEME_LABELS = {
+    light: "Light",
+    dark: "Dark"
+  };
 
   const STACK_DATA = {
     languages: [
@@ -22,17 +29,39 @@
     ]
   };
 
-  const LANG_COLORS = [
-    "#00ff41", "#22d3ee", "#a3e635", "#34d399",
-    "#facc15", "#f97316", "#c084fc", "#94a3b8"
+  const CHART_TOKENS = [
+    "var(--chart-1)",
+    "var(--chart-2)",
+    "var(--chart-3)",
+    "var(--chart-4)",
+    "var(--chart-5)"
   ];
 
   const TERMINAL_COMMANDS = [
     "help", "whoami", "skills", "arsenal", "projects", "ls",
     "inspect", "activity", "threats", "news", "hash",
-    "b64", "hex", "jwt", "cidr", "social",
-    "contact", "status", "matrix", "crt", "clear"
+    "b64", "hex", "jwt", "cidr", "theme",
+    "social", "contact", "status", "clear"
   ];
+
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function loadSavedTheme() {
+    try {
+      const saved = window.localStorage.getItem(PREFS_KEY);
+      return THEMES.includes(saved) ? saved : "light";
+    } catch {
+      return "light";
+    }
+  }
+
+  function saveTheme(theme) {
+    try {
+      window.localStorage.setItem(PREFS_KEY, theme);
+    } catch {
+      // Ignore storage failures in restricted contexts
+    }
+  }
 
   const state = {
     data: null,
@@ -42,19 +71,29 @@
     searchQuery: "",
     sortBy: "stars",
     activeStackTab: "languages",
+    activeIntelTab: "activity",
+    activeLabTab: "hash",
     history: [],
     historyIndex: -1,
-    matrixEnabled: !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-    crtEnabled: true,
-    matrixRaf: null
+    theme: loadSavedTheme(),
+    paletteItems: [],
+    paletteIndex: 0,
+    lastFocusedEl: null
   };
 
   const el = {
+    scrollProgress: document.getElementById("scroll-progress"),
     pktClock: document.getElementById("pkt-clock"),
     navToggle: document.getElementById("nav-toggle"),
     hudLinks: document.getElementById("hud-links"),
-    toggleMatrix: document.getElementById("toggle-matrix"),
-    toggleCrt: document.getElementById("toggle-crt"),
+    openCmdPalette: document.getElementById("open-cmd-palette"),
+    toggleThemeBtn: document.getElementById("toggle-theme-btn"),
+    cmdPalette: document.getElementById("cmd-palette"),
+    closeCmdPalette: document.getElementById("close-cmd-palette"),
+    cmdPaletteInput: document.getElementById("cmd-palette-input"),
+    cmdPaletteList: document.getElementById("cmd-palette-list"),
+    backToTop: document.getElementById("back-to-top"),
+    toastRegion: document.getElementById("toast-region"),
     statRepos: document.getElementById("stat-repos"),
     statStars: document.getElementById("stat-stars"),
     statForks: document.getElementById("stat-forks"),
@@ -64,12 +103,17 @@
     terminalForm: document.getElementById("terminal-form"),
     terminalInput: document.getElementById("terminal-input"),
     termSyncBadge: document.getElementById("term-sync-badge"),
+    termClearBtn: document.getElementById("term-clear-btn"),
     repoSearch: document.getElementById("repo-search"),
     repoSort: document.getElementById("repo-sort"),
     liveSyncBtn: document.getElementById("live-sync-btn"),
     languageFilters: document.getElementById("language-filters"),
+    repoCount: document.getElementById("repo-count"),
     syncStatus: document.getElementById("sync-status"),
     repoGrid: document.getElementById("repo-grid"),
+    countActivity: document.getElementById("count-activity"),
+    countThreats: document.getElementById("count-threats"),
+    countNews: document.getElementById("count-news"),
     activityTimeline: document.getElementById("activity-timeline"),
     threatsMeta: document.getElementById("threats-meta"),
     threatsList: document.getElementById("threats-list"),
@@ -100,6 +144,7 @@
     langBar: document.getElementById("lang-bar"),
     langLegend: document.getElementById("lang-legend"),
     stackContent: document.getElementById("stack-content"),
+    printResumeBtn: document.getElementById("print-resume-btn"),
     copyPortfolioBtn: document.getElementById("copy-portfolio-url"),
     modal: document.getElementById("repo-modal"),
     modalClose: document.getElementById("modal-close"),
@@ -111,8 +156,7 @@
     modalCloneCmd: document.getElementById("modal-clone-cmd"),
     modalCopyClone: document.getElementById("modal-copy-clone"),
     modalGithubLink: document.getElementById("modal-github-link"),
-    modalHomepageLink: document.getElementById("modal-homepage-link"),
-    matrixCanvas: document.getElementById("matrix-canvas")
+    modalHomepageLink: document.getElementById("modal-homepage-link")
   };
 
   function escapeHtml(value) {
@@ -122,6 +166,17 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
+  }
+
+  function showToast(message) {
+    if (!el.toastRegion || !message) return;
+    const item = document.createElement("div");
+    item.className = "toast-msg";
+    item.textContent = message;
+    el.toastRegion.appendChild(item);
+    window.setTimeout(() => {
+      item.remove();
+    }, 2500);
   }
 
   function formatPktDate(isoString) {
@@ -156,77 +211,50 @@
     }
   }
 
-  /* Matrix Rain Background */
-  function initMatrixRain() {
-    const canvas = el.matrixCanvas;
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
+  function applyTheme(persist = true) {
+    document.documentElement.setAttribute("data-theme", state.theme);
 
-    const chars = "01アイウエオカキクケコサシスセソABCDEFGHIJKLMNOPQRSTUVWXYZ#$%&*";
-    const fontSize = 14;
-    let drops = [];
-
-    function resize() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-      const columns = Math.max(1, Math.floor(canvas.width / fontSize));
-      drops = Array.from({ length: columns }, () => Math.floor(Math.random() * -30));
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      metaTheme.setAttribute("content", state.theme === "dark" ? "#000000" : "#ffffff");
     }
 
-    function draw() {
-      if (!state.matrixEnabled) {
-        state.matrixRaf = null;
-        return;
-      }
-      ctx.fillStyle = "rgba(0, 0, 0, 0.08)";
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-      ctx.fillStyle = "#00ff41";
-      ctx.font = `${fontSize}px JetBrains Mono, monospace`;
-
-      for (let i = 0; i < drops.length; i += 1) {
-        const text = chars[Math.floor(Math.random() * chars.length)];
-        const x = i * fontSize;
-        const y = drops[i] * fontSize;
-        ctx.fillText(text, x, y);
-
-        if (y > canvas.height && Math.random() > 0.975) {
-          drops[i] = 0;
-        }
-        drops[i] += 1;
-      }
-      state.matrixRaf = window.requestAnimationFrame(draw);
+    if (el.toggleThemeBtn) {
+      el.toggleThemeBtn.textContent = state.theme === "dark" ? "☀ Light" : "☾ Dark";
+      el.toggleThemeBtn.setAttribute(
+        "aria-label",
+        state.theme === "dark" ? "Switch to Light theme" : "Switch to Dark theme"
+      );
     }
 
-    resize();
-    window.addEventListener("resize", resize);
-    if (state.matrixEnabled) {
-      state.matrixRaf = window.requestAnimationFrame(draw);
-    }
-
-    state.startMatrixLoop = () => {
-      if (!state.matrixRaf && state.matrixEnabled) {
-        state.matrixRaf = window.requestAnimationFrame(draw);
-      }
-    };
+    if (persist) saveTheme(state.theme);
   }
 
-  function applyVisualToggles() {
-    document.body.classList.toggle("matrix-off", !state.matrixEnabled);
-    document.body.classList.toggle("crt-enabled", state.crtEnabled);
+  /* Tab Controllers */
+  function activateIntelTab(targetName) {
+    state.activeIntelTab = targetName;
+    document.querySelectorAll(".intel-tab[data-intel-tab]").forEach((tab) => {
+      const active = tab.getAttribute("data-intel-tab") === targetName;
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+    ["activity", "threats", "news"].forEach((name) => {
+      const pane = document.getElementById(`intel-${name}`);
+      if (pane) pane.hidden = name !== targetName;
+    });
+  }
 
-    if (el.toggleMatrix) {
-      el.toggleMatrix.classList.toggle("active", state.matrixEnabled);
-      el.toggleMatrix.setAttribute("aria-pressed", String(state.matrixEnabled));
-    }
-    if (el.toggleCrt) {
-      el.toggleCrt.classList.toggle("active", state.crtEnabled);
-      el.toggleCrt.setAttribute("aria-pressed", String(state.crtEnabled));
-    }
-    if (state.matrixEnabled && typeof state.startMatrixLoop === "function") {
-      state.startMatrixLoop();
-    }
+  function activateLabTab(targetName) {
+    state.activeLabTab = targetName;
+    document.querySelectorAll(".lab-tab[data-lab-tab]").forEach((tab) => {
+      const active = tab.getAttribute("data-lab-tab") === targetName;
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+    ["hash", "encoder", "jwt", "cidr"].forEach((name) => {
+      const pane = document.getElementById(`lab-${name}`);
+      if (pane) pane.hidden = name !== targetName;
+    });
   }
 
   /* Data Normalization & Fetching */
@@ -273,30 +301,24 @@
       if (!publicNames.has(fullName)) continue;
       const repoObj = repoMap.get(fullName);
       const date = formatPktDate(ev.created_at);
-      let icon = "⚡";
       let action = ev.type;
       let detail = ev.type;
 
       if (ev.type === "PushEvent") {
         const commits = ev.payload?.size || ev.payload?.commits?.length || 1;
-        icon = "🚀";
         action = "Push";
         detail = `Pushed ${commits} ${commits === 1 ? "commit" : "commits"}`;
       } else if (ev.type === "CreateEvent") {
-        icon = "✨";
         action = "Create";
         detail = `Created ${ev.payload?.ref_type || "resource"}`;
       } else if (ev.type === "WatchEvent") {
-        icon = "⭐";
         action = "Starred";
         detail = "Starred repository";
       } else if (ev.type === "ReleaseEvent") {
-        icon = "🏷️";
         action = "Release";
         detail = `Published release ${ev.payload?.release?.tag_name || ""}`.trim();
       } else if (ev.type === "PullRequestEvent") {
-        icon = "🔀";
-        action = "Pull Request";
+        action = "PR";
         detail = `${ev.payload?.action || "Updated"} PR`;
       }
 
@@ -306,7 +328,6 @@
 
       activity.push({
         date,
-        icon,
         action,
         repo_name: repoObj.name,
         repo_url: repoObj.html_url,
@@ -323,7 +344,6 @@
         if (seen.has(repo.name)) continue;
         activity.push({
           date: formatPktDate(repo.pushed_at || repo.updated_at),
-          icon: "🛠️",
           action: "Updated",
           repo_name: repo.name,
           repo_url: repo.html_url,
@@ -391,7 +411,7 @@
         applyData(live, `Live GitHub API synced (${live.generated_date})`);
       } catch (err) {
         el.syncStatus.textContent = err.message || "Unable to load repositories.";
-        el.repoGrid.innerHTML = `<div class="empty-state">Unable to load repository telemetry right now. Use Live Sync or check network access.</div>`;
+        el.repoGrid.innerHTML = `<div class="empty-state">Unable to load repository telemetry right now. Use Sync or check network access.</div>`;
       }
     }
   }
@@ -469,10 +489,31 @@
     return filtered;
   }
 
+  function resetRepoFilters() {
+    state.activeLang = "ALL";
+    state.searchQuery = "";
+    if (el.repoSearch) el.repoSearch.value = "";
+    renderLanguagePills();
+    renderRepos();
+  }
+
   function renderRepos() {
+    const total = (state.data?.repos || []).length;
     const repos = getFilteredRepos();
+
+    if (el.repoCount) {
+      el.repoCount.textContent = repos.length === total
+        ? `${total} repositories`
+        : `Showing ${repos.length} of ${total}`;
+    }
+
     if (!repos.length) {
-      el.repoGrid.innerHTML = `<div class="empty-state">No public repositories match your current filter.</div>`;
+      el.repoGrid.innerHTML = `
+        <div class="surface-card empty-state">
+          <div>No public repositories match your current filter.</div>
+          <button type="button" class="hud-btn empty-reset-btn" data-reset-filter="true">Reset Filter</button>
+        </div>
+      `;
       return;
     }
 
@@ -482,20 +523,21 @@
       const desc = escapeHtml(repo.description || "Active public repository.");
       const updated = escapeHtml(formatPktDate(repo.pushed_at || repo.updated_at));
       return `
-        <article class="glass-panel repo-card corner-brackets" tabindex="0" role="button" data-repo="${name}" aria-label="Inspect ${name}">
+        <article class="surface-card repo-card" tabindex="0" role="button" data-repo="${name}" aria-label="Inspect ${name}">
           <div>
             <div class="repo-card-head">
-              <h3 class="repo-name">📂 ${name}</h3>
+              <h3 class="repo-name">${name}</h3>
               <span class="repo-lang">${lang}</span>
             </div>
             <p class="repo-desc">${desc}</p>
           </div>
           <div class="repo-footer">
             <div class="repo-metrics">
-              <span>⭐ ${Number(repo.stargazers_count || 0)}</span>
-              <span>🍴 ${Number(repo.forks_count || 0)}</span>
+              <span>★ ${Number(repo.stargazers_count || 0)}</span>
+              <span>⑂ ${Number(repo.forks_count || 0)}</span>
+              <span>${updated}</span>
             </div>
-            <span>🕒 ${updated}</span>
+            <span class="repo-inspect-hint">Inspect ↗</span>
           </div>
         </article>
       `;
@@ -504,20 +546,21 @@
 
   function renderActivity() {
     const list = state.data?.recent_activity || [];
+    if (el.countActivity) el.countActivity.textContent = String(list.length);
     if (!list.length) {
-      el.activityTimeline.innerHTML = `<li class="activity-item"><span>📡</span><div class="activity-main">No recent public activity available.</div><span class="activity-date">--</span></li>`;
+      el.activityTimeline.innerHTML = `<li class="activity-item"><span class="activity-badge">INFO</span><div class="activity-main">No recent public activity available.</div><span class="activity-date">--</span></li>`;
       return;
     }
 
     el.activityTimeline.innerHTML = list.map((item) => {
-      const icon = escapeHtml(item.icon || "⚡");
-      const detail = escapeHtml(item.detail || item.action || "Activity");
+      const action = escapeHtml(item.action || "Event");
+      const detail = escapeHtml(item.detail || action);
       const repoName = escapeHtml(item.repo_name || "");
       const repoUrl = escapeHtml(item.repo_url || "#");
       const date = escapeHtml(item.date || "");
       return `
         <li class="activity-item">
-          <span class="activity-icon" aria-hidden="true">${icon}</span>
+          <span class="activity-badge">${action}</span>
           <div class="activity-main">
             ${detail} in <a href="${repoUrl}" target="_blank" rel="noopener noreferrer"><strong>${repoName}</strong></a>
           </div>
@@ -541,13 +584,13 @@
 
     el.langBar.innerHTML = entries.map(([lang, count], idx) => {
       const pct = ((count / total) * 100).toFixed(2);
-      const color = LANG_COLORS[idx % LANG_COLORS.length];
+      const color = CHART_TOKENS[idx % CHART_TOKENS.length];
       return `<div class="lang-segment" style="width:${pct}%;background:${color};" title="${escapeHtml(lang)}: ${pct}%"></div>`;
     }).join("");
 
     el.langLegend.innerHTML = entries.map(([lang, count], idx) => {
       const pct = Math.round((count / total) * 100);
-      const color = LANG_COLORS[idx % LANG_COLORS.length];
+      const color = CHART_TOKENS[idx % CHART_TOKENS.length];
       return `
         <span class="legend-item">
           <span class="legend-swatch" style="background:${color};"></span>
@@ -567,6 +610,7 @@
   function renderThreats(payload) {
     if (!el.threatsList || !el.threatsMeta) return;
     const list = payload?.threats || [];
+    if (el.countThreats) el.countThreats.textContent = String(list.length);
     if (!list.length) {
       el.threatsMeta.textContent = "Threat intel snapshot unavailable.";
       el.threatsList.innerHTML = `<div class="empty-state">No CISA KEV entries loaded.</div>`;
@@ -577,8 +621,8 @@
     el.threatsList.innerHTML = list.map((item) => {
       const cve = escapeHtml(item.cve_id || "");
       const url = escapeHtml(item.nvd_url || `https://nvd.nist.gov/vuln/detail/${cve}`);
-      const status = escapeHtml(item.status || "🔥 EXPLOITED");
       const isRansomware = String(item.ransomware || "").toLowerCase() === "known";
+      const statusLabel = isRansomware ? "RANSOMWARE" : "EXPLOITED";
       const vendor = escapeHtml(item.vendor_product || "Unknown Vendor");
       const dateAdded = escapeHtml(item.date_added || "--");
       const summary = escapeHtml(item.summary || "");
@@ -587,7 +631,7 @@
           <div class="threat-head">
             <div class="threat-id-group">
               <a class="threat-cve" href="${url}" target="_blank" rel="noopener noreferrer">${cve} ↗</a>
-              <span class="threat-badge ${isRansomware ? "ransomware" : ""}">${status}</span>
+              <span class="threat-badge ${isRansomware ? "ransomware" : ""}">${statusLabel}</span>
             </div>
             <span class="activity-date">Added ${dateAdded}</span>
           </div>
@@ -601,6 +645,7 @@
   function renderNews(payload) {
     if (!el.newsList || !el.newsMeta) return;
     const articles = payload?.articles || [];
+    if (el.countNews) el.countNews.textContent = String(articles.length);
     if (!articles.length) {
       el.newsMeta.textContent = "InfoSec briefings snapshot unavailable.";
       el.newsList.innerHTML = `<div class="empty-state">No InfoSec briefings loaded.</div>`;
@@ -857,21 +902,29 @@
     }
   }
 
-  /* Modal Dossier */
+  /* Modals & Focus Restoration */
+  function restoreFocus() {
+    if (state.lastFocusedEl && typeof state.lastFocusedEl.focus === "function") {
+      state.lastFocusedEl.focus();
+    }
+    state.lastFocusedEl = null;
+  }
+
   function openRepoModal(repoName) {
     const repo = (state.data?.repos || []).find(
       (r) => r.name.toLowerCase() === String(repoName).toLowerCase()
     );
     if (!repo) return;
 
+    state.lastFocusedEl = document.activeElement;
     el.modalLang.textContent = `REPOSITORY DOSSIER // ${(repo.language || "CODE").toUpperCase()}`;
     el.modalTitle.textContent = repo.name;
     el.modalDesc.textContent = repo.description || "Active public repository.";
 
     el.modalStats.innerHTML = [
-      `<span>⭐ ${repo.stargazers_count} Stars</span>`,
-      `<span>🍴 ${repo.forks_count} Forks</span>`,
-      `<span>🕒 Pushed ${escapeHtml(formatPktDate(repo.pushed_at || repo.updated_at))}</span>`
+      `<span>★ ${repo.stargazers_count} Stars</span>`,
+      `<span>⑂ ${repo.forks_count} Forks</span>`,
+      `<span>Pushed ${escapeHtml(formatPktDate(repo.pushed_at || repo.updated_at))}</span>`
     ].join("");
 
     const topics = Array.isArray(repo.topics) ? repo.topics : [];
@@ -894,7 +947,101 @@
   }
 
   function closeRepoModal() {
+    if (!el.modal || el.modal.hidden) return;
     el.modal.hidden = true;
+    restoreFocus();
+  }
+
+  /* Command Palette (Ctrl+K / Cmd+K) */
+  function getPaletteCatalog() {
+    const items = [
+      { title: "Overview & Terminal", kind: "Section", run: () => document.getElementById("hero")?.scrollIntoView() },
+      { title: "Projects Showcase", kind: "Section", run: () => document.getElementById("projects")?.scrollIntoView() },
+      { title: "Intel Hub — GitHub Activity", kind: "Intel", run: () => { activateIntelTab("activity"); document.getElementById("intel-hub")?.scrollIntoView(); } },
+      { title: "Intel Hub — CISA KEV Threats", kind: "Intel", run: () => { activateIntelTab("threats"); document.getElementById("intel-hub")?.scrollIntoView(); } },
+      { title: "Intel Hub — InfoSec Briefings", kind: "Intel", run: () => { activateIntelTab("news"); document.getElementById("intel-hub")?.scrollIntoView(); } },
+      { title: "Cyber Lab — Hash Generator", kind: "Lab", run: () => { activateLabTab("hash"); document.getElementById("cyber-lab")?.scrollIntoView(); } },
+      { title: "Cyber Lab — Encoder / Decoder", kind: "Lab", run: () => { activateLabTab("encoder"); document.getElementById("cyber-lab")?.scrollIntoView(); } },
+      { title: "Cyber Lab — JWT Inspector", kind: "Lab", run: () => { activateLabTab("jwt"); document.getElementById("cyber-lab")?.scrollIntoView(); } },
+      { title: "Cyber Lab — CIDR Calculator", kind: "Lab", run: () => { activateLabTab("cidr"); document.getElementById("cyber-lab")?.scrollIntoView(); } },
+      { title: "Capabilities & Profile", kind: "Section", run: () => document.getElementById("profile-section")?.scrollIntoView() },
+      { title: "Print / Save Portfolio as PDF", kind: "Action", run: () => window.print() },
+      {
+        title: "Switch to Light Theme",
+        kind: "Theme",
+        run: () => {
+          state.theme = "light";
+          applyTheme();
+          showToast("Theme: Light");
+        }
+      },
+      {
+        title: "Switch to Dark Theme",
+        kind: "Theme",
+        run: () => {
+          state.theme = "dark";
+          applyTheme();
+          showToast("Theme: Dark");
+        }
+      }
+    ];
+
+    (state.data?.repos || []).forEach((r) => {
+      items.push({
+        title: `Inspect Repo: ${r.name}`,
+        kind: r.language || "Repo",
+        run: () => openRepoModal(r.name)
+      });
+    });
+
+    return items;
+  }
+
+  function renderPaletteResults(query = "") {
+    if (!el.cmdPaletteList) return;
+    const q = query.trim().toLowerCase();
+    const all = getPaletteCatalog();
+    state.paletteItems = q
+      ? all.filter((item) => `${item.title} ${item.kind}`.toLowerCase().includes(q)).slice(0, 14)
+      : all.slice(0, 14);
+    state.paletteIndex = 0;
+
+    if (!state.paletteItems.length) {
+      el.cmdPaletteList.innerHTML = `<li class="empty-state">No matching commands or repositories.</li>`;
+      return;
+    }
+
+    el.cmdPaletteList.innerHTML = state.paletteItems.map((item, idx) => `
+      <li>
+        <button type="button" class="palette-item ${idx === 0 ? "selected" : ""}" data-palette-idx="${idx}" role="option" aria-selected="${idx === 0}">
+          <span class="palette-item-title">${escapeHtml(item.title)}</span>
+          <span class="palette-item-kind">${escapeHtml(item.kind)}</span>
+        </button>
+      </li>
+    `).join("");
+  }
+
+  function openCommandPalette() {
+    if (!el.cmdPalette) return;
+    state.lastFocusedEl = document.activeElement;
+    el.cmdPalette.hidden = false;
+    el.cmdPaletteInput.value = "";
+    renderPaletteResults("");
+    el.cmdPaletteInput.focus();
+  }
+
+  function closeCommandPalette(shouldRestore = true) {
+    if (!el.cmdPalette || el.cmdPalette.hidden) return;
+    el.cmdPalette.hidden = true;
+    if (shouldRestore) restoreFocus();
+  }
+
+  function runSelectedPaletteItem(index) {
+    const item = state.paletteItems[index];
+    if (!item) return;
+    const opensModal = item.title.startsWith("Inspect Repo:");
+    closeCommandPalette(!opensModal);
+    item.run();
   }
 
   /* Interactive Terminal */
@@ -908,13 +1055,12 @@
 
   function runBootSequence() {
     const lines = [
-      { text: "root@ahmer-khan:~$ ./initialize_kernel.sh --interactive", cls: "cmd" },
-      { text: "[ ✓ ] Mounting Cyber Portfolio & Live GitHub Telemetry...", cls: "muted" },
-      { text: "[ ✓ ] Identity: Ahmer Khan Niazi | Karachi, PK | IQRA University", cls: "" },
-      { text: "Type 'help' to see available commands, or click a quick chip below.", cls: "warn" }
+      { text: "ahmer:~$ ./init.sh", cls: "cmd" },
+      { text: "[OK] Portfolio, Intel Hub & Security Lab ready.", cls: "muted" },
+      { text: "[OK] Type 'help' | Press Ctrl+K to jump | Press / to search repos.", cls: "" }
     ];
     lines.forEach((line, idx) => {
-      window.setTimeout(() => appendTermLine(line.text, line.cls), idx * 140);
+      window.setTimeout(() => appendTermLine(line.text, line.cls), prefersReducedMotion ? 0 : idx * 90);
     });
   }
 
@@ -924,7 +1070,7 @@
 
     state.history.unshift(input);
     state.historyIndex = -1;
-    appendTermLine(`root@ahmer:~$ ${input}`, "cmd");
+    appendTermLine(`ahmer:~$ ${input}`, "cmd");
 
     const [cmd, ...args] = input.split(/\s+/);
     const lower = cmd.toLowerCase();
@@ -934,39 +1080,39 @@
       case "help":
         appendTermLine("Available commands:");
         appendTermLine("  whoami          -> Operator dossier & mission");
-        appendTermLine("  arsenal         -> Core offensive/defensive & cloud capabilities");
+        appendTermLine("  arsenal         -> Core systems & security capabilities");
         appendTermLine("  projects / ls   -> List live public repositories");
         appendTermLine("  inspect <repo>  -> Open repository dossier modal");
         appendTermLine("  activity        -> Show recent public GitHub activity");
         appendTermLine("  threats         -> Latest CISA KEV exploited CVEs");
-        appendTermLine("  news            -> Latest InfoSec & Red-Team briefings");
+        appendTermLine("  news            -> Latest InfoSec briefings");
         appendTermLine("  hash <text>     -> Compute SHA-256 / SHA-512 digests");
         appendTermLine("  b64 <enc|dec>   -> Base64 encode or decode text");
         appendTermLine("  hex <enc|dec>   -> Hex encode or decode text");
         appendTermLine("  jwt <token>     -> Decode JWT header & payload");
         appendTermLine("  cidr <ip/mask>  -> Calculate IPv4 subnet range");
+        appendTermLine("  theme <mode>    -> Switch theme (light | dark)");
         appendTermLine("  skills          -> Print languages, cloud & RE toolkit");
         appendTermLine("  status          -> Live profile & repository telemetry");
         appendTermLine("  social / contact-> Links for GitHub, LinkedIn, Instagram");
-        appendTermLine("  matrix / crt    -> Toggle Matrix rain or CRT scanline overlay");
         appendTermLine("  clear           -> Clear terminal output");
         break;
 
       case "whoami":
         appendTermLine("Name       : Ahmer Khan Niazi");
-        appendTermLine("Role       : Apex Kernel Engineer · Cloud-Native Architect · Red Team Operator");
+        appendTermLine("Role       : Kernel Engineer · Cloud-Native Architect · Security Researcher");
         appendTermLine("University : IQRA University (Cyber Security)");
         appendTermLine("Location   : Karachi, Pakistan (PKT / UTC+5)");
-        appendTermLine("Status     : Actively Recruiting / Open To Work");
+        appendTermLine("Status     : Open To Work");
         break;
 
       case "arsenal":
-        appendTermLine("[01] Anti-Cheat Bypass Engine (EAC, BattlEye, Hypervisor EL2/Ring-1)");
+        appendTermLine("[01] Anti-Cheat & Hypervisor Research (EAC, BattlEye, EL2/Ring-1)");
         appendTermLine("[02] Kernel Engineering (NTOSKRNL, KMDF/WDM, KPP, UEFI/SMM)");
         appendTermLine("[03] Hardware DMA & Firmware (FPGA Raptor/Screamer PCIe Leech)");
         appendTermLine("[04] Reverse Engineering (IDA Pro, Ghidra, AFL++, Angr/Z3)");
-        appendTermLine("[05] Serverless Cloud Architect (AWS Lambda, Terraform, Docker)");
-        appendTermLine("[06] Stealth & Dynamic Tracing (Frida, eBPF kprobes/uprobes/XDP)");
+        appendTermLine("[05] Serverless Cloud Architecture (AWS Lambda, Terraform, Docker)");
+        appendTermLine("[06] Dynamic Instrumentation (Frida, eBPF kprobes/uprobes/XDP)");
         break;
 
       case "projects":
@@ -977,7 +1123,7 @@
           break;
         }
         repos.slice(0, 10).forEach((r) => {
-          appendTermLine(`  📂 ${r.name} [${r.language || "Code"}] ⭐${r.stargazers_count}`);
+          appendTermLine(`  ${r.name} [${r.language || "Code"}] ★ ${r.stargazers_count}`);
         });
         appendTermLine("Tip: run 'inspect <repo-name>' to open its full dossier.", "muted");
         break;
@@ -1007,7 +1153,7 @@
           break;
         }
         act.forEach((a) => {
-          appendTermLine(`  [${a.date}] ${a.icon} ${a.detail} -> ${a.repo_name}`);
+          appendTermLine(`  [${a.date}] ${a.detail} -> ${a.repo_name}`);
         });
         break;
       }
@@ -1019,7 +1165,7 @@
           break;
         }
         list.forEach((t) => {
-          appendTermLine(`  [${t.date_added}] ${t.cve_id} (${t.status}) — ${t.vendor_product}`);
+          appendTermLine(`  [${t.date_added}] ${t.cve_id} — ${t.vendor_product}`);
         });
         break;
       }
@@ -1103,6 +1249,19 @@
         break;
       }
 
+      case "theme": {
+        const next = argStr.toLowerCase();
+        if (!THEMES.includes(next)) {
+          appendTermLine("Usage: theme <light|dark>", "warn");
+          break;
+        }
+        state.theme = next;
+        applyTheme();
+        appendTermLine(`Theme switched to ${THEME_LABELS[next]}.`);
+        showToast(`Theme: ${THEME_LABELS[next]}`);
+        break;
+      }
+
       case "skills":
         appendTermLine(`Languages : ${STACK_DATA.languages.join(", ")}`);
         appendTermLine(`Cloud     : ${STACK_DATA.cloud.join(", ")}`);
@@ -1115,6 +1274,7 @@
         appendTermLine(`Total Stars  : ${s.total_stars ?? "--"}`);
         appendTermLine(`Total Forks  : ${s.total_forks ?? "--"}`);
         appendTermLine(`Followers    : ${state.data?.profile?.followers ?? "--"}`);
+        appendTermLine(`Theme        : ${THEME_LABELS[state.theme]}`);
         appendTermLine(`Last Sync    : ${state.data?.generated_date ?? "--"} (PKT)`);
         break;
       }
@@ -1126,18 +1286,6 @@
         appendTermLine("Instagram : https://instagram.com/igahmerkhan");
         break;
 
-      case "matrix":
-        state.matrixEnabled = !state.matrixEnabled;
-        applyVisualToggles();
-        appendTermLine(`Matrix rain ${state.matrixEnabled ? "ENABLED" : "DISABLED"}.`);
-        break;
-
-      case "crt":
-        state.crtEnabled = !state.crtEnabled;
-        applyVisualToggles();
-        appendTermLine(`CRT scanlines ${state.crtEnabled ? "ENABLED" : "DISABLED"}.`);
-        break;
-
       case "clear":
         el.terminalOutput.innerHTML = "";
         break;
@@ -1145,6 +1293,45 @@
       default:
         appendTermLine(`bash: ${cmd}: command not found. Type 'help'.`, "warn");
     }
+  }
+
+  /* Scroll Progress, Scroll-Spy & Subtle Section Reveal */
+  function initNavigationObservers() {
+    window.addEventListener("scroll", () => {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+      if (el.scrollProgress) el.scrollProgress.style.width = `${pct.toFixed(1)}%`;
+      if (el.backToTop) el.backToTop.hidden = scrollTop < 420;
+    }, { passive: true });
+
+    const revealEls = Array.from(document.querySelectorAll(".reveal"));
+    if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+      revealEls.forEach((node) => node.classList.add("is-visible"));
+    } else {
+      const revealObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          obs.unobserve(entry.target);
+        });
+      }, { threshold: 0.08 });
+      revealEls.forEach((node) => revealObserver.observe(node));
+    }
+
+    if (!("IntersectionObserver" in window)) return;
+    const navLinks = Array.from(el.hudLinks?.querySelectorAll("a") || []);
+    const spyObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.getAttribute("id");
+        navLinks.forEach((link) => {
+          link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
+        });
+      });
+    }, { rootMargin: "-25% 0px -60% 0px" });
+
+    document.querySelectorAll(".section-anchor[id]").forEach((sec) => spyObserver.observe(sec));
   }
 
   /* Event Bindings */
@@ -1161,20 +1348,89 @@
       });
     });
 
-    el.toggleMatrix?.addEventListener("click", () => {
-      state.matrixEnabled = !state.matrixEnabled;
-      applyVisualToggles();
+    el.toggleThemeBtn?.addEventListener("click", () => {
+      state.theme = state.theme === "light" ? "dark" : "light";
+      applyTheme();
+      showToast(`Theme: ${THEME_LABELS[state.theme]}`);
     });
 
-    el.toggleCrt?.addEventListener("click", () => {
-      state.crtEnabled = !state.crtEnabled;
-      applyVisualToggles();
+    /* Command Palette */
+    el.openCmdPalette?.addEventListener("click", openCommandPalette);
+    document.querySelectorAll("[data-open-palette]").forEach((btn) => {
+      btn.addEventListener("click", openCommandPalette);
+    });
+    el.closeCmdPalette?.addEventListener("click", () => closeCommandPalette(true));
+    el.cmdPalette?.addEventListener("click", (e) => {
+      if (e.target === el.cmdPalette) closeCommandPalette(true);
     });
 
+    el.cmdPaletteInput?.addEventListener("input", (e) => {
+      renderPaletteResults(e.target.value || "");
+    });
+
+    el.cmdPaletteInput?.addEventListener("keydown", (e) => {
+      if (!state.paletteItems.length) return;
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        state.paletteIndex = (state.paletteIndex + 1) % state.paletteItems.length;
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        state.paletteIndex = (state.paletteIndex - 1 + state.paletteItems.length) % state.paletteItems.length;
+      } else if (e.key === "Enter") {
+        e.preventDefault();
+        runSelectedPaletteItem(state.paletteIndex);
+        return;
+      } else {
+        return;
+      }
+      el.cmdPaletteList.querySelectorAll(".palette-item").forEach((itemEl, idx) => {
+        const selected = idx === state.paletteIndex;
+        itemEl.classList.toggle("selected", selected);
+        itemEl.setAttribute("aria-selected", String(selected));
+        if (selected) itemEl.scrollIntoView({ block: "nearest" });
+      });
+    });
+
+    el.cmdPaletteList?.addEventListener("click", (e) => {
+      const btn = e.target.closest(".palette-item[data-palette-idx]");
+      if (!btn) return;
+      runSelectedPaletteItem(Number(btn.getAttribute("data-palette-idx")));
+    });
+
+    /* Global Keyboard Shortcuts */
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        if (el.cmdPalette?.hidden) openCommandPalette();
+        else closeCommandPalette(true);
+        return;
+      }
+      if (e.key === "Escape") {
+        if (el.cmdPalette && !el.cmdPalette.hidden) closeCommandPalette(true);
+        else if (el.modal && !el.modal.hidden) closeRepoModal();
+        return;
+      }
+      if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        const tag = (document.activeElement?.tagName || "").toLowerCase();
+        if (tag === "input" || tag === "textarea" || tag === "select") return;
+        if (el.cmdPalette?.hidden && el.modal?.hidden) {
+          e.preventDefault();
+          document.getElementById("projects")?.scrollIntoView();
+          el.repoSearch?.focus();
+        }
+      }
+    });
+
+    /* Terminal */
     el.terminalForm?.addEventListener("submit", (e) => {
       e.preventDefault();
       handleTerminalCommand(el.terminalInput.value);
       el.terminalInput.value = "";
+    });
+
+    el.termClearBtn?.addEventListener("click", () => {
+      if (el.terminalOutput) el.terminalOutput.innerHTML = "";
+      el.terminalInput?.focus();
     });
 
     el.terminalInput?.addEventListener("keydown", (e) => {
@@ -1209,6 +1465,7 @@
       });
     });
 
+    /* Repo Controls */
     el.repoSearch?.addEventListener("input", (e) => {
       state.searchQuery = e.target.value || "";
       renderRepos();
@@ -1229,19 +1486,25 @@
 
     el.liveSyncBtn?.addEventListener("click", async () => {
       el.liveSyncBtn.disabled = true;
-      el.liveSyncBtn.textContent = "⟳ Syncing...";
+      el.liveSyncBtn.textContent = "Syncing...";
       try {
         const live = await fetchLiveFromGitHub();
         applyData(live, `Live GitHub API synced (${live.generated_date} PKT)`);
+        showToast("Live GitHub telemetry synced");
       } catch (err) {
         el.syncStatus.textContent = err.message || "Live sync failed.";
+        showToast(err.message || "Live sync failed");
       } finally {
         el.liveSyncBtn.disabled = false;
-        el.liveSyncBtn.textContent = "⟳ Live Sync";
+        el.liveSyncBtn.textContent = "Sync";
       }
     });
 
     el.repoGrid?.addEventListener("click", (e) => {
+      if (e.target.closest("[data-reset-filter]")) {
+        resetRepoFilters();
+        return;
+      }
       const card = e.target.closest("[data-repo]");
       if (!card) return;
       openRepoModal(card.getAttribute("data-repo"));
@@ -1255,6 +1518,23 @@
       openRepoModal(card.getAttribute("data-repo"));
     });
 
+    /* Intel Hub Tabs */
+    const intelTabs = Array.from(document.querySelectorAll(".intel-tab[data-intel-tab]"));
+    intelTabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => activateIntelTab(tab.getAttribute("data-intel-tab")));
+      tab.addEventListener("keydown", (e) => {
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        e.preventDefault();
+        const nextIdx = e.key === "ArrowRight"
+          ? (idx + 1) % intelTabs.length
+          : (idx - 1 + intelTabs.length) % intelTabs.length;
+        const nextTab = intelTabs[nextIdx];
+        activateIntelTab(nextTab.getAttribute("data-intel-tab"));
+        nextTab.focus();
+      });
+    });
+
+    /* Stack Tabs */
     document.querySelectorAll(".stack-tab[data-tab]").forEach((tab) => {
       tab.addEventListener("click", () => {
         document.querySelectorAll(".stack-tab[data-tab]").forEach((t) => {
@@ -1268,15 +1548,10 @@
       });
     });
 
+    /* Modal, Print & Copy */
     el.modalClose?.addEventListener("click", closeRepoModal);
     el.modal?.addEventListener("click", (e) => {
       if (e.target === el.modal) closeRepoModal();
-    });
-
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && el.modal && !el.modal.hidden) {
-        closeRepoModal();
-      }
     });
 
     el.modalCopyClone?.addEventListener("click", async () => {
@@ -1284,10 +1559,15 @@
       try {
         await navigator.clipboard.writeText(cmd);
         el.modalCopyClone.textContent = "Copied!";
+        showToast("git clone command copied");
         window.setTimeout(() => { el.modalCopyClone.textContent = "Copy"; }, 1400);
       } catch {
         el.modalCopyClone.textContent = "Select & Copy";
       }
+    });
+
+    el.printResumeBtn?.addEventListener("click", () => {
+      window.print();
     });
 
     el.copyPortfolioBtn?.addEventListener("click", async () => {
@@ -1295,27 +1575,21 @@
       try {
         await navigator.clipboard.writeText(url);
         el.copyPortfolioBtn.textContent = "Copied Portfolio URL!";
+        showToast("Portfolio URL copied to clipboard");
         window.setTimeout(() => { el.copyPortfolioBtn.textContent = "Copy Portfolio URL"; }, 1600);
       } catch {
         el.copyPortfolioBtn.textContent = url;
       }
     });
 
+    el.backToTop?.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+    });
+
     /* Cyber Security Lab Events */
     document.querySelectorAll(".lab-tab[data-lab-tab]").forEach((tab) => {
       tab.addEventListener("click", () => {
-        const target = tab.getAttribute("data-lab-tab");
-        document.querySelectorAll(".lab-tab[data-lab-tab]").forEach((t) => {
-          t.classList.remove("active");
-          t.setAttribute("aria-selected", "false");
-        });
-        tab.classList.add("active");
-        tab.setAttribute("aria-selected", "true");
-
-        ["hash", "encoder", "jwt", "cidr"].forEach((name) => {
-          const pane = document.getElementById(`lab-${name}`);
-          if (pane) pane.hidden = name !== target;
-        });
+        activateLabTab(tab.getAttribute("data-lab-tab"));
       });
     });
 
@@ -1335,13 +1609,14 @@
         .replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_");
       const samplePayload = encodeBase64Utf8(JSON.stringify({
         sub: "ahmer-khan-niazi",
-        role: "red-team-operator",
+        role: "security-researcher",
         org: "IQRA-University",
         iat: 1765368000,
         exp: 1893456000
       })).replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_");
       el.labJwtInput.value = `${sampleHeader}.${samplePayload}.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c`;
       runLabJwt();
+      showToast("Sample JWT loaded & decoded");
     });
 
     el.labCidrCalc?.addEventListener("click", runLabCidr);
@@ -1350,6 +1625,14 @@
         e.preventDefault();
         runLabCidr();
       }
+    });
+
+    document.querySelectorAll(".cidr-preset[data-cidr]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (!el.labCidrInput) return;
+        el.labCidrInput.value = btn.getAttribute("data-cidr") || "192.168.1.42/24";
+        runLabCidr();
+      });
     });
 
     document.querySelectorAll("[data-copy-target]").forEach((btn) => {
@@ -1361,6 +1644,7 @@
           await navigator.clipboard.writeText(text);
           const orig = btn.textContent;
           btn.textContent = "Copied!";
+          showToast("Copied to clipboard");
           window.setTimeout(() => { btn.textContent = orig; }, 1300);
         } catch {
           btn.textContent = "Failed";
@@ -1372,10 +1656,10 @@
   /* Init */
   updatePktClock();
   window.setInterval(updatePktClock, 1000);
-  initMatrixRain();
-  applyVisualToggles();
+  applyTheme(false);
   renderStackTab();
   bindEvents();
+  initNavigationObservers();
   updateLabHashes();
   runLabCidr();
   runBootSequence();

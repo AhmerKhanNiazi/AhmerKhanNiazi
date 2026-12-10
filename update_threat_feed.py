@@ -56,7 +56,7 @@ def fetch_cisa_kev() -> tuple[list[dict[str, Any]], int]:
         product = (item.get("product") or "").strip()
         vendor_product = f"{vendor} — {product}".strip(" —") or "Unknown Vendor"
         ransomware = (item.get("knownRansomwareCampaignUse") or "Unknown").strip()
-        status = "🚨 RANSOMWARE" if ransomware.lower() == "known" else "🔥 EXPLOITED"
+        status = "**RANSOMWARE**" if ransomware.lower() == "known" else "EXPLOITED"
         raw_summary = item.get("shortDescription") or item.get("vulnerabilityName") or ""
         summary = truncate_text(raw_summary, 105) or "Actively exploited vulnerability."
 
@@ -77,7 +77,7 @@ def fetch_cisa_kev() -> tuple[list[dict[str, Any]], int]:
 def render_threat_table(threats: list[dict[str, Any]], total_count: int, sync_date: str) -> str:
     """Render Markdown table + summary footer for README.md."""
     lines = [
-        "### 🔴 LIVE CISA KEV THREAT INTEL FEED (Actively Exploited)",
+        "### Live CISA KEV Feed (Actively Exploited)",
         "",
         "| CVE ID | Status | Vendor / Product | Date Added | Summary |",
         "|---|---|---|---|---|",
@@ -95,9 +95,9 @@ def render_threat_table(threats: list[dict[str, Any]], total_count: int, sync_da
     lines.append("")
     lines.append(
         '<p align="center">'
-        "<code>🛰️ Official CISA KEV Catalog</code> · "
-        f"<code>📊 {total_count} Tracked KEVs</code> · "
-        f"<code>🕒 Synced {sync_date} (PKT)</code>"
+        "<code>Official CISA KEV Catalog</code> · "
+        f"<code>{total_count} Tracked KEVs</code> · "
+        f"<code>Synced {sync_date} (PKT)</code>"
         "</p>"
     )
     return "\n".join(lines)

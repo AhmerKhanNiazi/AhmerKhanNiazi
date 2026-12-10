@@ -70,15 +70,12 @@ def escape_md_cell(text: str) -> str:
 
 
 def make_language_badge(language: str | None) -> str:
-    """Build a Shields.io flat-square badge URL for a repository primary language."""
+    """Build a Shields.io flat-square badge URL for a repository language."""
     label = (language or "Code").strip() or "Code"
     # Shields.io uses '-' as separator, so escape '-' -> '--' and '_' -> '__'
     shields_text = label.replace("-", "--").replace("_", "__")
     encoded = urllib.parse.quote(shields_text, safe="")
-    return (
-        f"https://img.shields.io/badge/{encoded}-000000"
-        "?style=flat-square&color=00ff41&labelColor=0D0D0D"
-    )
+    return f"https://img.shields.io/badge/{encoded}-18181b?style=flat-square"
 
 
 def filter_public_repos(raw_repos: list[dict[str, Any]], username: str) -> list[dict[str, Any]]:
@@ -111,39 +108,39 @@ def format_event_entry(event: dict[str, Any]) -> tuple[str, str, str, str] | Non
         noun = "commit" if commits == 1 else "commits"
         branch = (payload.get("ref") or "").replace("refs/heads/", "")
         detail = f"Pushed {commits} {noun}" + (f" to `{branch}`" if branch else "")
-        return ("🚀", "Push", detail, date_pkt)
+        return ("", "Push", detail, date_pkt)
 
     if ev_type == "CreateEvent":
         ref_type = payload.get("ref_type") or "resource"
         ref = payload.get("ref") or ""
         detail = f"Created {ref_type}" + (f" `{ref}`" if ref else "")
-        return ("✨", "Create", detail, date_pkt)
+        return ("", "Create", detail, date_pkt)
 
     if ev_type == "WatchEvent":
-        return ("⭐", "Starred", "Starred repository", date_pkt)
+        return ("", "Starred", "Starred repository", date_pkt)
 
     if ev_type == "PullRequestEvent":
         action = payload.get("action") or "updated"
         pr_num = (payload.get("pull_request") or {}).get("number")
         suffix = f" #{pr_num}" if pr_num else ""
-        return ("🔀", "Pull Request", f"{action.capitalize()} PR{suffix}", date_pkt)
+        return ("", "PR", f"{action.capitalize()} PR{suffix}", date_pkt)
 
     if ev_type == "IssuesEvent":
         action = payload.get("action") or "updated"
         issue_num = (payload.get("issue") or {}).get("number")
         suffix = f" #{issue_num}" if issue_num else ""
-        return ("🐛", "Issue", f"{action.capitalize()} issue{suffix}", date_pkt)
+        return ("", "Issue", f"{action.capitalize()} issue{suffix}", date_pkt)
 
     if ev_type == "ReleaseEvent":
         action = payload.get("action") or "published"
         tag = (payload.get("release") or {}).get("tag_name") or ""
         suffix = f" `{tag}`" if tag else ""
-        return ("🏷️", "Release", f"{action.capitalize()} release{suffix}", date_pkt)
+        return ("", "Release", f"{action.capitalize()} release{suffix}", date_pkt)
 
     if ev_type == "ForkEvent":
         fork_name = (payload.get("forkee") or {}).get("full_name") or ""
         detail = f"Forked to `{fork_name}`" if fork_name else "Forked repository"
-        return ("🍴", "Fork", detail, date_pkt)
+        return ("", "Fork", detail, date_pkt)
 
     return None
 
@@ -233,7 +230,7 @@ def build_recent_activity(
             activity.append(
                 {
                     "date": push_date,
-                    "icon": "🛠️",
+                    "icon": "",
                     "action": "Updated",
                     "repo_name": repo["name"],
                     "repo_url": repo["html_url"],
@@ -278,9 +275,9 @@ def render_repo_showcase_html(
             lines.extend(
                 [
                     '    <td width="50%" valign="top">',
-                    f'      <a href="{url}"><b>📂 {name}</b></a><br/>',
+                    f'      <a href="{url}"><b>{name}</b></a><br/>',
                     f'      <img src="{badge_url}" alt="{html.escape(lang, quote=True)}" /> '
-                    f'<code>⭐ {stars}</code> · <code>🍴 {forks}</code> · <code>🕒 {updated}</code><br/><br/>',
+                    f'<code>★ {stars}</code> · <code>⑂ {forks}</code> · <code>{updated}</code><br/><br/>',
                     f"      <i>{desc}</i>",
                     "    </td>",
                 ]
@@ -292,9 +289,9 @@ def render_repo_showcase_html(
     lines.append("")
     lines.append(
         '<p align="center">'
-        f"<code>⚡ {total_repos} Public Repos</code> · "
-        f"<code>⭐ {total_stars} Total Stars</code> · "
-        f"<code>🕒 Synced {sync_date} (PKT)</code>"
+        f"<code>{total_repos} Public Repos</code> · "
+        f"<code>★ {total_stars} Total Stars</code> · "
+        f"<code>Synced {sync_date} (PKT)</code>"
         "</p>"
     )
     return "\n".join(lines)
@@ -311,7 +308,7 @@ def render_recent_activity_md(activity: list[dict[str, str]]) -> str:
     ]
     for item in activity:
         date_cell = escape_md_cell(item["date"])
-        activity_cell = escape_md_cell(f"{item['icon']} {item['detail']}")
+        activity_cell = escape_md_cell(f"**{item['action']}** · {item['detail']}")
         repo_name = escape_md_cell(item["repo_name"])
         repo_url = item["repo_url"]
         lines.append(f"| `{date_cell}` | {activity_cell} | [**{repo_name}**]({repo_url}) |")

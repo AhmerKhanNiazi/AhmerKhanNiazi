@@ -184,7 +184,7 @@
   "recent_activity": [
     {
       "date": "2026-12-01",
-      "icon": "⭐",
+      "icon": "",
       "action": "Starred",
       "repo_name": "Cloud-NativeApplication-CCP",
       "repo_url": "https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP",
@@ -192,43 +192,43 @@
     },
     {
       "date": "2026-11-11",
-      "icon": "🚀",
-      "action": "Push",
+      "icon": "",
+      "action": "Updated",
       "repo_name": "SecureVault-Network-Security",
       "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-Network-Security",
-      "detail": "Pushed 6 commits"
-    },
-    {
-      "date": "2026-11-11",
-      "icon": "🏷️",
-      "action": "Release",
-      "repo_name": "SecureVault-Network-Security",
-      "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-Network-Security",
-      "detail": "Published release `v3.0.0`"
+      "detail": "Active repository (Python)"
     },
     {
       "date": "2026-11-10",
-      "icon": "🚀",
-      "action": "Push",
+      "icon": "",
+      "action": "Updated",
       "repo_name": "VaultChainGaurd-InformationSec",
       "repo_url": "https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec",
-      "detail": "Pushed 1 commit to `main`"
+      "detail": "Active repository (Python)"
     },
     {
-      "date": "2026-11-10",
-      "icon": "✨",
-      "action": "Create",
-      "repo_name": "VaultChainGaurd-InformationSec",
-      "repo_url": "https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec",
-      "detail": "Created branch `main`"
+      "date": "2026-11-04",
+      "icon": "",
+      "action": "Updated",
+      "repo_name": "HCI-Privacy-Gaurd",
+      "repo_url": "https://github.com/AhmerKhanNiazi/HCI-Privacy-Gaurd",
+      "detail": "Active repository (JavaScript)"
     },
     {
-      "date": "2026-11-10",
-      "icon": "✨",
-      "action": "Create",
-      "repo_name": "SecureVault-Network-Security",
-      "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-Network-Security",
-      "detail": "Created branch `main`"
+      "date": "2026-11-04",
+      "icon": "",
+      "action": "Updated",
+      "repo_name": "HCI-FOCUS-FLOW",
+      "repo_url": "https://github.com/AhmerKhanNiazi/HCI-FOCUS-FLOW",
+      "detail": "Active repository (Python)"
+    },
+    {
+      "date": "2026-10-29",
+      "icon": "",
+      "action": "Updated",
+      "repo_name": "HCI-Inclusion-Kit",
+      "repo_url": "https://github.com/AhmerKhanNiazi/HCI-Inclusion-Kit",
+      "detail": "Active repository (JavaScript)"
     }
   ]
 }

@@ -1,73 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#000000" />
-  <meta name="description" content="Ahmer Khan Niazi — Apex Kernel Engineer, Cloud-Native Architect & Red Team Operator. Interactive terminal portfolio and live GitHub showcase." />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Ahmer Khan Niazi — Kernel Engineer, Cloud-Native Architect & Security Researcher. Portfolio and live GitHub showcase." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Ahmer Khan Niazi // Terminal Portfolio" />
-  <meta property="og:description" content="Apex Kernel Engineer · Cloud-Native Architect · Red Team Operator — Interactive terminal portfolio, live GitHub telemetry & CISA threat feed." />
+  <meta property="og:title" content="Ahmer Khan Niazi — Portfolio" />
+  <meta property="og:description" content="Kernel Engineer · Cloud-Native Architect · Security Researcher — Interactive terminal portfolio, live GitHub telemetry & security workbench." />
   <meta property="og:url" content="https://ahmerkhanniazi.github.io/AhmerKhanNiazi/" />
   <meta property="og:image" content="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/header.svg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Ahmer Khan Niazi // Terminal Portfolio" />
-  <meta name="twitter:description" content="Apex Kernel Engineer · Cloud-Native Architect · Red Team Operator — Interactive terminal portfolio and live GitHub showcase." />
+  <meta name="twitter:title" content="Ahmer Khan Niazi — Portfolio" />
+  <meta name="twitter:description" content="Kernel Engineer · Cloud-Native Architect · Security Researcher — Interactive terminal portfolio and live GitHub showcase." />
   <meta name="twitter:image" content="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/header.svg" />
-  <title>Ahmer Khan Niazi // Terminal Portfolio</title>
+  <title>Ahmer Khan Niazi — Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
 </head>
-<body class="crt-enabled">
-  <!-- Background Effects -->
-  <canvas id="matrix-canvas" aria-hidden="true"></canvas>
-  <div class="crt-overlay" id="crt-overlay" aria-hidden="true"></div>
-  <div class="ambient-grid" aria-hidden="true"></div>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Top Sticky HUD Navbar -->
+  <!-- Minimal Frosted Sticky Navbar -->
   <header class="hud-nav">
     <div class="hud-inner">
-      <a href="#hero" class="hud-brand" aria-label="Home">
+      <a href="#hero" class="hud-brand" aria-label="Ahmer Khan Niazi Home">
         <span class="status-dot" aria-hidden="true"></span>
-        <span>root@ahmer-khan:~$</span>
+        <span>Ahmer Khan Niazi</span>
       </a>
 
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
-        [MENU]
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="hud-links">
+        Menu
       </button>
 
       <nav class="hud-links" id="hud-links" aria-label="Primary Navigation">
-        <a href="#terminal-section">Terminal</a>
-        <a href="#arsenal">Arsenal</a>
+        <a href="#hero" class="active">Overview</a>
         <a href="#projects">Projects</a>
-        <a href="#activity">Activity</a>
-        <a href="#threats">Threats</a>
-        <a href="#news">News</a>
-        <a href="#cyber-lab">Lab</a>
-        <a href="#stack">Stack</a>
-        <a href="#comms">Comms</a>
+        <a href="#intel-hub">Intel Hub</a>
+        <a href="#cyber-lab">Cyber Lab</a>
+        <a href="#profile-section">Profile</a>
       </nav>
 
       <div class="hud-controls">
-        <span class="pkt-clock" id="pkt-clock" title="Karachi Time (PKT)">PKT --:--:--</span>
-        <button class="hud-btn active" id="toggle-matrix" type="button" aria-pressed="true">[MATRIX]</button>
-        <button class="hud-btn active" id="toggle-crt" type="button" aria-pressed="true">[CRT]</button>
+        <span class="pkt-clock" id="pkt-clock" title="Karachi Local Time (PKT)">PKT --:--:--</span>
+        <button class="hud-btn" id="open-cmd-palette" type="button" title="Quick Jump Command Palette (Ctrl+K)">
+          ⌘K Jump
+        </button>
+        <button class="hud-btn hud-btn-accent" id="toggle-theme-btn" type="button" aria-label="Switch color theme">
+          ☾ Dark
+        </button>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <!-- Hero + Interactive Terminal Emulator -->
-    <section id="hero" class="hero-section">
-      <div class="glass-panel hero-card corner-brackets">
-        <div class="panel-meta">
-          <span>[ SYSTEM: ONLINE ]</span>
-          <span>[ ACCESS: GRANTED ]</span>
-        </div>
-
+  <main id="main-content" class="container">
+    <!-- 01 // Overview -->
+    <section id="hero" class="hero-section section-anchor">
+      <div class="surface-card hero-card">
         <div class="hero-grid">
           <div class="hero-identity">
             <div class="avatar-row">
@@ -80,21 +72,26 @@
                 height="84"
               />
               <div>
-                <p class="eyebrow">PK · KARACHI · CYBER SECURITY</p>
-                <h1 class="glitch-title">Ahmer Khan Niazi</h1>
-                <p class="hero-subtitle">Apex Kernel Engineer · Cloud-Native Architect · Red Team Operator</p>
+                <p class="eyebrow">KARACHI, PAKISTAN · CYBER SECURITY</p>
+                <h1 class="hero-title">Ahmer Khan Niazi</h1>
+                <p class="hero-subtitle">Kernel Engineer · Cloud-Native Architect · Security Researcher</p>
               </div>
             </div>
 
             <p class="hero-mission">
-              Deconstructing OS internals, building zero-trust AWS serverless infrastructure, and engineering stealth telemetry &amp; security tooling.
+              Deconstructing OS internals, building zero-trust AWS serverless infrastructure, and engineering human-centered security interfaces and defensive tooling.
             </p>
 
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn-primary">Explore Projects ↓</a>
+              <a href="#cyber-lab" class="btn-secondary">Open Cyber Lab</a>
+              <button type="button" class="btn-ghost" data-open-palette>⌘K Quick Jump</button>
+            </div>
+
             <div class="badge-row">
-              <span class="cyber-badge">📍 Karachi, Pakistan</span>
-              <span class="cyber-badge">🎓 IQRA University</span>
-              <span class="cyber-badge badge-pulse">💼 Open To Work</span>
-              <span class="cyber-badge">🛡️ Red Team Operator</span>
+              <span class="meta-tag">Karachi, Pakistan</span>
+              <span class="meta-tag">IQRA University</span>
+              <span class="meta-tag meta-tag-strong">Open To Work</span>
             </div>
 
             <div class="telemetry-strip">
@@ -117,16 +114,14 @@
             </div>
           </div>
 
-          <!-- Interactive Terminal Window -->
+          <!-- Interactive Terminal Emulator -->
           <div id="terminal-section" class="terminal-window" aria-label="Interactive Terminal Emulator">
             <div class="terminal-bar">
-              <div class="term-dots" aria-hidden="true">
-                <span class="dot dot-red"></span>
-                <span class="dot dot-amber"></span>
-                <span class="dot dot-green"></span>
+              <span class="term-title">ahmer-shell — bash</span>
+              <div class="term-bar-actions">
+                <span class="term-status" id="term-sync-badge">LIVE</span>
+                <button type="button" class="term-clear-btn" id="term-clear-btn" title="Clear terminal output">Clear</button>
               </div>
-              <span class="term-title">ahmer-shell — bash — 80x24</span>
-              <span class="term-status" id="term-sync-badge">LIVE</span>
             </div>
 
             <div class="terminal-output" id="terminal-output" role="log" aria-live="polite"></div>
@@ -139,19 +134,16 @@
               <button type="button" class="chip" data-cmd="news">news</button>
               <button type="button" class="chip" data-cmd="hash AhmerKhanNiazi">hash</button>
               <button type="button" class="chip" data-cmd="cidr 192.168.1.42/24">cidr</button>
-              <button type="button" class="chip" data-cmd="skills">skills</button>
-              <button type="button" class="chip" data-cmd="activity">activity</button>
-              <button type="button" class="chip" data-cmd="contact">contact</button>
-              <button type="button" class="chip" data-cmd="clear">clear</button>
+              <button type="button" class="chip" data-cmd="theme dark">theme dark</button>
             </div>
 
             <form class="terminal-input-row" id="terminal-form" autocomplete="off">
-              <label for="terminal-input" class="prompt-label">root@ahmer:~$</label>
+              <label for="terminal-input" class="prompt-label">ahmer:~$</label>
               <input
                 type="text"
                 id="terminal-input"
                 class="terminal-input"
-                placeholder="Type 'help' or press Tab to autocomplete..."
+                placeholder="Type 'help', 'theme dark', or Tab to complete..."
                 spellcheck="false"
                 aria-label="Terminal command input"
               />
@@ -161,99 +153,22 @@
       </div>
     </section>
 
-    <!-- The Arsenal Section -->
-    <section id="arsenal" class="section-block">
+    <!-- 02 // Projects -->
+    <section id="projects" class="section-block section-anchor reveal">
       <div class="section-header">
-        <span class="section-tag">01 // CAPABILITIES</span>
-        <h2>THE ARSENAL</h2>
-        <p>Core domains across low-level systems, hardware security, reverse engineering, and cloud architecture.</p>
+        <span class="section-tag">02 // REPOSITORIES</span>
+        <h2>Selected Projects</h2>
+        <p>Auto-synced public GitHub repositories with real-time search, language filtering, and quick-inspect dossiers.</p>
       </div>
 
-      <div class="arsenal-grid">
-        <article class="glass-panel arsenal-card corner-brackets">
-          <div class="card-top">
-            <h3>🛡️ Anti-Cheat Bypass Engine</h3>
-            <span class="status-pill">RING-1 ACTIVE</span>
-          </div>
-          <p>Detection vector analysis &amp; evasion architectures for EAC, BattlEye, and Tencent ACE. HWBP scanning, hypervisor (EL2/Ring-1) stealth, and memory integrity research.</p>
-          <div class="tag-list">
-            <span>EAC</span><span>BattlEye</span><span>Hypervisor</span>
-          </div>
-        </article>
-
-        <article class="glass-panel arsenal-card corner-brackets">
-          <div class="card-top">
-            <h3>💻 Kernel Engineering</h3>
-            <span class="status-pill">KMDF / WDM</span>
-          </div>
-          <p>Windows NTOSKRNL internals (EPROCESS/PEB/TEB), KMDF/WDM driver development, PatchGuard (KPP) research, Android ARM32/ARM64 hooking, and UEFI/SMM internals.</p>
-          <div class="tag-list">
-            <span>NTOSKRNL</span><span>KPP</span><span>UEFI</span>
-          </div>
-        </article>
-
-        <article class="glass-panel arsenal-card corner-brackets">
-          <div class="card-top">
-            <h3>⚡ Hardware DMA &amp; Firmware</h3>
-            <span class="status-pill">FPGA ONLINE</span>
-          </div>
-          <p>Direct Memory Access via FPGA (Raptor/Screamer) inspecting physical RAM over the PCIe bus alongside UEFI/SMM firmware security workflows.</p>
-          <div class="tag-list">
-            <span>PCIe Leech</span><span>FPGA</span><span>SMM</span>
-          </div>
-        </article>
-
-        <article class="glass-panel arsenal-card corner-brackets">
-          <div class="card-top">
-            <h3>🔍 Reverse Engineering</h3>
-            <span class="status-pill">10K+ EXEC/S</span>
-          </div>
-          <p>Binary analysis in IDA Pro &amp; Ghidra (headless batch scripting), AFL++ coverage-guided fuzzing, and Angr/Z3 symbolic execution.</p>
-          <div class="tag-list">
-            <span>IDA Pro</span><span>Ghidra</span><span>AFL++</span><span>Z3</span>
-          </div>
-        </article>
-
-        <article class="glass-panel arsenal-card corner-brackets">
-          <div class="card-top">
-            <h3>🌐 Serverless Cloud Architect</h3>
-            <span class="status-pill">AWS DEPLOYED</span>
-          </div>
-          <p>Scalable AWS Serverless deployments (API Gateway, Lambda, Fargate), Zero-Trust IAM, DynamoDB, Terraform IaC, and Dockerized CI/CD pipelines.</p>
-          <div class="tag-list">
-            <span>AWS</span><span>Terraform</span><span>Docker</span>
-          </div>
-        </article>
-
-        <article class="glass-panel arsenal-card corner-brackets">
-          <div class="card-top">
-            <h3>👾 Stealth &amp; Dynamic Tracing</h3>
-            <span class="status-pill">eBPF SILENT</span>
-          </div>
-          <p>Frida dynamic instrumentation (SSL pinning bypass, native memory patching) and eBPF kernel/user tracing via kprobes, uprobes, and XDP.</p>
-          <div class="tag-list">
-            <span>Frida</span><span>eBPF</span><span>kprobes</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Live Repo Showcase Section -->
-    <section id="projects" class="section-block">
-      <div class="section-header">
-        <span class="section-tag">02 // LIVE REPOSITORIES</span>
-        <h2>CLASSIFIED OPERATIONS</h2>
-        <p>Auto-synced public GitHub repositories with live filtering, telemetry, and quick-inspect dossiers.</p>
-      </div>
-
-      <div class="glass-panel controls-bar">
+      <div class="surface-card controls-bar">
         <div class="controls-top">
           <div class="search-wrap">
-            <span class="search-prefix">grep -i</span>
+            <span class="search-prefix" aria-hidden="true">grep -i</span>
             <input
               type="search"
               id="repo-search"
-              placeholder="Search repository, topic, or description..."
+              placeholder="Search repositories (press / to focus)..."
               aria-label="Search repositories"
             />
           </div>
@@ -266,7 +181,7 @@
             </select>
 
             <button type="button" id="live-sync-btn" class="sync-btn">
-              ⟳ Live Sync
+              Sync
             </button>
           </div>
         </div>
@@ -275,74 +190,80 @@
           <div class="filter-pills" id="language-filters" role="group" aria-label="Filter by language">
             <button type="button" class="pill active" data-lang="ALL">ALL</button>
           </div>
-          <span class="sync-status" id="sync-status">Loading snapshot...</span>
+          <div class="status-meta-right">
+            <span class="repo-count" id="repo-count"></span>
+            <span class="sync-status" id="sync-status" aria-live="polite">Loading snapshot...</span>
+          </div>
         </div>
       </div>
 
-      <div class="repo-grid" id="repo-grid"></div>
-    </section>
-
-    <!-- Live Activity Timeline Section -->
-    <section id="activity" class="section-block">
-      <div class="section-header">
-        <span class="section-tag">03 // TELEMETRY STREAM</span>
-        <h2>LIVE ACTIVITY FEED</h2>
-        <p>Recent public commits, releases, and repository updates in Karachi Time (PKT).</p>
-      </div>
-
-      <div class="glass-panel timeline-panel corner-brackets">
-        <ul class="activity-timeline" id="activity-timeline"></ul>
+      <div class="repo-grid" id="repo-grid">
+        <div class="surface-card skeleton-card" aria-hidden="true"></div>
+        <div class="surface-card skeleton-card" aria-hidden="true"></div>
+        <div class="surface-card skeleton-card" aria-hidden="true"></div>
       </div>
     </section>
 
-    <!-- Live Threat Intel Section -->
-    <section id="threats" class="section-block">
+    <!-- 03 // Unified Intelligence Hub -->
+    <section id="intel-hub" class="section-block section-anchor reveal">
       <div class="section-header">
-        <span class="section-tag">04 // LIVE THREAT INTEL</span>
-        <h2>CISA KEV MONITOR</h2>
-        <p>Latest actively exploited vulnerabilities tracked in the official CISA Known Exploited Vulnerabilities catalog.</p>
+        <span class="section-tag">03 // INTELLIGENCE HUB</span>
+        <h2>Activity, Threats &amp; Briefings</h2>
+        <p>Consolidated real-time feeds organized into focused tabs for clear scanning.</p>
       </div>
 
-      <div class="glass-panel timeline-panel corner-brackets">
-        <div class="threats-meta">
-          <span id="threats-meta">Loading CISA KEV snapshot...</span>
-          <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">Official KEV Catalog ↗</a>
+      <div class="surface-card intel-panel">
+        <div class="intel-tabs" role="tablist" aria-label="Intelligence feeds">
+          <button type="button" class="intel-tab active" role="tab" aria-selected="true" aria-controls="intel-activity" data-intel-tab="activity">
+            <span>GitHub Activity</span>
+            <span class="tab-badge" id="count-activity">0</span>
+          </button>
+          <button type="button" class="intel-tab" role="tab" aria-selected="false" aria-controls="intel-threats" data-intel-tab="threats">
+            <span>CISA KEV Threats</span>
+            <span class="tab-badge" id="count-threats">0</span>
+          </button>
+          <button type="button" class="intel-tab" role="tab" aria-selected="false" aria-controls="intel-news" data-intel-tab="news">
+            <span>InfoSec Briefings</span>
+            <span class="tab-badge" id="count-news">0</span>
+          </button>
         </div>
-        <div class="threat-list" id="threats-list"></div>
-      </div>
-    </section>
 
-    <!-- Live InfoSec Briefings Section -->
-    <section id="news" class="section-block">
-      <div class="section-header">
-        <span class="section-tag">05 // INFOSEC BRIEFINGS</span>
-        <h2>RED-TEAM &amp; THREAT NEWS</h2>
-        <p>Auto-synced cybersecurity advisories and threat intelligence headlines from The Hacker News &amp; Dark Reading.</p>
-      </div>
-
-      <div class="glass-panel timeline-panel corner-brackets">
-        <div class="threats-meta">
-          <span id="news-meta">Loading InfoSec news briefings...</span>
-          <a href="https://thehackernews.com/" target="_blank" rel="noopener noreferrer">The Hacker News ↗</a>
+        <div class="intel-pane" id="intel-activity" role="tabpanel">
+          <ul class="activity-timeline" id="activity-timeline"></ul>
         </div>
-        <div class="news-list" id="news-list"></div>
+
+        <div class="intel-pane" id="intel-threats" role="tabpanel" hidden>
+          <div class="threats-meta">
+            <span id="threats-meta">Loading CISA KEV snapshot...</span>
+            <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">Official KEV Catalog ↗</a>
+          </div>
+          <div class="threat-list" id="threats-list"></div>
+        </div>
+
+        <div class="intel-pane" id="intel-news" role="tabpanel" hidden>
+          <div class="threats-meta">
+            <span id="news-meta">Loading InfoSec news briefings...</span>
+            <a href="https://thehackernews.com/" target="_blank" rel="noopener noreferrer">The Hacker News ↗</a>
+          </div>
+          <div class="news-list" id="news-list"></div>
+        </div>
       </div>
     </section>
 
-    <!-- Cyber Security Mini-Workbench Section -->
-    <section id="cyber-lab" class="section-block">
+    <!-- 04 // Cyber Security Lab -->
+    <section id="cyber-lab" class="section-block section-anchor reveal">
       <div class="section-header">
-        <span class="section-tag">06 // CYBER SECURITY LAB</span>
-        <h2>INTERACTIVE SECURITY WORKBENCH</h2>
-        <p>100% client-side crypto hashing, encoding/decoding, JWT inspection, and IPv4 CIDR subnetting (zero data leaves your browser).</p>
+        <span class="section-tag">04 // SECURITY WORKBENCH</span>
+        <h2>Cyber Security Lab</h2>
+        <p>100% client-side crypto hashing, encoding/decoding, JWT inspection, and IPv4 CIDR subnetting.</p>
       </div>
 
-      <div class="glass-panel lab-panel corner-brackets">
+      <div class="surface-card lab-panel">
         <div class="lab-tabs" role="tablist" aria-label="Cyber security workbench tools">
-          <button type="button" class="lab-tab active" role="tab" aria-selected="true" data-lab-tab="hash">Hash Generator</button>
-          <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="encoder">Encoder / Decoder</button>
-          <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="jwt">JWT Inspector</button>
-          <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="cidr">CIDR Calculator</button>
+          <button type="button" class="lab-tab active" role="tab" aria-selected="true" aria-controls="lab-hash" data-lab-tab="hash">Hash Generator</button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="lab-encoder" data-lab-tab="encoder">Encoder / Decoder</button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="lab-jwt" data-lab-tab="jwt">JWT Inspector</button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="lab-cidr" data-lab-tab="cidr">CIDR Calculator</button>
         </div>
 
         <!-- Hash Generator Pane -->
@@ -372,7 +293,7 @@
         <!-- Encoder / Decoder Pane -->
         <div class="lab-pane" id="lab-encoder" role="tabpanel" hidden>
           <label class="lab-label" for="lab-enc-input">Input String</label>
-          <textarea id="lab-enc-input" class="lab-input" rows="3" placeholder="Enter text, Base64, Hex, or URL-encoded payload...">root@ahmer-khan:~# whoami</textarea>
+          <textarea id="lab-enc-input" class="lab-input" rows="3" placeholder="Enter text, Base64, Hex, or URL-encoded payload...">ahmer:~$ whoami</textarea>
 
           <div class="lab-actions">
             <select id="lab-enc-codec" class="lab-select" aria-label="Select codec">
@@ -382,14 +303,14 @@
             </select>
             <button type="button" id="lab-enc-encode" class="sync-btn">Encode →</button>
             <button type="button" id="lab-enc-decode" class="sync-btn">← Decode</button>
-            <button type="button" id="lab-enc-swap" class="hud-btn">⇅ Swap</button>
+            <button type="button" id="lab-enc-swap" class="hud-btn">Swap</button>
           </div>
 
           <label class="lab-label" for="lab-enc-output">Output</label>
           <textarea id="lab-enc-output" class="lab-input" rows="3" readonly placeholder="Encoded or decoded output will appear here..."></textarea>
           <div class="lab-actions">
             <button type="button" class="copy-btn" data-copy-target="lab-enc-output">Copy Output</button>
-            <span id="lab-enc-status" class="sync-status"></span>
+            <span id="lab-enc-status" class="sync-status" aria-live="polite"></span>
           </div>
         </div>
 
@@ -424,7 +345,14 @@
           <div class="lab-actions">
             <input type="text" id="lab-cidr-input" class="lab-input lab-input-inline" value="192.168.1.42/24" placeholder="e.g. 10.0.0.1/22" aria-label="IPv4 CIDR block" />
             <button type="button" id="lab-cidr-calc" class="sync-btn">Calculate</button>
-            <span id="lab-cidr-status" class="sync-status"></span>
+            <span id="lab-cidr-status" class="sync-status" aria-live="polite"></span>
+          </div>
+
+          <div class="preset-row" aria-label="CIDR quick presets">
+            <span class="preset-label">Presets:</span>
+            <button type="button" class="chip cidr-preset" data-cidr="192.168.1.42/24">192.168.1.42/24</button>
+            <button type="button" class="chip cidr-preset" data-cidr="10.0.0.1/16">10.0.0.1/16</button>
+            <button type="button" class="chip cidr-preset" data-cidr="172.16.0.1/20">172.16.0.1/20</button>
           </div>
 
           <div class="cidr-grid" id="lab-cidr-grid"></div>
@@ -432,57 +360,155 @@
       </div>
     </section>
 
-    <!-- Tech Stack & Language Telemetry Section -->
-    <section id="stack" class="section-block">
-      <div class="section-header">
-        <span class="section-tag">07 // WEAPONRY &amp; LANGUAGES</span>
-        <h2>TECH STACK &amp; TELEMETRY</h2>
-        <p>Live public repository language breakdown and core engineering toolkit.</p>
-      </div>
+    <!-- 05 // Profile & Capabilities -->
+    <div id="profile-section" class="section-anchor">
+      <section id="arsenal" class="section-block reveal">
+        <div class="section-header">
+          <span class="section-tag">05 // CAPABILITIES &amp; PROFILE</span>
+          <h2>Core Capabilities</h2>
+          <p>Focus areas across low-level systems, hardware security, reverse engineering, and cloud architecture.</p>
+        </div>
 
-      <div class="glass-panel stack-panel corner-brackets">
-        <div class="lang-telemetry">
-          <div class="telemetry-header">
-            <span>PUBLIC REPOSITORY LANGUAGE DISTRIBUTION</span>
-            <span id="lang-total-label">-- repos analyzed</span>
+        <div class="arsenal-grid">
+          <article class="surface-card arsenal-card">
+            <div class="card-top">
+              <h3>Anti-Cheat &amp; Hypervisor Research</h3>
+              <span class="status-pill">RING-1</span>
+            </div>
+            <p>Detection vector analysis and evasion research for EAC, BattlEye, and Tencent ACE, including HWBP scanning and hypervisor stealth.</p>
+            <div class="tag-list">
+              <span>EAC</span><span>BattlEye</span><span>Hypervisor</span>
+            </div>
+          </article>
+
+          <article class="surface-card arsenal-card">
+            <div class="card-top">
+              <h3>Kernel Engineering</h3>
+              <span class="status-pill">KMDF / WDM</span>
+            </div>
+            <p>Windows NTOSKRNL internals (EPROCESS/PEB/TEB), KMDF/WDM driver development, PatchGuard research, and ARM64 inline hooking.</p>
+            <div class="tag-list">
+              <span>NTOSKRNL</span><span>KPP</span><span>UEFI</span>
+            </div>
+          </article>
+
+          <article class="surface-card arsenal-card">
+            <div class="card-top">
+              <h3>Hardware DMA &amp; Firmware</h3>
+              <span class="status-pill">FPGA</span>
+            </div>
+            <p>Direct Memory Access via FPGA (Raptor/Screamer) inspecting physical memory over PCIe alongside UEFI/SMM firmware security workflows.</p>
+            <div class="tag-list">
+              <span>PCIe Leech</span><span>FPGA</span><span>SMM</span>
+            </div>
+          </article>
+
+          <article class="surface-card arsenal-card">
+            <div class="card-top">
+              <h3>Reverse Engineering &amp; Fuzzing</h3>
+              <span class="status-pill">10K+ EXEC/S</span>
+            </div>
+            <p>Binary analysis in IDA Pro &amp; Ghidra (headless scripting), AFL++ coverage-guided fuzzing, and Angr/Z3 symbolic execution.</p>
+            <div class="tag-list">
+              <span>IDA Pro</span><span>Ghidra</span><span>AFL++</span><span>Z3</span>
+            </div>
+          </article>
+
+          <article class="surface-card arsenal-card">
+            <div class="card-top">
+              <h3>Serverless Cloud Architecture</h3>
+              <span class="status-pill">AWS</span>
+            </div>
+            <p>Scalable AWS Serverless deployments (API Gateway, Lambda, Fargate), Zero-Trust IAM, DynamoDB, Terraform IaC, and Docker CI/CD.</p>
+            <div class="tag-list">
+              <span>AWS</span><span>Terraform</span><span>Docker</span>
+            </div>
+          </article>
+
+          <article class="surface-card arsenal-card">
+            <div class="card-top">
+              <h3>Dynamic Instrumentation</h3>
+              <span class="status-pill">eBPF</span>
+            </div>
+            <p>Frida dynamic instrumentation (SSL pinning bypass, native memory patching) and eBPF kernel/user tracing via kprobes, uprobes, and XDP.</p>
+            <div class="tag-list">
+              <span>Frida</span><span>eBPF</span><span>kprobes</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="stack" class="section-block reveal">
+        <div class="section-header">
+          <span class="section-tag">STACK &amp; TELEMETRY</span>
+          <h2>Languages &amp; Tooling</h2>
+          <p>Live public repository language distribution and primary engineering stack.</p>
+        </div>
+
+        <div class="surface-card stack-panel">
+          <div class="lang-telemetry">
+            <div class="telemetry-header">
+              <span>PUBLIC REPOSITORY LANGUAGE DISTRIBUTION</span>
+              <span id="lang-total-label">-- repos analyzed</span>
+            </div>
+            <div class="lang-bar" id="lang-bar" aria-label="Language distribution bar"></div>
+            <div class="lang-legend" id="lang-legend"></div>
           </div>
-          <div class="lang-bar" id="lang-bar" aria-label="Language distribution bar"></div>
-          <div class="lang-legend" id="lang-legend"></div>
+
+          <div class="stack-tabs" role="tablist" aria-label="Tech stack categories">
+            <button type="button" class="stack-tab active" role="tab" aria-selected="true" data-tab="languages">Languages</button>
+            <button type="button" class="stack-tab" role="tab" aria-selected="false" data-tab="cloud">Cloud &amp; DevOps</button>
+            <button type="button" class="stack-tab" role="tab" aria-selected="false" data-tab="exploitation">Exploitation &amp; RE</button>
+          </div>
+
+          <div class="stack-content" id="stack-content"></div>
         </div>
+      </section>
 
-        <div class="stack-tabs" role="tablist" aria-label="Tech stack categories">
-          <button type="button" class="stack-tab active" role="tab" aria-selected="true" data-tab="languages">Languages</button>
-          <button type="button" class="stack-tab" role="tab" aria-selected="false" data-tab="cloud">Cloud &amp; DevOps</button>
-          <button type="button" class="stack-tab" role="tab" aria-selected="false" data-tab="exploitation">Exploitation &amp; RE</button>
+      <!-- Minimal Footer -->
+      <footer id="comms" class="section-block footer-block reveal">
+        <div class="surface-card footer-panel">
+          <h2>Connect</h2>
+          <p class="footer-sub">Open to Cyber Security, Kernel Engineering, and Cloud-Native Architecture collaborations.</p>
+
+          <div class="comm-actions">
+            <a href="https://github.com/AhmerKhanNiazi" target="_blank" rel="noopener noreferrer" class="comm-btn">GitHub</a>
+            <a href="https://linkedin.com/in/AhmerKhanNiazi" target="_blank" rel="noopener noreferrer" class="comm-btn">LinkedIn</a>
+            <a href="https://instagram.com/igahmerkhan" target="_blank" rel="noopener noreferrer" class="comm-btn">Instagram @igahmerkhan</a>
+            <button type="button" id="print-resume-btn" class="comm-btn">Print / PDF</button>
+            <button type="button" id="copy-portfolio-url" class="comm-btn comm-btn-accent">Copy Portfolio URL</button>
+          </div>
+
+          <div class="footer-code">
+            <code>AHMER KHAN NIAZI · KARACHI, PAKISTAN</code>
+          </div>
         </div>
-
-        <div class="stack-content" id="stack-content"></div>
-      </div>
-    </section>
-
-    <!-- Secure Comms Footer -->
-    <footer id="comms" class="section-block footer-block">
-      <div class="glass-panel footer-panel corner-brackets">
-        <h2>📡 SECURE COMM LINKS</h2>
-        <p class="footer-sub">Open to Cyber Security, Kernel Engineering, and Cloud-Native Architecture collaborations.</p>
-
-        <div class="comm-actions">
-          <a href="https://github.com/AhmerKhanNiazi" target="_blank" rel="noopener noreferrer" class="comm-btn">GitHub</a>
-          <a href="https://linkedin.com/in/AhmerKhanNiazi" target="_blank" rel="noopener noreferrer" class="comm-btn">LinkedIn</a>
-          <a href="https://instagram.com/igahmerkhan" target="_blank" rel="noopener noreferrer" class="comm-btn">Instagram @igahmerkhan</a>
-          <button type="button" id="copy-portfolio-url" class="comm-btn comm-btn-accent">Copy Portfolio URL</button>
-        </div>
-
-        <div class="footer-code">
-          <code>[ CONNECTION: ENCRYPTED ] &nbsp; [ LOCATION: KARACHI, PK ] &nbsp; [ STATUS: ONLINE ]</code>
-        </div>
-      </div>
-    </footer>
+      </footer>
+    </div>
   </main>
+
+  <!-- Ctrl+K Command Palette Modal -->
+  <div class="modal-backdrop" id="cmd-palette" role="dialog" aria-modal="true" aria-labelledby="cmd-palette-title" hidden>
+    <div class="surface-card palette-card">
+      <div class="palette-head">
+        <span class="modal-eyebrow" id="cmd-palette-title">QUICK JUMP COMMAND PALETTE (ESC TO CLOSE)</span>
+        <button type="button" class="modal-close" id="close-cmd-palette" aria-label="Close command palette">✕</button>
+      </div>
+      <input
+        type="search"
+        id="cmd-palette-input"
+        class="lab-input palette-input"
+        placeholder="Jump to any section, repository, theme, or Cyber Lab tool..."
+        aria-label="Search sections, repositories, themes, and tools"
+        autocomplete="off"
+      />
+      <ul class="palette-list" id="cmd-palette-list" role="listbox" aria-label="Command results"></ul>
+    </div>
+  </div>
 
   <!-- Repo Dossier Modal -->
   <div class="modal-backdrop" id="repo-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-    <div class="glass-panel modal-card corner-brackets">
+    <div class="surface-card modal-card">
       <div class="modal-header">
         <div>
           <span class="modal-eyebrow" id="modal-lang">REPOSITORY DOSSIER</span>
@@ -507,6 +533,10 @@
       </div>
     </div>
   </div>
+
+  <!-- Floating Back-to-Top & Live Toast Region -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>↑ Top</button>
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
 
   <script src="./app.js"></script>
 </body>

@@ -9,7 +9,7 @@
       "vendor_product": "Meta Platforms — WhatsApp",
       "date_added": "2026-12-09",
       "ransomware": "Unknown",
-      "status": "🔥 EXPLOITED",
+      "status": "EXPLOITED",
       "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device..."
     },
     {
@@ -18,7 +18,7 @@
       "vendor_product": "Linux — Kernel",
       "date_added": "2026-12-09",
       "ransomware": "Unknown",
-      "status": "🔥 EXPLOITED",
+      "status": "EXPLOITED",
       "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization..."
     },
     {
@@ -27,7 +27,7 @@
       "vendor_product": "Microsoft — .NET Framework",
       "date_added": "2026-12-09",
       "ransomware": "Unknown",
-      "status": "🔥 EXPLOITED",
+      "status": "EXPLOITED",
       "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pi..."
     },
     {
@@ -36,7 +36,7 @@
       "vendor_product": "F5 — BIG-IP APM",
       "date_added": "2026-12-09",
       "ransomware": "Unknown",
-      "status": "🔥 EXPLOITED",
+      "status": "EXPLOITED",
       "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically..."
     },
     {
@@ -45,7 +45,7 @@
       "vendor_product": "F5 — AI Guardrails and Red Team",
       "date_added": "2026-12-09",
       "ransomware": "Unknown",
-      "status": "🔥 EXPLOITED",
+      "status": "EXPLOITED",
       "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configu..."
     }
   ]
