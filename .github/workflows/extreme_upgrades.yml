@@ -2,18 +2,25 @@ name: Extreme Profile Automation
 
 on:
   schedule:
-    - cron: "0 0 * * *" # Runs every midnight
+    - cron: "0 */6 * * *" # Runs every 6 hours
   workflow_dispatch:
   push:
     branches:
       - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "profile-automation"
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      
+
       - name: Generate 3D Git Calendar
         uses: lowlighter/metrics@latest
         with:
@@ -28,17 +35,28 @@ jobs:
           committer_branch: output
           committer_message: "chore: update 3D metrics"
           filename: github-metrics.svg
-          
+
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-          
+
       - name: Update Threat Feed
         run: python update_threat_feed.py
-        
-      - name: Commit Threat Feed
+
+      - name: Update InfoSec News Feed
+        run: python update_infosec_news.py
+
+      - name: Update GitHub Repo Showcase & Activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python update_github_activity.py
+
+      - name: Generate Self-Hosted Stats SVGs
+        run: python generate_stats_svg.py
+
+      - name: Commit Profile Updates
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Auto-update Threat Intel Feed"
-          file_pattern: 'README.md'
+          commit_message: "Auto-update Profile Feeds (Threats, News, Repos & SVGs)"
+          file_pattern: 'README.md assets/stats.svg assets/activity_matrix.svg assets/quote.svg docs/data/github_data.json docs/data/threats.json docs/data/infosec_news.json'

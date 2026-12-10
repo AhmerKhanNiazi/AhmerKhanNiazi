@@ -26,8 +26,8 @@
 </p>
 
 <p align="center">
-  <a href="https://youtube.com/@theprotechtutorials">
-    <img src="https://img.shields.io/badge/YouTube-@theprotechtutorials-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D0D0D" />
+  <a href="https://ahmerkhanniazi.github.io/AhmerKhanNiazi/">
+    <img src="https://img.shields.io/badge/Interactive_Portfolio-LAUNCH_TERMINAL-00ff41?style=for-the-badge&logo=gnubash&logoColor=000000&labelColor=0D0D0D" alt="Interactive Portfolio" />
   </a>
   <a href="https://instagram.com/igahmerkhan">
     <img src="https://img.shields.io/badge/Instagram-@igahmerkhan-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D0D0D" />
@@ -171,16 +171,17 @@ Status     : [ ACTIVELY RECRUITING / OPEN TO WORK ]
 <h2 align="center">🛰️ — LIVE THREAT INTEL FEED — 🛰️</h2>
 
 <!-- THREAT_FEED_START -->
-### 🔴 LIVE THREAT INTEL FEED (High/Critical)
+### 🔴 LIVE CISA KEV THREAT INTEL FEED (Actively Exploited)
 
-| CVE ID | CVSS Score | Date | Summary |
-|---|---|---|---|
-| **CVE-2025-1889** | 🔥 UNKNOWN | 2025-03-03 | picklescan before 0.0.22 only considers standard pickle file extensions in the s... |
-| **CVE-2024-8309** | 🔥 UNKNOWN | 2024-11-05 | A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-commun... |
-| **DEBIAN-CVE-2026-6669** | 🔥 UNKNOWN |  | ... |
-| **DEBIAN-CVE-2026-6668** | 🔥 UNKNOWN |  | ... |
-| **DEBIAN-CVE-2026-19888** | 🔥 UNKNOWN |  | ... |
+| CVE ID | Status | Vendor / Product | Date Added | Summary |
+|---|---|---|---|---|
+| [**CVE-2026-23871**](https://nvd.nist.gov/vuln/detail/CVE-2026-23871) | 🔥 EXPLOITED | Meta Platforms — WhatsApp | `2026-12-09` | Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device... |
+| [**CVE-2026-52910**](https://nvd.nist.gov/vuln/detail/CVE-2026-52910) | 🔥 EXPLOITED | Linux — Kernel | `2026-12-09` | Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization... |
+| [**CVE-2026-142748**](https://nvd.nist.gov/vuln/detail/CVE-2026-142748) | 🔥 EXPLOITED | Microsoft — .NET Framework | `2026-12-09` | Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pi... |
+| [**CVE-2026-145717**](https://nvd.nist.gov/vuln/detail/CVE-2026-145717) | 🔥 EXPLOITED | F5 — BIG-IP APM | `2026-12-09` | F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically... |
+| [**CVE-2026-144435**](https://nvd.nist.gov/vuln/detail/CVE-2026-144435) | 🔥 EXPLOITED | F5 — AI Guardrails and Red Team | `2026-12-09` | F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configu... |
 
+<p align="center"><code>🛰️ Official CISA KEV Catalog</code> · <code>📊 1821 Tracked KEVs</code> · <code>🕒 Synced 2026-12-10 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 <!-- ░░░ GLASSMORPHISM DIVIDER ░░░ -->
@@ -188,39 +189,91 @@ Status     : [ ACTIVELY RECRUITING / OPEN TO WORK ]
 
 ---
 
-<!-- ░░░ PROJECTS — 2x2 GRID ░░░ -->
+<!-- ░░░ LIVE INFOSEC NEWS BRIEFINGS ░░░ -->
+<h2 align="center">📰 — LIVE INFOSEC &amp; RED-TEAM BRIEFINGS — 📰</h2>
+
+<!-- INFOSEC_NEWS_START -->
+| Date (PKT) | Source | Headline |
+|---|---|---|
+| `2026-12-10` | **Dark Reading** | [**Glucose Monitor Bugs Could Open Door to Fatal Overdoses**](https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses) |
+| `2026-12-10` | **The Hacker News** | [**Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs**](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html) |
+| `2026-12-10` | **The Hacker News** | [**Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups**](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html) |
+| `2026-12-10` | **The Hacker News** | [**Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw**](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html) |
+| `2026-12-10` | **The Hacker News** | [**F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability**](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html) |
+| `2026-12-10` | **The Hacker News** | [**Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access**](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html) |
+
+<p align="center"><code>📰 Sources: The Hacker News · Dark Reading</code> · <code>🕒 Synced 2026-12-10 (PKT)</code></p>
+<!-- INFOSEC_NEWS_END -->
+
+<!-- ░░░ GLASSMORPHISM DIVIDER ░░░ -->
+<img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/divider.svg" width="100%" alt="divider"/>
+
+---
+
+<!-- ░░░ LIVE REPO SHOWCASE (AUTO-UPDATED) ░░░ -->
 <h2 align="center">⚠️ — CLASSIFIED OPERATIONS — ⚠️</h2>
 
+<!-- REPO_SHOWCASE_START -->
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin?username=AhmerKhanNiazi&repo=Cloud-NativeApplication-CCP&theme=midnight-purple&hide_border=true&bg_color=0D0D0D&title_color=00ff41&icon_color=00ff41&text_color=ffffff" width="100%" />
-      </a>
-      <p><i>⚡ Zero-Trust AWS | Lambda | DynamoDB | FastAPI | React.js</i></p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP"><b>📂 Cloud-NativeApplication-CCP</b></a><br/>
+      <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&amp;color=00ff41&amp;labelColor=0D0D0D" alt="JavaScript" /> <code>⭐ 3</code> · <code>🍴 0</code> · <code>🕒 2026-06-18</code><br/><br/>
+      <i>A completely serverless, scalable, and highly available Cloud-Native Web Application designed and deployed on Am...</i>
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/AhmerKhanNiazi/CyberSentinelProjectJAVA">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin?username=AhmerKhanNiazi&repo=CyberSentinelProjectJAVA&theme=midnight-purple&hide_border=true&bg_color=0D0D0D&title_color=00ff41&icon_color=00ff41&text_color=ffffff" width="100%" />
-      </a>
-      <p><i>🛡️ Java Cybersecurity Suite | Intrusion Detection | Payload Analysis</i></p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AhmerKhanNiazi/CCP-DAA-Project"><b>📂 CCP-DAA-Project</b></a><br/>
+      <img src="https://img.shields.io/badge/Python-000000?style=flat-square&amp;color=00ff41&amp;labelColor=0D0D0D" alt="Python" /> <code>⭐ 3</code> · <code>🍴 0</code> · <code>🕒 2026-06-13</code><br/><br/>
+      <i>The Intelligent Emergency Routing System is a high-performance simulation engine and visual dashboard designed f...</i>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/AhmerKhanNiazi/CCP-OS-THEORY">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin?username=AhmerKhanNiazi&repo=CCP-OS-THEORY&theme=midnight-purple&hide_border=true&bg_color=0D0D0D&title_color=00ff41&icon_color=00ff41&text_color=ffffff" width="100%" />
-      </a>
-      <p><i>🐧 OS Internals | Memory Management | Thread Sync | Kernel Structures</i></p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AhmerKhanNiazi/CCP-OS-THEORY"><b>📂 CCP-OS-THEORY</b></a><br/>
+      <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&amp;color=00ff41&amp;labelColor=0D0D0D" alt="JavaScript" /> <code>⭐ 2</code> · <code>🍴 0</code> · <code>🕒 2026-06-14</code><br/><br/>
+      <i>The &quot;Smart Health Insurance Claim Processing System&quot; is an advanced Web Application specifically engineered to v...</i>
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/AhmerKhanNiazi/CCP-DAA-Project">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin?username=AhmerKhanNiazi&repo=CCP-DAA-Project&theme=midnight-purple&hide_border=true&bg_color=0D0D0D&title_color=00ff41&icon_color=00ff41&text_color=ffffff" width="100%" />
-      </a>
-      <p><i>🧠 Algorithms | Time Complexity | Data Structures | Optimization</i></p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AhmerKhanNiazi/SecureVault-Network-Security"><b>📂 SecureVault-Network-Security</b></a><br/>
+      <img src="https://img.shields.io/badge/Python-000000?style=flat-square&amp;color=00ff41&amp;labelColor=0D0D0D" alt="Python" /> <code>⭐ 1</code> · <code>🍴 0</code> · <code>🕒 2026-11-11</code><br/><br/>
+      <i>SecureVault LAN is an authenticated, hardware-accelerated, peer-to-peer cryptographic communications suite desig...</i>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec"><b>📂 VaultChainGaurd-InformationSec</b></a><br/>
+      <img src="https://img.shields.io/badge/Python-000000?style=flat-square&amp;color=00ff41&amp;labelColor=0D0D0D" alt="Python" /> <code>⭐ 1</code> · <code>🍴 0</code> · <code>🕒 2026-11-10</code><br/><br/>
+      <i>VaultChain Guard is an enterprise security suite featuring hybrid DES/RSA-2048 encryption, SHA-256 anti-tamper r...</i>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AhmerKhanNiazi/HCI-Privacy-Gaurd"><b>📂 HCI-Privacy-Gaurd</b></a><br/>
+      <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&amp;color=00ff41&amp;labelColor=0D0D0D" alt="JavaScript" /> <code>⭐ 1</code> · <code>🍴 0</code> · <code>🕒 2026-11-04</code><br/><br/>
+      <i>PrivacyGuard UX — Interactive HCI Privacy, Data Ethics &amp; Ethical AI Research Sandbox (HTML5, Tailwind CSS, ES6 JS)</i>
     </td>
   </tr>
 </table>
+
+<p align="center"><code>⚡ 10 Public Repos</code> · <code>⭐ 15 Total Stars</code> · <code>🕒 Synced 2026-12-10 (PKT)</code></p>
+<!-- REPO_SHOWCASE_END -->
+
+<!-- ░░░ GLASSMORPHISM DIVIDER ░░░ -->
+<img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/divider.svg" width="100%" alt="divider"/>
+
+---
+
+<!-- ░░░ RECENT PUBLIC ACTIVITY ░░░ -->
+<h2 align="center">📡 — LIVE ACTIVITY FEED — 📡</h2>
+
+<!-- RECENT_ACTIVITY_START -->
+| Date (PKT) | Activity | Repository |
+|---|---|---|
+| `2026-12-01` | ⭐ Starred repository | [**Cloud-NativeApplication-CCP**](https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP) |
+| `2026-11-11` | 🛠️ Active repository (Python) | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
+| `2026-11-10` | 🛠️ Active repository (Python) | [**VaultChainGaurd-InformationSec**](https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec) |
+| `2026-11-04` | 🛠️ Active repository (JavaScript) | [**HCI-Privacy-Gaurd**](https://github.com/AhmerKhanNiazi/HCI-Privacy-Gaurd) |
+| `2026-11-04` | 🛠️ Active repository (Python) | [**HCI-FOCUS-FLOW**](https://github.com/AhmerKhanNiazi/HCI-FOCUS-FLOW) |
+| `2026-10-29` | 🛠️ Active repository (JavaScript) | [**HCI-Inclusion-Kit**](https://github.com/AhmerKhanNiazi/HCI-Inclusion-Kit) |
+<!-- RECENT_ACTIVITY_END -->
 
 <!-- ░░░ GLASSMORPHISM DIVIDER ░░░ -->
 <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/divider.svg" width="100%" alt="divider"/>
@@ -267,19 +320,17 @@ Status     : [ ACTIVELY RECRUITING / OPEN TO WORK ]
 
 ---
 
-<!-- ░░░ GITHUB STATS — 100% BLACK BACKGROUND ░░░ -->
+<!-- ░░░ GITHUB STATS — 100% SELF-HOSTED GLASSMORPHISM ░░░ -->
 <h2 align="center">📊 — SYSTEM ANALYTICS — 📊</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=AhmerKhanNiazi&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=ffffff&count_private=true&rank_icon=github" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AhmerKhanNiazi&theme=matrix&hide_border=true&background=000000&fire=00ff41&ring=00ff41&sideNums=ffffff&sideLabels=aaaaaa&currStreakNum=00ff41&dates=aaaaaa&stroke=00ff41" alt="GitHub Streak" width="49%" />
+  <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/stats.svg" width="100%" alt="Self-Hosted Telemetry Stats" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=AhmerKhanNiazi&layout=donut-vertical&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=00ff41&text_color=ffffff&langs_count=8" alt="Top Languages Donut" width="32%" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=AhmerKhanNiazi&layout=compact&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=00ff41&text_color=ffffff&langs_count=8&card_width=440" alt="Top Languages" width="62%" />
+  <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/activity_matrix.svg" width="100%" alt="Self-Hosted Engineering Activity Matrix" />
 </div>
 
 <!-- ░░░ GLASSMORPHISM DIVIDER ░░░ -->
@@ -316,9 +367,9 @@ Status     : [ ACTIVELY RECRUITING / OPEN TO WORK ]
 
 ---
 
-<!-- ░░░ RANDOM QUOTE ░░░ -->
+<!-- ░░░ DAILY SELF-HOSTED QUOTE ░░░ -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="80%" />
+  <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/quote.svg" width="100%" alt="Daily Cyber Quote" />
 </div>
 
 ---

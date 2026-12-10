@@ -1,0 +1,52 @@
+{
+  "generated_date": "2026-12-10",
+  "total_kev_count": 1821,
+  "source": "CISA KEV Catalog",
+  "threats": [
+    {
+      "cve_id": "CVE-2026-23871",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "vendor_product": "Meta Platforms — WhatsApp",
+      "date_added": "2026-12-09",
+      "ransomware": "Unknown",
+      "status": "🔥 EXPLOITED",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device..."
+    },
+    {
+      "cve_id": "CVE-2026-52910",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+      "vendor_product": "Linux — Kernel",
+      "date_added": "2026-12-09",
+      "ransomware": "Unknown",
+      "status": "🔥 EXPLOITED",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization..."
+    },
+    {
+      "cve_id": "CVE-2026-142748",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "vendor_product": "Microsoft — .NET Framework",
+      "date_added": "2026-12-09",
+      "ransomware": "Unknown",
+      "status": "🔥 EXPLOITED",
+      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pi..."
+    },
+    {
+      "cve_id": "CVE-2026-145717",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "vendor_product": "F5 — BIG-IP APM",
+      "date_added": "2026-12-09",
+      "ransomware": "Unknown",
+      "status": "🔥 EXPLOITED",
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically..."
+    },
+    {
+      "cve_id": "CVE-2026-144435",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "vendor_product": "F5 — AI Guardrails and Red Team",
+      "date_added": "2026-12-09",
+      "ransomware": "Unknown",
+      "status": "🔥 EXPLOITED",
+      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configu..."
+    }
+  ]
+}

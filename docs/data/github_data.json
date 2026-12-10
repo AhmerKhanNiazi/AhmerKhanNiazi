@@ -1,0 +1,234 @@
+{
+  "generated_date": "2026-12-10",
+  "profile": {
+    "login": "AhmerKhanNiazi",
+    "name": "Ahmer Khan Niazi",
+    "avatar_url": "https://avatars.githubusercontent.com/u/112165297?v=4",
+    "html_url": "https://github.com/AhmerKhanNiazi",
+    "public_repos": 11,
+    "followers": 7,
+    "following": 4,
+    "bio": "CyberSecurity Undergrad Systems Internals | Kernel / Hardware Level Breakpointing / Software Level Breakpointing • eBPF (Em Stealthy So High)",
+    "location": "Karachi, Pakistan."
+  },
+  "stats": {
+    "total_public_repos": 10,
+    "total_stars": 15,
+    "total_forks": 0,
+    "languages": {
+      "Python": 5,
+      "JavaScript": 4,
+      "Java": 1
+    }
+  },
+  "repos": [
+    {
+      "name": "Cloud-NativeApplication-CCP",
+      "full_name": "AhmerKhanNiazi/Cloud-NativeApplication-CCP",
+      "html_url": "https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP",
+      "description": "A completely serverless, scalable, and highly available Cloud-Native Web Application designed and deployed on Amazon Web Services (AWS) using Infrastructure as Code (IaC) principles",
+      "language": "JavaScript",
+      "stargazers_count": 3,
+      "forks_count": 0,
+      "topics": [],
+      "homepage": "",
+      "created_at": "2026-06-10T08:24:10Z",
+      "updated_at": "2026-12-01T16:37:17Z",
+      "pushed_at": "2026-06-18T17:31:34Z"
+    },
+    {
+      "name": "CCP-DAA-Project",
+      "full_name": "AhmerKhanNiazi/CCP-DAA-Project",
+      "html_url": "https://github.com/AhmerKhanNiazi/CCP-DAA-Project",
+      "description": "The Intelligent Emergency Routing System is a high-performance simulation engine and visual dashboard designed for the city of Karachi. ",
+      "language": "Python",
+      "stargazers_count": 3,
+      "forks_count": 0,
+      "topics": [],
+      "homepage": "",
+      "created_at": "2026-06-05T14:15:56Z",
+      "updated_at": "2026-07-27T18:12:56Z",
+      "pushed_at": "2026-06-13T18:13:16Z"
+    },
+    {
+      "name": "CCP-OS-THEORY",
+      "full_name": "AhmerKhanNiazi/CCP-OS-THEORY",
+      "html_url": "https://github.com/AhmerKhanNiazi/CCP-OS-THEORY",
+      "description": "The \"Smart Health Insurance Claim Processing System\" is an advanced Web Application specifically engineered to visually demonstrate Operating System (OS) Concepts. ",
+      "language": "JavaScript",
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "topics": [],
+      "homepage": "",
+      "created_at": "2026-06-05T12:38:09Z",
+      "updated_at": "2026-07-27T18:13:06Z",
+      "pushed_at": "2026-06-14T14:48:09Z"
+    },
+    {
+      "name": "SecureVault-Network-Security",
+      "full_name": "AhmerKhanNiazi/SecureVault-Network-Security",
+      "html_url": "https://github.com/AhmerKhanNiazi/SecureVault-Network-Security",
+      "description": "SecureVault LAN is an authenticated, hardware-accelerated, peer-to-peer cryptographic communications suite designed for local area networks (LAN / Wi-Fi).",
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": [],
+      "homepage": "",
+      "created_at": "2026-11-10T05:02:05Z",
+      "updated_at": "2026-11-14T09:45:28Z",
+      "pushed_at": "2026-11-11T14:29:23Z"
+    },
+    {
+      "name": "VaultChainGaurd-InformationSec",
+      "full_name": "AhmerKhanNiazi/VaultChainGaurd-InformationSec",
+      "html_url": "https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec",
+      "description": "VaultChain Guard is an enterprise security suite featuring hybrid DES/RSA-2048 encryption, SHA-256 anti-tamper radar verification, classical cipher workstations, and automated HTTP security header auditing in a responsive liquidmorphic obsidian GUI.",
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": [],
+      "homepage": "",
+      "created_at": "2026-11-10T12:10:31Z",
+      "updated_at": "2026-11-14T09:45:29Z",
+      "pushed_at": "2026-11-10T12:15:23Z"
+    },
+    {
+      "name": "HCI-Privacy-Gaurd",
+      "full_name": "AhmerKhanNiazi/HCI-Privacy-Gaurd",
+      "html_url": "https://github.com/AhmerKhanNiazi/HCI-Privacy-Gaurd",
+      "description": "PrivacyGuard UX — Interactive HCI Privacy, Data Ethics & Ethical AI Research Sandbox (HTML5, Tailwind CSS, ES6 JS)",
+      "language": "JavaScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": [
+        "ethical-ai",
+        "hci",
+        "javascript",
+        "privacy",
+        "ux-design"
+      ],
+      "homepage": "",
+      "created_at": "2026-10-16T14:58:43Z",
+      "updated_at": "2026-12-03T11:20:27Z",
+      "pushed_at": "2026-11-04T18:03:02Z"
+    },
+    {
+      "name": "HCI-FOCUS-FLOW",
+      "full_name": "AhmerKhanNiazi/HCI-FOCUS-FLOW",
+      "html_url": "https://github.com/AhmerKhanNiazi/HCI-FOCUS-FLOW",
+      "description": "Dynamic Circadian Adaptation Engine",
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": [],
+      "homepage": "",
+      "created_at": "2026-10-16T14:48:34Z",
+      "updated_at": "2026-11-14T09:45:36Z",
+      "pushed_at": "2026-11-04T16:20:07Z"
+    },
+    {
+      "name": "HCI-Inclusion-Kit",
+      "full_name": "AhmerKhanNiazi/HCI-Inclusion-Kit",
+      "html_url": "https://github.com/AhmerKhanNiazi/HCI-Inclusion-Kit",
+      "description": "InclusionKit — WCAG 2.1 AA/AAA Accessibility & Cross-Modal Visual Haptic Emulation HCI Platform",
+      "language": "JavaScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": [
+        "accessibility",
+        "hci",
+        "inclusive-design",
+        "javascript",
+        "wcag"
+      ],
+      "homepage": "",
+      "created_at": "2026-10-16T14:58:13Z",
+      "updated_at": "2026-12-03T11:20:29Z",
+      "pushed_at": "2026-10-29T14:44:28Z"
+    },
+    {
+      "name": "BioHarvest-Sim-Matrix-Based-Population-Dynamics-Sustainable-Yield-Optimization-System",
+      "full_name": "AhmerKhanNiazi/BioHarvest-Sim-Matrix-Based-Population-Dynamics-Sustainable-Yield-Optimization-System",
+      "html_url": "https://github.com/AhmerKhanNiazi/BioHarvest-Sim-Matrix-Based-Population-Dynamics-Sustainable-Yield-Optimization-System",
+      "description": "BioHarvest-Sim is an enterprise-grade Python simulation platform for age-structured animal population modeling. Developed as a Complex Computing Project (CCP) under ISO/IEC/IEEE 12207 standards.",
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": [],
+      "homepage": "",
+      "created_at": "2026-09-07T09:12:01Z",
+      "updated_at": "2026-11-14T09:45:34Z",
+      "pushed_at": "2026-09-07T13:35:10Z"
+    },
+    {
+      "name": "CyberSentinelProjectJAVA",
+      "full_name": "AhmerKhanNiazi/CyberSentinelProjectJAVA",
+      "html_url": "https://github.com/AhmerKhanNiazi/CyberSentinelProjectJAVA",
+      "description": "CyberSentinel Pro — Autonomous Network Security & Penetration Testing Desktop Toolkit in Java",
+      "language": "Java",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": [
+        "cybersecurity",
+        "java",
+        "network-security",
+        "nmap",
+        "penetration-testing"
+      ],
+      "homepage": "",
+      "created_at": "2026-05-13T15:25:12Z",
+      "updated_at": "2026-12-03T11:20:30Z",
+      "pushed_at": "2026-07-15T10:29:47Z"
+    }
+  ],
+  "recent_activity": [
+    {
+      "date": "2026-12-01",
+      "icon": "⭐",
+      "action": "Starred",
+      "repo_name": "Cloud-NativeApplication-CCP",
+      "repo_url": "https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP",
+      "detail": "Starred repository"
+    },
+    {
+      "date": "2026-11-11",
+      "icon": "🛠️",
+      "action": "Updated",
+      "repo_name": "SecureVault-Network-Security",
+      "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-Network-Security",
+      "detail": "Active repository (Python)"
+    },
+    {
+      "date": "2026-11-10",
+      "icon": "🛠️",
+      "action": "Updated",
+      "repo_name": "VaultChainGaurd-InformationSec",
+      "repo_url": "https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec",
+      "detail": "Active repository (Python)"
+    },
+    {
+      "date": "2026-11-04",
+      "icon": "🛠️",
+      "action": "Updated",
+      "repo_name": "HCI-Privacy-Gaurd",
+      "repo_url": "https://github.com/AhmerKhanNiazi/HCI-Privacy-Gaurd",
+      "detail": "Active repository (JavaScript)"
+    },
+    {
+      "date": "2026-11-04",
+      "icon": "🛠️",
+      "action": "Updated",
+      "repo_name": "HCI-FOCUS-FLOW",
+      "repo_url": "https://github.com/AhmerKhanNiazi/HCI-FOCUS-FLOW",
+      "detail": "Active repository (Python)"
+    },
+    {
+      "date": "2026-10-29",
+      "icon": "🛠️",
+      "action": "Updated",
+      "repo_name": "HCI-Inclusion-Kit",
+      "repo_url": "https://github.com/AhmerKhanNiazi/HCI-Inclusion-Kit",
+      "detail": "Active repository (JavaScript)"
+    }
+  ]
+}
