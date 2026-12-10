@@ -1,4 +1,4 @@
-"""Generate clean dual-theme (dark & light) editorial SVGs from local snapshots."""
+"""Generate 12 dual-theme (dark & light) editorial SVGs for the GitHub profile README."""
 
 from __future__ import annotations
 
@@ -40,6 +40,72 @@ PALETTES: dict[str, dict[str, Any]] = {
         "bars": ["#111111", "#404040", "#71717a", "#a1a1aa", "#d4d4d8"],
     },
 }
+
+CAPABILITIES: list[tuple[str, str, str, str, str]] = [
+    (
+        "Anti-Cheat & Hypervisor",
+        "RING-1",
+        "Detection vector analysis for EAC, BattlEye & ACE.",
+        "HWBP scanning, EL2 stealth & memory integrity.",
+        "EAC · BattlEye · Hypervisor",
+    ),
+    (
+        "Kernel Engineering",
+        "KMDF / WDM",
+        "Windows NTOSKRNL internals (EPROCESS / PEB / TEB).",
+        "Kernel drivers, PatchGuard research & ARM64 hooking.",
+        "NTOSKRNL · KPP · UEFI",
+    ),
+    (
+        "Hardware DMA & Firmware",
+        "FPGA",
+        "Direct Memory Access via FPGA (Raptor / Screamer).",
+        "Physical RAM inspection over PCIe & SMM security.",
+        "PCIe Leech · FPGA · SMM",
+    ),
+    (
+        "Reverse Engineering",
+        "10K+ EXEC/S",
+        "Static & batch binary analysis in IDA Pro & Ghidra.",
+        "AFL++ coverage fuzzing & Angr / Z3 symbolic exec.",
+        "IDA Pro · Ghidra · AFL++ · Z3",
+    ),
+    (
+        "Serverless Cloud Arch",
+        "AWS",
+        "Serverless deployments on API Gateway, Lambda & Fargate.",
+        "Zero-Trust IAM, DynamoDB, Terraform IaC & Docker.",
+        "AWS · Terraform · Docker",
+    ),
+    (
+        "Dynamic Instrumentation",
+        "eBPF",
+        "Frida instrumentation & SSL pinning bypass workflows.",
+        "eBPF kernel/user tracing via kprobes, uprobes & XDP.",
+        "Frida · eBPF · kprobes",
+    ),
+]
+
+STACK_COLUMNS: list[tuple[str, list[str], int, int]] = [
+    (
+        "01 // LANGUAGES",
+        ["C++", "C", "Python", "Rust", "Go", "Java", "JS", "TS", "Bash", "React", "Node", "SQL"],
+        3,
+        22,
+    ),
+    (
+        "02 // CLOUD & INFRA",
+        ["AWS", "Terraform", "Docker", "Kubernetes", "GH Actions", "Linux"],
+        2,
+        30,
+    ),
+    (
+        "03 // EXPLOITATION & RE",
+        ["IDA Pro", "Ghidra", "Frida", "AFL++", "Angr / Z3", "eBPF", "PCILeech", "WinDbg"],
+        2,
+        22,
+    ),
+]
 
 QUOTES: list[tuple[str, str]] = [
     ("Simplicity is prerequisite for reliability.", "Edsger W. Dijkstra"),
@@ -107,6 +173,139 @@ def render_editorial_shell(
 {inner_body}
 </svg>
 """
+
+
+def build_header_svg(data: dict[str, Any], palette: dict[str, Any]) -> str:
+    """Render 900x260 asymmetric editorial hero card with privilege ring diagram."""
+    stats = data.get("stats") or {}
+    total_repos = int(stats.get("total_public_repos", 0))
+    total_stars = int(stats.get("total_stars", 0))
+    center_meta = f"{total_repos} Public Repos · ★ {total_stars} Total Stars"
+
+    return f"""<svg viewBox="0 0 900 260" width="900" height="260" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .pulse {{ animation: pulse 2.4s ease-in-out infinite; }}
+    @keyframes pulse {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}
+  </style>
+  <rect width="900" height="260" fill="{palette["bg"]}"/>
+  <rect x="20" y="16" width="860" height="228" rx="14" fill="{palette["card"]}" stroke="{palette["border"]}" stroke-width="1"/>
+
+  <!-- Top Eyebrow & Availability -->
+  <text x="48" y="44" font-family="'Courier New',monospace" font-size="10.5" fill="{palette["muted"]}" letter-spacing="1">KARACHI, PAKISTAN · CYBER SECURITY</text>
+  <circle class="pulse" cx="732" cy="40.5" r="3.5" fill="{palette["text"]}"/>
+  <text x="744" y="44" font-family="'Courier New',monospace" font-size="10.5" fill="{palette["text"]}" letter-spacing="0.8">OPEN TO WORK</text>
+
+  <!-- Left Editorial Identity -->
+  <text x="48" y="114"
+        font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+        font-weight="700"
+        font-size="42"
+        letter-spacing="-1"
+        fill="{palette["text"]}">Ahmer Khan Niazi</text>
+  <text x="48" y="146"
+        font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+        font-weight="500"
+        font-size="14"
+        fill="{palette["muted"]}">Kernel Engineer  ·  Cloud-Native Architect  ·  Security Researcher</text>
+  <text x="48" y="176"
+        font-family="'Courier New',monospace"
+        font-size="11"
+        fill="{palette["subtle"]}">OS Internals · Zero-Trust AWS · Reverse Engineering · Systems Security</text>
+
+  <!-- Right Privilege Ring Architecture Diagram -->
+  <rect x="608" y="64" width="246" height="126" rx="10" fill="{palette["sub"]}" stroke="{palette["border"]}" stroke-width="1"/>
+  <text x="622" y="81" font-family="'Courier New',monospace" font-size="8.5" fill="{palette["subtle"]}" letter-spacing="0.9">PRIVILEGE ARCHITECTURE</text>
+
+  <rect x="622" y="90" width="218" height="90" rx="7" fill="{palette["card"]}" stroke="{palette["border"]}" stroke-width="1"/>
+  <text x="632" y="104" font-family="'Courier New',monospace" font-size="8.5" fill="{palette["muted"]}">USERLAND · RING-3</text>
+
+  <rect x="634" y="111" width="194" height="63" rx="6" fill="{palette["sub"]}" stroke="{palette["border"]}" stroke-width="1"/>
+  <text x="644" y="125" font-family="'Courier New',monospace" font-size="8.5" fill="{palette["muted"]}">KERNEL · RING-0 / eBPF</text>
+
+  <rect x="646" y="132" width="170" height="36" rx="5" fill="{palette["card"]}" stroke="{palette["muted"]}" stroke-width="0.9"/>
+  <text x="656" y="145" font-family="'Courier New',monospace" font-size="8.5" fill="{palette["text"]}">HYPERVISOR · EL2</text>
+
+  <rect x="658" y="150" width="146" height="14" rx="3.5" fill="{palette["text"]}"/>
+  <text x="731" y="160" text-anchor="middle" font-family="'Courier New',monospace" font-weight="700" font-size="8" fill="{palette["bg"]}">HARDWARE · DMA / PCIe</text>
+
+  <!-- Bottom Metadata Bar -->
+  <line x1="48" y1="206" x2="852" y2="206" stroke="{palette["hairline"]}" stroke-width="1"/>
+  <text x="48" y="228" font-family="'Courier New',monospace" font-size="10" fill="{palette["subtle"]}">github.com/AhmerKhanNiazi</text>
+  <text x="450" y="228" text-anchor="middle" font-family="'Courier New',monospace" font-size="10" fill="{palette["muted"]}">{html.escape(center_meta)}</text>
+  <text x="852" y="228" text-anchor="end" font-family="'Courier New',monospace" font-size="10" fill="{palette["muted"]}">ahmerkhanniazi.github.io/AhmerKhanNiazi</text>
+</svg>
+"""
+
+
+def build_capabilities_svg(palette: dict[str, Any]) -> str:
+    """Render 900x340 2x3 capabilities bento grid SVG."""
+    parts: list[str] = []
+    for idx, (title, pill, line1, line2, tags) in enumerate(CAPABILITIES):
+        col = idx % 2
+        row = idx // 2
+        x = 42 + col * 418
+        y = 54 + row * 80
+        parts.append(
+            f"""  <rect x="{x}" y="{y}" width="398" height="72" rx="8" fill="{palette["sub"]}" stroke="{palette["border"]}" stroke-width="1"/>
+  <text x="{x + 14}" y="{y + 20}" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="12.5" fill="{palette["text"]}">{html.escape(title)}</text>
+  <text x="{x + 384}" y="{y + 19}" text-anchor="end" font-family="'Courier New',monospace" font-size="9" fill="{palette["muted"]}">{html.escape(pill)}</text>
+  <text x="{x + 14}" y="{y + 37}" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="{palette["muted"]}">{html.escape(line1)}</text>
+  <text x="{x + 14}" y="{y + 50}" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="{palette["muted"]}">{html.escape(line2)}</text>
+  <text x="{x + 14}" y="{y + 64}" font-family="'Courier New',monospace" font-size="8.8" fill="{palette["subtle"]}">{html.escape(tags)}</text>"""
+        )
+
+    return render_editorial_shell(
+        width=900,
+        height=340,
+        top_left="CORE CAPABILITIES",
+        top_right="SYSTEMS · SECURITY · CLOUD",
+        bottom_left="github.com/AhmerKhanNiazi",
+        bottom_right="6 FOCUS DOMAINS",
+        inner_body="\n".join(parts),
+        palette=palette,
+    )
+
+
+def build_stack_svg(palette: dict[str, Any]) -> str:
+    """Render 900x250 3-column tech stack blueprint SVG."""
+    parts: list[str] = []
+    col_width = 262
+    col_gap = 16
+
+    for col_idx, (heading, items, per_row, pill_h) in enumerate(STACK_COLUMNS):
+        cx = 42 + col_idx * (col_width + col_gap)
+        cy = 54
+        parts.append(
+            f"""  <rect x="{cx}" y="{cy}" width="{col_width}" height="146" rx="8" fill="{palette["sub"]}" stroke="{palette["border"]}" stroke-width="1"/>
+  <text x="{cx + 14}" y="{cy + 22}" font-family="'Courier New',monospace" font-weight="700" font-size="10" fill="{palette["text"]}" letter-spacing="0.6">{html.escape(heading)}</text>"""
+        )
+
+        inner_pad = 14
+        gap = 8
+        pill_w = (col_width - inner_pad * 2 - gap * (per_row - 1)) // per_row
+        start_y = cy + 34
+        row_step = pill_h + 7
+
+        for item_idx, label in enumerate(items):
+            r = item_idx // per_row
+            c = item_idx % per_row
+            px = cx + inner_pad + c * (pill_w + gap)
+            py = start_y + r * row_step
+            parts.append(
+                f"""  <rect x="{px}" y="{py}" width="{pill_w}" height="{pill_h}" rx="5" fill="{palette["card"]}" stroke="{palette["border"]}" stroke-width="0.8"/>
+  <text x="{px + pill_w / 2:.1f}" y="{py + pill_h / 2 + 3.5:.1f}" text-anchor="middle" font-family="'Courier New',monospace" font-size="9.5" fill="{palette["text"]}">{html.escape(label)}</text>"""
+            )
+
+    return render_editorial_shell(
+        width=900,
+        height=250,
+        top_left="TECH STACK & TOOLING",
+        top_right="LANGUAGES · INFRA · RE",
+        bottom_left="github.com/AhmerKhanNiazi",
+        bottom_right="SYSTEMS TO CLOUD",
+        inner_body="\n".join(parts),
+        palette=palette,
+    )
 
 
 def build_stats_svg(data: dict[str, Any], palette: dict[str, Any]) -> str:
@@ -320,6 +519,15 @@ def main() -> int:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     for mode, suffix in [("dark", ""), ("light", "-light")]:
         palette = PALETTES[mode]
+        (ASSETS_DIR / f"header{suffix}.svg").write_text(
+            build_header_svg(data, palette), encoding="utf-8"
+        )
+        (ASSETS_DIR / f"capabilities{suffix}.svg").write_text(
+            build_capabilities_svg(palette), encoding="utf-8"
+        )
+        (ASSETS_DIR / f"stack{suffix}.svg").write_text(
+            build_stack_svg(palette), encoding="utf-8"
+        )
         (ASSETS_DIR / f"stats{suffix}.svg").write_text(
             build_stats_svg(data, palette), encoding="utf-8"
         )
@@ -330,7 +538,7 @@ def main() -> int:
             build_quote_svg(generated_date, palette), encoding="utf-8"
         )
 
-    print("Generated dark & light SVGs (stats, activity_matrix, quote) successfully.")
+    print("Generated 12 dual-theme SVGs (header, capabilities, stack, stats, activity_matrix, quote) successfully.")
     return 0
 
 

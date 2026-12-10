@@ -1,0 +1,48 @@
+<svg viewBox="0 0 900 340" width="900" height="340" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="340" fill="#000000"/>
+  <rect x="20" y="16" width="860" height="308" rx="14" fill="#0a0a0a" stroke="#27272a" stroke-width="1"/>
+
+  <!-- Header & Footer Meta -->
+  <text x="42" y="40" font-family="'Courier New',monospace" font-size="10" fill="#a1a1aa" letter-spacing="0.8">CORE CAPABILITIES</text>
+  <text x="858" y="40" text-anchor="end" font-family="'Courier New',monospace" font-size="10" fill="#71717a" letter-spacing="0.6">SYSTEMS · SECURITY · CLOUD</text>
+  <line x1="42" y1="296" x2="858" y2="296" stroke="#1c1c1f" stroke-width="1"/>
+  <text x="42" y="313" font-family="'Courier New',monospace" font-size="9.5" fill="#71717a">github.com/AhmerKhanNiazi</text>
+  <text x="858" y="313" text-anchor="end" font-family="'Courier New',monospace" font-size="9.5" fill="#a1a1aa">6 FOCUS DOMAINS</text>
+
+  <rect x="42" y="54" width="398" height="72" rx="8" fill="#141414" stroke="#27272a" stroke-width="1"/>
+  <text x="56" y="74" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="12.5" fill="#ffffff">Anti-Cheat &amp; Hypervisor</text>
+  <text x="426" y="73" text-anchor="end" font-family="'Courier New',monospace" font-size="9" fill="#a1a1aa">RING-1</text>
+  <text x="56" y="91" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">Detection vector analysis for EAC, BattlEye &amp; ACE.</text>
+  <text x="56" y="104" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">HWBP scanning, EL2 stealth &amp; memory integrity.</text>
+  <text x="56" y="118" font-family="'Courier New',monospace" font-size="8.8" fill="#71717a">EAC · BattlEye · Hypervisor</text>
+  <rect x="460" y="54" width="398" height="72" rx="8" fill="#141414" stroke="#27272a" stroke-width="1"/>
+  <text x="474" y="74" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="12.5" fill="#ffffff">Kernel Engineering</text>
+  <text x="844" y="73" text-anchor="end" font-family="'Courier New',monospace" font-size="9" fill="#a1a1aa">KMDF / WDM</text>
+  <text x="474" y="91" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">Windows NTOSKRNL internals (EPROCESS / PEB / TEB).</text>
+  <text x="474" y="104" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">Kernel drivers, PatchGuard research &amp; ARM64 hooking.</text>
+  <text x="474" y="118" font-family="'Courier New',monospace" font-size="8.8" fill="#71717a">NTOSKRNL · KPP · UEFI</text>
+  <rect x="42" y="134" width="398" height="72" rx="8" fill="#141414" stroke="#27272a" stroke-width="1"/>
+  <text x="56" y="154" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="12.5" fill="#ffffff">Hardware DMA &amp; Firmware</text>
+  <text x="426" y="153" text-anchor="end" font-family="'Courier New',monospace" font-size="9" fill="#a1a1aa">FPGA</text>
+  <text x="56" y="171" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">Direct Memory Access via FPGA (Raptor / Screamer).</text>
+  <text x="56" y="184" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">Physical RAM inspection over PCIe &amp; SMM security.</text>
+  <text x="56" y="198" font-family="'Courier New',monospace" font-size="8.8" fill="#71717a">PCIe Leech · FPGA · SMM</text>
+  <rect x="460" y="134" width="398" height="72" rx="8" fill="#141414" stroke="#27272a" stroke-width="1"/>
+  <text x="474" y="154" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="12.5" fill="#ffffff">Reverse Engineering</text>
+  <text x="844" y="153" text-anchor="end" font-family="'Courier New',monospace" font-size="9" fill="#a1a1aa">10K+ EXEC/S</text>
+  <text x="474" y="171" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">Static &amp; batch binary analysis in IDA Pro &amp; Ghidra.</text>
+  <text x="474" y="184" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">AFL++ coverage fuzzing &amp; Angr / Z3 symbolic exec.</text>
+  <text x="474" y="198" font-family="'Courier New',monospace" font-size="8.8" fill="#71717a">IDA Pro · Ghidra · AFL++ · Z3</text>
+  <rect x="42" y="214" width="398" height="72" rx="8" fill="#141414" stroke="#27272a" stroke-width="1"/>
+  <text x="56" y="234" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="12.5" fill="#ffffff">Serverless Cloud Arch</text>
+  <text x="426" y="233" text-anchor="end" font-family="'Courier New',monospace" font-size="9" fill="#a1a1aa">AWS</text>
+  <text x="56" y="251" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">Serverless deployments on API Gateway, Lambda &amp; Fargate.</text>
+  <text x="56" y="264" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">Zero-Trust IAM, DynamoDB, Terraform IaC &amp; Docker.</text>
+  <text x="56" y="278" font-family="'Courier New',monospace" font-size="8.8" fill="#71717a">AWS · Terraform · Docker</text>
+  <rect x="460" y="214" width="398" height="72" rx="8" fill="#141414" stroke="#27272a" stroke-width="1"/>
+  <text x="474" y="234" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="12.5" fill="#ffffff">Dynamic Instrumentation</text>
+  <text x="844" y="233" text-anchor="end" font-family="'Courier New',monospace" font-size="9" fill="#a1a1aa">eBPF</text>
+  <text x="474" y="251" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">Frida instrumentation &amp; SSL pinning bypass workflows.</text>
+  <text x="474" y="264" font-family="'Inter',-apple-system,sans-serif" font-size="10" fill="#a1a1aa">eBPF kernel/user tracing via kprobes, uprobes &amp; XDP.</text>
+  <text x="474" y="278" font-family="'Courier New',monospace" font-size="8.8" fill="#71717a">Frida · eBPF · kprobes</text>
+</svg>

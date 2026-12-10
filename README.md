@@ -11,19 +11,30 @@
 </div>
 
 <p align="center">
-  <i>Deconstructing OS internals, building zero-trust AWS serverless infrastructure, and engineering human-centered security tooling.</i><br/>
-  <code>Karachi, Pakistan</code> · <code>IQRA University (Cyber Security)</code> · <code>Open To Work</code>
+  <i>Deconstructing OS internals, building zero-trust AWS serverless infrastructure, and engineering human-centered security tooling.</i>
 </p>
 
 <p align="center">
   <a href="https://ahmerkhanniazi.github.io/AhmerKhanNiazi/">
-    <img src="https://img.shields.io/badge/Interactive_Portfolio-Open-ffffff?style=for-the-badge&logo=gnubash&logoColor=000000&labelColor=111111" alt="Interactive Portfolio" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Interactive_Portfolio-Open-ffffff?style=for-the-badge&logo=gnubash&logoColor=000000&labelColor=111111" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Interactive_Portfolio-Open-111111?style=for-the-badge&logo=gnubash&logoColor=ffffff&labelColor=52525b" />
+      <img src="https://img.shields.io/badge/Interactive_Portfolio-Open-ffffff?style=for-the-badge&logo=gnubash&logoColor=000000&labelColor=111111" alt="Interactive Portfolio" />
+    </picture>
   </a>
   <a href="https://linkedin.com/in/AhmerKhanNiazi">
-    <img src="https://img.shields.io/badge/LinkedIn-AhmerKhanNiazi-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=27272a" alt="LinkedIn" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-AhmerKhanNiazi-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=27272a" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-AhmerKhanNiazi-f4f4f5?style=for-the-badge&logo=linkedin&logoColor=111111&labelColor=e4e4e7" />
+      <img src="https://img.shields.io/badge/LinkedIn-AhmerKhanNiazi-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=27272a" alt="LinkedIn" />
+    </picture>
   </a>
   <a href="https://instagram.com/igahmerkhan">
-    <img src="https://img.shields.io/badge/Instagram-@igahmerkhan-111111?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=27272a" alt="Instagram" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Instagram-@igahmerkhan-111111?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=27272a" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Instagram-@igahmerkhan-f4f4f5?style=for-the-badge&logo=instagram&logoColor=111111&labelColor=e4e4e7" />
+      <img src="https://img.shields.io/badge/Instagram-@igahmerkhan-111111?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=27272a" alt="Instagram" />
+    </picture>
   </a>
 </p>
 
@@ -31,8 +42,9 @@
   <a href="#selected-repositories">Projects</a> ·
   <a href="#intelligence-hub">Intel Hub</a> ·
   <a href="#core-capabilities">Capabilities</a> ·
-  <a href="#tech-stack--tooling">Tech Stack</a> ·
-  <a href="#system-analytics">Analytics</a>
+  <a href="#tech-stack">Stack</a> ·
+  <a href="#system-analytics">Analytics</a> ·
+  <a href="#theme-preview">Theme</a>
 </p>
 
 <div align="center">
@@ -50,36 +62,36 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP"><b>Cloud-NativeApplication-CCP</b></a><br/>
-      <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" alt="JavaScript" /> <code>★ 3</code> · <code>⑂ 0</code> · <code>2026-06-18</code><br/><br/>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/JavaScript-e4e4e7?style=flat-square" /><img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" alt="JavaScript" /></picture> <code>★ 3</code> · <code>⑂ 0</code> · <code>2026-06-18</code><br/><br/>
       <i>A completely serverless, scalable, and highly available Cloud-Native Web Application designed and deployed on Am...</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AhmerKhanNiazi/CCP-DAA-Project"><b>CCP-DAA-Project</b></a><br/>
-      <img src="https://img.shields.io/badge/Python-18181b?style=flat-square" alt="Python" /> <code>★ 3</code> · <code>⑂ 0</code> · <code>2026-06-13</code><br/><br/>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-18181b?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-e4e4e7?style=flat-square" /><img src="https://img.shields.io/badge/Python-18181b?style=flat-square" alt="Python" /></picture> <code>★ 3</code> · <code>⑂ 0</code> · <code>2026-06-13</code><br/><br/>
       <i>The Intelligent Emergency Routing System is a high-performance simulation engine and visual dashboard designed f...</i>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AhmerKhanNiazi/CCP-OS-THEORY"><b>CCP-OS-THEORY</b></a><br/>
-      <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" alt="JavaScript" /> <code>★ 2</code> · <code>⑂ 0</code> · <code>2026-06-14</code><br/><br/>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/JavaScript-e4e4e7?style=flat-square" /><img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" alt="JavaScript" /></picture> <code>★ 2</code> · <code>⑂ 0</code> · <code>2026-06-14</code><br/><br/>
       <i>The &quot;Smart Health Insurance Claim Processing System&quot; is an advanced Web Application specifically engineered to v...</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AhmerKhanNiazi/SecureVault-Network-Security"><b>SecureVault-Network-Security</b></a><br/>
-      <img src="https://img.shields.io/badge/Python-18181b?style=flat-square" alt="Python" /> <code>★ 1</code> · <code>⑂ 0</code> · <code>2026-11-11</code><br/><br/>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-18181b?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-e4e4e7?style=flat-square" /><img src="https://img.shields.io/badge/Python-18181b?style=flat-square" alt="Python" /></picture> <code>★ 1</code> · <code>⑂ 0</code> · <code>2026-11-11</code><br/><br/>
       <i>SecureVault LAN is an authenticated, hardware-accelerated, peer-to-peer cryptographic communications suite desig...</i>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec"><b>VaultChainGaurd-InformationSec</b></a><br/>
-      <img src="https://img.shields.io/badge/Python-18181b?style=flat-square" alt="Python" /> <code>★ 1</code> · <code>⑂ 0</code> · <code>2026-11-10</code><br/><br/>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-18181b?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-e4e4e7?style=flat-square" /><img src="https://img.shields.io/badge/Python-18181b?style=flat-square" alt="Python" /></picture> <code>★ 1</code> · <code>⑂ 0</code> · <code>2026-11-10</code><br/><br/>
       <i>VaultChain Guard is an enterprise security suite featuring hybrid DES/RSA-2048 encryption, SHA-256 anti-tamper r...</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AhmerKhanNiazi/HCI-Privacy-Gaurd"><b>HCI-Privacy-Gaurd</b></a><br/>
-      <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" alt="JavaScript" /> <code>★ 1</code> · <code>⑂ 0</code> · <code>2026-11-04</code><br/><br/>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/JavaScript-e4e4e7?style=flat-square" /><img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" alt="JavaScript" /></picture> <code>★ 1</code> · <code>⑂ 0</code> · <code>2026-11-04</code><br/><br/>
       <i>PrivacyGuard UX — Interactive HCI Privacy, Data Ethics &amp; Ethical AI Research Sandbox (HTML5, Tailwind CSS, ES6 JS)</i>
     </td>
   </tr>
@@ -106,11 +118,11 @@
 | Date (PKT) | Activity | Repository |
 |---|---|---|
 | `2026-12-01` | **Starred** · Starred repository | [**Cloud-NativeApplication-CCP**](https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP) |
-| `2026-11-11` | **Push** · Pushed 6 commits | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
-| `2026-11-11` | **Release** · Published release `v3.0.0` | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
-| `2026-11-10` | **Push** · Pushed 1 commit to `main` | [**VaultChainGaurd-InformationSec**](https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec) |
-| `2026-11-10` | **Create** · Created branch `main` | [**VaultChainGaurd-InformationSec**](https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec) |
-| `2026-11-10` | **Create** · Created branch `main` | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
+| `2026-11-11` | **Updated** · Active repository (Python) | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
+| `2026-11-10` | **Updated** · Active repository (Python) | [**VaultChainGaurd-InformationSec**](https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec) |
+| `2026-11-04` | **Updated** · Active repository (JavaScript) | [**HCI-Privacy-Gaurd**](https://github.com/AhmerKhanNiazi/HCI-Privacy-Gaurd) |
+| `2026-11-04` | **Updated** · Active repository (Python) | [**HCI-FOCUS-FLOW**](https://github.com/AhmerKhanNiazi/HCI-FOCUS-FLOW) |
+| `2026-10-29` | **Updated** · Active repository (JavaScript) | [**HCI-Inclusion-Kit**](https://github.com/AhmerKhanNiazi/HCI-Inclusion-Kit) |
 <!-- RECENT_ACTIVITY_END -->
 
 </details>
@@ -162,68 +174,13 @@
 
 <h2 id="core-capabilities" align="center">Core Capabilities</h2>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Anti-Cheat &amp; Hypervisor Research</h3>
-      <p align="center">Detection vector analysis and evasion research for <b>EAC, BattlEye, and Tencent ACE</b>.<br/>HWBP scanning, hypervisor (EL2/Ring-1) stealth, and memory integrity research.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/EAC-Research-18181b?style=flat-square" alt="EAC" />
-        <img src="https://img.shields.io/badge/BattlEye-Analysis-18181b?style=flat-square" alt="BattlEye" />
-        <img src="https://img.shields.io/badge/Ring--1-Hypervisor-18181b?style=flat-square" alt="Ring-1" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Kernel Engineering</h3>
-      <p align="center">Windows <b>NTOSKRNL</b> internals (EPROCESS/PEB/TEB),<br/>KMDF/WDM driver development, PatchGuard research,<br/>and Android ARM32/ARM64 inline hooking.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/NTOSKRNL-Internals-18181b?style=flat-square" alt="NTOSKRNL" />
-        <img src="https://img.shields.io/badge/KMDF-WDM-18181b?style=flat-square" alt="KMDF" />
-        <img src="https://img.shields.io/badge/UEFI-SMM-18181b?style=flat-square" alt="UEFI" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Hardware DMA &amp; Firmware</h3>
-      <p align="center">Direct Memory Access via <b>FPGA (Raptor/Screamer)</b> reading<br/>physical memory over PCIe alongside UEFI/SMM firmware security workflows.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PCIe-DMA-18181b?style=flat-square" alt="PCIe" />
-        <img src="https://img.shields.io/badge/FPGA-Hardware-18181b?style=flat-square" alt="FPGA" />
-        <img src="https://img.shields.io/badge/Firmware-UEFI-18181b?style=flat-square" alt="Firmware" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Reverse Engineering &amp; Fuzzing</h3>
-      <p align="center">Binary analysis in <b>IDA Pro &amp; Ghidra</b> (headless scripting),<br/>AFL++ coverage-guided fuzzing at 10,000+ execs/sec,<br/>and Angr/Z3 symbolic execution.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/IDA_Pro-Analysis-18181b?style=flat-square" alt="IDA Pro" />
-        <img src="https://img.shields.io/badge/AFL++-10K%2Fsec-18181b?style=flat-square" alt="AFL++" />
-        <img src="https://img.shields.io/badge/Ghidra-Z3-18181b?style=flat-square" alt="Ghidra" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Serverless Cloud Architecture</h3>
-      <p align="center">Scalable <b>AWS Serverless</b> deployments (API Gateway, Lambda, Fargate),<br/>Zero-Trust IAM, DynamoDB, Terraform IaC, and Docker CI/CD.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/AWS-Serverless-18181b?style=flat-square" alt="AWS" />
-        <img src="https://img.shields.io/badge/Terraform-IaC-18181b?style=flat-square" alt="Terraform" />
-        <img src="https://img.shields.io/badge/Docker-CI%2FCD-18181b?style=flat-square" alt="Docker" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Dynamic Instrumentation</h3>
-      <p align="center"><b>Frida</b> dynamic instrumentation (SSL pinning bypass,<br/>native memory patching) &amp; eBPF kernel/user tracing<br/>via kprobes, uprobes, and XDP.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Frida-Instrumentation-18181b?style=flat-square" alt="Frida" />
-        <img src="https://img.shields.io/badge/eBPF-Tracing-18181b?style=flat-square" alt="eBPF" />
-        <img src="https://img.shields.io/badge/XDP-kprobes-18181b?style=flat-square" alt="kprobes" />
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/capabilities.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/capabilities-light.svg" />
+    <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/capabilities.svg" width="100%" alt="Core Capabilities" />
+  </picture>
+</div>
 
 <div align="center">
   <picture>
@@ -233,54 +190,15 @@
   </picture>
 </div>
 
-<h2 id="tech-stack--tooling" align="center">Tech Stack &amp; Tooling</h2>
+<h2 id="tech-stack" align="center">Tech Stack</h2>
 
-<details open>
-<summary><b>Core Languages &amp; Frameworks</b></summary>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C++-111111?style=flat-square&logo=cplusplus&logoColor=ffffff" alt="C++" />
-  <img src="https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=ffffff" alt="C" />
-  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=ffffff" alt="Python" />
-  <img src="https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=ffffff" alt="Rust" />
-  <img src="https://img.shields.io/badge/Go-111111?style=flat-square&logo=go&logoColor=ffffff" alt="Go" />
-  <img src="https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=ffffff" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=ffffff" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=ffffff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Bash-111111?style=flat-square&logo=gnubash&logoColor=ffffff" alt="Bash" />
-  <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=ffffff" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=ffffff" alt="Node.js" />
-  <img src="https://img.shields.io/badge/SQL-111111?style=flat-square&logo=postgresql&logoColor=ffffff" alt="SQL" />
-</p>
-</details>
-
-<details open>
-<summary><b>Cloud, DevOps &amp; Infrastructure</b></summary>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-111111?style=flat-square&logo=amazonwebservices&logoColor=ffffff" alt="AWS" />
-  <img src="https://img.shields.io/badge/Terraform-111111?style=flat-square&logo=terraform&logoColor=ffffff" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=ffffff" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-111111?style=flat-square&logo=kubernetes&logoColor=ffffff" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-111111?style=flat-square&logo=githubactions&logoColor=ffffff" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=ffffff" alt="Linux" />
-</p>
-</details>
-
-<details open>
-<summary><b>Exploitation &amp; Reverse Engineering</b></summary>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/IDA_Pro-111111?style=flat-square&logo=kalilinux&logoColor=ffffff" alt="IDA Pro" />
-  <img src="https://img.shields.io/badge/Ghidra-111111?style=flat-square&logo=java&logoColor=ffffff" alt="Ghidra" />
-  <img src="https://img.shields.io/badge/Frida-111111?style=flat-square&logo=android&logoColor=ffffff" alt="Frida" />
-  <img src="https://img.shields.io/badge/AFL++-111111?style=flat-square&logo=linux&logoColor=ffffff" alt="AFL++" />
-  <img src="https://img.shields.io/badge/Angr_Z3-111111?style=flat-square&logo=python&logoColor=ffffff" alt="Angr Z3" />
-  <img src="https://img.shields.io/badge/eBPF-111111?style=flat-square&logo=linux&logoColor=ffffff" alt="eBPF" />
-  <img src="https://img.shields.io/badge/FPGA_PCILeech-111111?style=flat-square&logo=raspberrypi&logoColor=ffffff" alt="FPGA PCILeech" />
-  <img src="https://img.shields.io/badge/WinDbg-111111?style=flat-square&logo=windows&logoColor=ffffff" alt="WinDbg" />
-</p>
-</details>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/stack.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/stack-light.svg" />
+    <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/stack.svg" width="100%" alt="Tech Stack & Tooling" />
+  </picture>
+</div>
 
 <div align="center">
   <picture>
@@ -312,6 +230,9 @@
 
 <br/>
 
+<details>
+<summary><b>Contribution Graph &amp; Snake Animation (Click to expand)</b></summary>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/output/github-metrics.svg" />
@@ -329,6 +250,8 @@
     <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
+
+</details>
 
 <div align="center">
   <picture>
@@ -348,8 +271,42 @@
 
 <br/>
 
+<h3 id="theme-preview" align="center">Theme Mode</h3>
+
+<details>
+<summary><b>Theme Mode: Auto (Light / Dark) — Preview Both Themes</b></summary>
+
+<p align="center">
+  This profile automatically adapts to your GitHub appearance setting (<a href="https://github.com/settings/appearance">Switch GitHub Light / Dark Mode ↗</a>) or lets you toggle themes directly in the <a href="https://ahmerkhanniazi.github.io/AhmerKhanNiazi/">Interactive Portfolio</a>.
+</p>
+
+<table align="center" width="100%">
+  <tr>
+    <th width="50%">Dark Theme</th>
+    <th width="50%">Light Theme</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/header.svg" width="100%" alt="Dark Header Preview" /><br/><br/>
+      <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/stats.svg" width="100%" alt="Dark Stats Preview" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/header-light.svg" width="100%" alt="Light Header Preview" /><br/><br/>
+      <img src="https://raw.githubusercontent.com/AhmerKhanNiazi/AhmerKhanNiazi/main/assets/stats-light.svg" width="100%" alt="Light Stats Preview" />
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<br/>
+
 <div align="center">
-  <img src="https://hits.sh/github.com/AhmerKhanNiazi.svg?style=for-the-badge&label=PROFILE+VIEWS&color=111111&labelColor=27272a" alt="Profile Views" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://hits.sh/github.com/AhmerKhanNiazi.svg?style=for-the-badge&label=PROFILE+VIEWS&color=111111&labelColor=27272a" />
+    <source media="(prefers-color-scheme: light)" srcset="https://hits.sh/github.com/AhmerKhanNiazi.svg?style=for-the-badge&label=PROFILE+VIEWS&color=111111&labelColor=e4e4e7" />
+    <img src="https://hits.sh/github.com/AhmerKhanNiazi.svg?style=for-the-badge&label=PROFILE+VIEWS&color=111111&labelColor=27272a" alt="Profile Views" />
+  </picture>
   <br/><br/>
   <code>AHMER KHAN NIAZI · KARACHI, PAKISTAN</code> · <a href="https://ahmerkhanniazi.github.io/AhmerKhanNiazi/"><code>Interactive Portfolio</code></a>
 </div>

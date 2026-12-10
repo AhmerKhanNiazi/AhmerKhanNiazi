@@ -69,13 +69,28 @@ def escape_md_cell(text: str) -> str:
     return (text or "").replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
 
 
-def make_language_badge(language: str | None) -> str:
+def make_language_badge(language: str | None, color: str = "18181b") -> str:
     """Build a Shields.io flat-square badge URL for a repository language."""
     label = (language or "Code").strip() or "Code"
     # Shields.io uses '-' as separator, so escape '-' -> '--' and '_' -> '__'
     shields_text = label.replace("-", "--").replace("_", "__")
     encoded = urllib.parse.quote(shields_text, safe="")
-    return f"https://img.shields.io/badge/{encoded}-18181b?style=flat-square"
+    return f"https://img.shields.io/badge/{encoded}-{color}?style=flat-square"
+
+
+def render_adaptive_language_badge(language: str | None) -> str:
+    """Render a Light/Dark adaptive <picture> language badge for GitHub README."""
+    lang = language or "Code"
+    alt = html.escape(lang, quote=True)
+    dark_url = html.escape(make_language_badge(lang, "18181b"), quote=True)
+    light_url = html.escape(make_language_badge(lang, "e4e4e7"), quote=True)
+    return (
+        f'<picture>'
+        f'<source media="(prefers-color-scheme: dark)" srcset="{dark_url}" />'
+        f'<source media="(prefers-color-scheme: light)" srcset="{light_url}" />'
+        f'<img src="{dark_url}" alt="{alt}" />'
+        f'</picture>'
+    )
 
 
 def filter_public_repos(raw_repos: list[dict[str, Any]], username: str) -> list[dict[str, Any]]:
@@ -265,7 +280,7 @@ def render_repo_showcase_html(
             name = html.escape(repo["name"])
             url = html.escape(repo["html_url"], quote=True)
             lang = repo.get("language") or "Code"
-            badge_url = html.escape(make_language_badge(lang), quote=True)
+            badge_html = render_adaptive_language_badge(lang)
             stars = int(repo.get("stargazers_count", 0))
             forks = int(repo.get("forks_count", 0))
             updated = parse_iso_to_pkt_date(repo.get("pushed_at") or repo.get("updated_at"))
@@ -276,7 +291,7 @@ def render_repo_showcase_html(
                 [
                     '    <td width="50%" valign="top">',
                     f'      <a href="{url}"><b>{name}</b></a><br/>',
-                    f'      <img src="{badge_url}" alt="{html.escape(lang, quote=True)}" /> '
+                    f'      {badge_html} '
                     f'<code>★ {stars}</code> · <code>⑂ {forks}</code> · <code>{updated}</code><br/><br/>',
                     f"      <i>{desc}</i>",
                     "    </td>",

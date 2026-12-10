@@ -1,30 +1,52 @@
-<svg viewBox="0 0 900 240" width="900" height="240" xmlns="http://www.w3.org/2000/svg">
-  <rect width="900" height="240" fill="#ffffff"/>
-  <rect x="20" y="20" width="860" height="200" rx="14" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
+<svg viewBox="0 0 900 260" width="900" height="260" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <rect width="900" height="260" fill="#ffffff"/>
+  <rect x="20" y="16" width="860" height="228" rx="14" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
 
-  <!-- Top Row -->
-  <text x="48" y="50" font-family="'Courier New',monospace" font-size="10.5" fill="#52525b" letter-spacing="1">KARACHI, PAKISTAN · CYBER SECURITY</text>
-  <circle cx="754" cy="46.5" r="3.5" fill="#111111"/>
-  <text x="766" y="50" font-family="'Courier New',monospace" font-size="10.5" fill="#111111" letter-spacing="0.8">OPEN TO WORK</text>
+  <!-- Top Eyebrow & Availability -->
+  <text x="48" y="44" font-family="'Courier New',monospace" font-size="10.5" fill="#52525b" letter-spacing="1">KARACHI, PAKISTAN · CYBER SECURITY</text>
+  <circle class="pulse" cx="732" cy="40.5" r="3.5" fill="#111111"/>
+  <text x="744" y="44" font-family="'Courier New',monospace" font-size="10.5" fill="#111111" letter-spacing="0.8">OPEN TO WORK</text>
 
-  <!-- Main Title & Subtitle -->
-  <text x="450" y="122"
-        text-anchor="middle"
+  <!-- Left Editorial Identity -->
+  <text x="48" y="114"
         font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
         font-weight="700"
-        font-size="46"
+        font-size="42"
         letter-spacing="-1"
         fill="#111111">Ahmer Khan Niazi</text>
-
-  <text x="450" y="156"
-        text-anchor="middle"
+  <text x="48" y="146"
         font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+        font-weight="500"
         font-size="14"
-        fill="#52525b"
-        letter-spacing="0.4">Kernel Engineer  ·  Cloud-Native Architect  ·  Security Researcher</text>
+        fill="#52525b">Kernel Engineer  ·  Cloud-Native Architect  ·  Security Researcher</text>
+  <text x="48" y="176"
+        font-family="'Courier New',monospace"
+        font-size="11"
+        fill="#71717a">OS Internals · Zero-Trust AWS · Reverse Engineering · Systems Security</text>
 
-  <!-- Subtle Hairline & Bottom Row -->
-  <line x1="48" y1="182" x2="852" y2="182" stroke="#e4e4e7" stroke-width="1"/>
-  <text x="48" y="204" font-family="'Courier New',monospace" font-size="10.5" fill="#71717a">github.com/AhmerKhanNiazi</text>
-  <text x="852" y="204" text-anchor="end" font-family="'Courier New',monospace" font-size="10.5" fill="#52525b">ahmerkhanniazi.github.io/AhmerKhanNiazi</text>
+  <!-- Right Privilege Ring Architecture Diagram -->
+  <rect x="608" y="64" width="246" height="126" rx="10" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="622" y="81" font-family="'Courier New',monospace" font-size="8.5" fill="#71717a" letter-spacing="0.9">PRIVILEGE ARCHITECTURE</text>
+
+  <rect x="622" y="90" width="218" height="90" rx="7" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="632" y="104" font-family="'Courier New',monospace" font-size="8.5" fill="#52525b">USERLAND · RING-3</text>
+
+  <rect x="634" y="111" width="194" height="63" rx="6" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="644" y="125" font-family="'Courier New',monospace" font-size="8.5" fill="#52525b">KERNEL · RING-0 / eBPF</text>
+
+  <rect x="646" y="132" width="170" height="36" rx="5" fill="#fafafa" stroke="#52525b" stroke-width="0.9"/>
+  <text x="656" y="145" font-family="'Courier New',monospace" font-size="8.5" fill="#111111">HYPERVISOR · EL2</text>
+
+  <rect x="658" y="150" width="146" height="14" rx="3.5" fill="#111111"/>
+  <text x="731" y="160" text-anchor="middle" font-family="'Courier New',monospace" font-weight="700" font-size="8" fill="#ffffff">HARDWARE · DMA / PCIe</text>
+
+  <!-- Bottom Metadata Bar -->
+  <line x1="48" y1="206" x2="852" y2="206" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="48" y="228" font-family="'Courier New',monospace" font-size="10" fill="#71717a">github.com/AhmerKhanNiazi</text>
+  <text x="450" y="228" text-anchor="middle" font-family="'Courier New',monospace" font-size="10" fill="#52525b">10 Public Repos · ★ 15 Total Stars</text>
+  <text x="852" y="228" text-anchor="end" font-family="'Courier New',monospace" font-size="10" fill="#52525b">ahmerkhanniazi.github.io/AhmerKhanNiazi</text>
 </svg>
