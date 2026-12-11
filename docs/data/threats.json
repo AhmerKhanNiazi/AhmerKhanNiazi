@@ -1,8 +1,44 @@
 {
-  "generated_date": "2026-12-10",
-  "total_kev_count": 1821,
+  "generated_date": "2026-12-11",
+  "total_kev_count": 1825,
   "source": "CISA KEV Catalog",
   "threats": [
+    {
+      "cve_id": "CVE-2026-136858",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+      "vendor_product": "JetBrains — TeamCity",
+      "date_added": "2026-12-10",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerabil..."
+    },
+    {
+      "cve_id": "CVE-2026-147577",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "vendor_product": "Fortinet — FortiAnalyzer and FortiManager",
+      "date_added": "2026-12-10",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows a..."
+    },
+    {
+      "cve_id": "CVE-2026-0342",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "vendor_product": "Palo Alto Networks — PAN-OS",
+      "date_added": "2026-12-10",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability i..."
+    },
+    {
+      "cve_id": "CVE-2026-105519",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+      "vendor_product": "Microsoft — Windows",
+      "date_added": "2026-12-10",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivale..."
+    },
     {
       "cve_id": "CVE-2026-23871",
       "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
@@ -11,42 +47,6 @@
       "ransomware": "Unknown",
       "status": "EXPLOITED",
       "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device..."
-    },
-    {
-      "cve_id": "CVE-2026-52910",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-      "vendor_product": "Linux — Kernel",
-      "date_added": "2026-12-09",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization..."
-    },
-    {
-      "cve_id": "CVE-2026-142748",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "vendor_product": "Microsoft — .NET Framework",
-      "date_added": "2026-12-09",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pi..."
-    },
-    {
-      "cve_id": "CVE-2026-145717",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-      "vendor_product": "F5 — BIG-IP APM",
-      "date_added": "2026-12-09",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically..."
-    },
-    {
-      "cve_id": "CVE-2026-144435",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-      "vendor_product": "F5 — AI Guardrails and Red Team",
-      "date_added": "2026-12-09",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configu..."
     }
   ]
 }
