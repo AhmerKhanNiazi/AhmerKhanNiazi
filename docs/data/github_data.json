@@ -1,24 +1,25 @@
 {
-  "generated_date": "2026-12-12",
+  "generated_date": "2026-12-13",
   "profile": {
     "login": "AhmerKhanNiazi",
     "name": "Ahmer Khan Niazi",
     "avatar_url": "https://avatars.githubusercontent.com/u/112165297?v=4",
     "html_url": "https://github.com/AhmerKhanNiazi",
-    "public_repos": 11,
+    "public_repos": 12,
     "followers": 7,
     "following": 4,
     "bio": "CyberSecurity Undergrad Systems Internals | Kernel / Hardware Level Breakpointing / Software Level Breakpointing • eBPF (Em Stealthy So High)",
     "location": "Karachi, Pakistan."
   },
   "stats": {
-    "total_public_repos": 10,
+    "total_public_repos": 11,
     "total_stars": 15,
     "total_forks": 0,
     "languages": {
       "Python": 5,
       "JavaScript": 4,
-      "Java": 1
+      "Java": 1,
+      "Other": 1
     }
   },
   "repos": [
@@ -179,6 +180,20 @@
       "created_at": "2026-05-13T15:25:12Z",
       "updated_at": "2026-12-03T11:20:30Z",
       "pushed_at": "2026-07-15T10:29:47Z"
+    },
+    {
+      "name": "university-events-dbms",
+      "full_name": "AhmerKhanNiazi/university-events-dbms",
+      "html_url": "https://github.com/AhmerKhanNiazi/university-events-dbms",
+      "description": "Active public repository.",
+      "language": "Other",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "homepage": "",
+      "created_at": "2026-12-12T17:56:28Z",
+      "updated_at": "2026-12-12T17:56:30Z",
+      "pushed_at": "2026-12-12T18:07:43Z"
     }
   ],
   "recent_activity": [
@@ -197,6 +212,14 @@
       "repo_name": "SecureVault-Network-Security",
       "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-Network-Security",
       "detail": "Pushed 6 commits"
+    },
+    {
+      "date": "2026-12-12",
+      "icon": "",
+      "action": "Updated",
+      "repo_name": "university-events-dbms",
+      "repo_url": "https://github.com/AhmerKhanNiazi/university-events-dbms",
+      "detail": "Active repository (Code)"
     },
     {
       "date": "2026-11-10",
@@ -221,14 +244,6 @@
       "repo_name": "HCI-FOCUS-FLOW",
       "repo_url": "https://github.com/AhmerKhanNiazi/HCI-FOCUS-FLOW",
       "detail": "Active repository (Python)"
-    },
-    {
-      "date": "2026-10-29",
-      "icon": "",
-      "action": "Updated",
-      "repo_name": "HCI-Inclusion-Kit",
-      "repo_url": "https://github.com/AhmerKhanNiazi/HCI-Inclusion-Kit",
-      "detail": "Active repository (JavaScript)"
     }
   ]
 }

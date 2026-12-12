@@ -47,6 +47,6 @@
   <!-- Bottom Metadata Bar -->
   <line x1="48" y1="206" x2="852" y2="206" stroke="#e4e4e7" stroke-width="1"/>
   <text x="48" y="228" font-family="'Courier New',monospace" font-size="10" fill="#71717a">github.com/AhmerKhanNiazi</text>
-  <text x="450" y="228" text-anchor="middle" font-family="'Courier New',monospace" font-size="10" fill="#52525b">10 Public Repos · ★ 15 Total Stars</text>
+  <text x="450" y="228" text-anchor="middle" font-family="'Courier New',monospace" font-size="10" fill="#52525b">11 Public Repos · ★ 15 Total Stars</text>
   <text x="852" y="228" text-anchor="end" font-family="'Courier New',monospace" font-size="10" fill="#52525b">ahmerkhanniazi.github.io/AhmerKhanNiazi</text>
 </svg>

@@ -1,10 +1,38 @@
 {
-  "generated_date": "2026-12-12",
+  "generated_date": "2026-12-13",
   "sources": [
     "The Hacker News",
     "Dark Reading"
   ],
   "articles": [
+    {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-12",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transacti..."
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-12",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It..."
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-12",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on ser..."
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-12",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWra..."
+    },
     {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
       "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
@@ -18,34 +46,6 @@
       "source": "Dark Reading",
       "published_pkt": "2026-12-11",
       "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand..."
-    },
-    {
-      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-      "source": "Dark Reading",
-      "published_pkt": "2026-12-11",
-      "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many s..."
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-11",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and developm..."
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-11",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed,..."
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-11",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and che..."
     }
   ]
 }
