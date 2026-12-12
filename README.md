@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>10 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-11 (PKT)</code></p>
+<p align="center"><code>10 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-12 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -118,10 +118,10 @@
 |---|---|---|
 | `2026-12-01` | **Starred** · Starred repository | [**Cloud-NativeApplication-CCP**](https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP) |
 | `2026-11-11` | **Push** · Pushed 6 commits | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
-| `2026-11-11` | **Release** · Published release `v3.0.0` | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
-| `2026-11-10` | **Push** · Pushed 1 commit to `main` | [**VaultChainGaurd-InformationSec**](https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec) |
-| `2026-11-10` | **Create** · Created branch `main` | [**VaultChainGaurd-InformationSec**](https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec) |
+| `2026-11-10` | **Updated** · Active repository (Python) | [**VaultChainGaurd-InformationSec**](https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec) |
 | `2026-11-04` | **Updated** · Active repository (JavaScript) | [**HCI-Privacy-Gaurd**](https://github.com/AhmerKhanNiazi/HCI-Privacy-Gaurd) |
+| `2026-11-04` | **Updated** · Active repository (Python) | [**HCI-FOCUS-FLOW**](https://github.com/AhmerKhanNiazi/HCI-FOCUS-FLOW) |
+| `2026-10-29` | **Updated** · Active repository (JavaScript) | [**HCI-Inclusion-Kit**](https://github.com/AhmerKhanNiazi/HCI-Inclusion-Kit) |
 <!-- RECENT_ACTIVITY_END -->
 
 </details>
@@ -134,13 +134,13 @@
 
 | CVE ID | Status | Vendor / Product | Date Added | Summary |
 |---|---|---|---|---|
+| [**CVE-2026-140097**](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) | EXPLOITED | Vite — Vite | `2026-12-11` | Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated... |
 | [**CVE-2026-136858**](https://nvd.nist.gov/vuln/detail/CVE-2026-136858) | EXPLOITED | JetBrains — TeamCity | `2026-12-10` | JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerabil... |
 | [**CVE-2026-147577**](https://nvd.nist.gov/vuln/detail/CVE-2026-147577) | EXPLOITED | Fortinet — FortiAnalyzer and FortiManager | `2026-12-10` | Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows a... |
 | [**CVE-2026-0342**](https://nvd.nist.gov/vuln/detail/CVE-2026-0342) | EXPLOITED | Palo Alto Networks — PAN-OS | `2026-12-10` | Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability i... |
 | [**CVE-2026-105519**](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) | EXPLOITED | Microsoft — Windows | `2026-12-10` | Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivale... |
-| [**CVE-2026-23871**](https://nvd.nist.gov/vuln/detail/CVE-2026-23871) | EXPLOITED | Meta Platforms — WhatsApp | `2026-12-09` | Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1825 Tracked KEVs</code> · <code>Synced 2026-12-11 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1826 Tracked KEVs</code> · <code>Synced 2026-12-12 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-11` | **The Hacker News** | [**GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls**](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html) |
-| `2026-12-11` | **The Hacker News** | [**Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates**](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html) |
-| `2026-12-11` | **The Hacker News** | [**Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass**](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html) |
-| `2026-12-11` | **The Hacker News** | [**Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud**](https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html) |
-| `2026-12-11` | **The Hacker News** | [**Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability**](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) |
-| `2026-12-11` | **Dark Reading** | [**Researchers Trick Offensive AI Agents Into Playing Video Games**](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games) |
+| `2026-12-12` | **Dark Reading** | [**International Police Take Down Chaos Ransomware, Arrest 4**](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4) |
+| `2026-12-11` | **Dark Reading** | [**NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys**](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys) |
+| `2026-12-11` | **Dark Reading** | [**GitHub Tightens Security For Development Workflows, But Threats Persist**](https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist) |
+| `2026-12-11` | **The Hacker News** | [**Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data**](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html) |
+| `2026-12-11` | **The Hacker News** | [**Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers**](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html) |
+| `2026-12-11` | **The Hacker News** | [**Inside Pentera Apps: How an AI Agent Reasons Through an Attack**](https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-11 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-12 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>

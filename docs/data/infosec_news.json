@@ -1,51 +1,51 @@
 {
-  "generated_date": "2026-12-11",
+  "generated_date": "2026-12-12",
   "sources": [
     "The Hacker News",
     "Dark Reading"
   ],
   "articles": [
     {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-11",
-      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as wo..."
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "source": "Dark Reading",
+      "published_pkt": "2026-12-12",
+      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend..."
     },
     {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-11",
-      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and..."
-    },
-    {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-11",
-      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetS..."
-    },
-    {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-11",
-      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victim..."
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-11",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Informatio..."
-    },
-    {
-      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-      "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
       "source": "Dark Reading",
       "published_pkt": "2026-12-11",
-      "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showin..."
+      "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand..."
+    },
+    {
+      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "source": "Dark Reading",
+      "published_pkt": "2026-12-11",
+      "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many s..."
+    },
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-11",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and developm..."
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-11",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed,..."
+    },
+    {
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-11",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and che..."
     }
   ]
 }
