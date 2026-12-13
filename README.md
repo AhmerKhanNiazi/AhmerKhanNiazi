@@ -116,9 +116,9 @@
 <!-- RECENT_ACTIVITY_START -->
 | Date (PKT) | Activity | Repository |
 |---|---|---|
+| `2026-12-12` | **Push** · Pushed 2 commits | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
 | `2026-12-01` | **Starred** · Starred repository | [**Cloud-NativeApplication-CCP**](https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP) |
-| `2026-11-11` | **Push** · Pushed 6 commits | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
-| `2026-12-12` | **Updated** · Active repository (Code) | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
+| `2026-11-11` | **Updated** · Active repository (Python) | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
 | `2026-11-10` | **Updated** · Active repository (Python) | [**VaultChainGaurd-InformationSec**](https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec) |
 | `2026-11-04` | **Updated** · Active repository (JavaScript) | [**HCI-Privacy-Gaurd**](https://github.com/AhmerKhanNiazi/HCI-Privacy-Gaurd) |
 | `2026-11-04` | **Updated** · Active repository (Python) | [**HCI-FOCUS-FLOW**](https://github.com/AhmerKhanNiazi/HCI-FOCUS-FLOW) |
@@ -151,12 +151,12 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
+| `2026-12-13` | **The Hacker News** | [**China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200**](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) |
 | `2026-12-12` | **The Hacker News** | [**Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps**](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) |
 | `2026-12-12` | **The Hacker News** | [**HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline**](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html) |
 | `2026-12-12` | **The Hacker News** | [**NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access**](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html) |
 | `2026-12-12` | **The Hacker News** | [**Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory**](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html) |
 | `2026-12-12` | **Dark Reading** | [**International Police Take Down Chaos Ransomware, Arrest 4**](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4) |
-| `2026-12-11` | **Dark Reading** | [**NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys**](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-13 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->

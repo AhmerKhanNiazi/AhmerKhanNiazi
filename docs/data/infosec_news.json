@@ -6,6 +6,13 @@
   ],
   "articles": [
     {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-13",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to t..."
+    },
+    {
       "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
       "source": "The Hacker News",
@@ -39,13 +46,6 @@
       "source": "Dark Reading",
       "published_pkt": "2026-12-12",
       "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend..."
-    },
-    {
-      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-      "source": "Dark Reading",
-      "published_pkt": "2026-12-11",
-      "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand..."
     }
   ]
 }

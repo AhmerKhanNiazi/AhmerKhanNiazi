@@ -198,6 +198,14 @@
   ],
   "recent_activity": [
     {
+      "date": "2026-12-12",
+      "icon": "",
+      "action": "Push",
+      "repo_name": "university-events-dbms",
+      "repo_url": "https://github.com/AhmerKhanNiazi/university-events-dbms",
+      "detail": "Pushed 2 commits"
+    },
+    {
       "date": "2026-12-01",
       "icon": "",
       "action": "Starred",
@@ -208,18 +216,10 @@
     {
       "date": "2026-11-11",
       "icon": "",
-      "action": "Push",
+      "action": "Updated",
       "repo_name": "SecureVault-Network-Security",
       "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-Network-Security",
-      "detail": "Pushed 6 commits"
-    },
-    {
-      "date": "2026-12-12",
-      "icon": "",
-      "action": "Updated",
-      "repo_name": "university-events-dbms",
-      "repo_url": "https://github.com/AhmerKhanNiazi/university-events-dbms",
-      "detail": "Active repository (Code)"
+      "detail": "Active repository (Python)"
     },
     {
       "date": "2026-11-10",
