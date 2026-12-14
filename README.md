@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-13 (PKT)</code></p>
+<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-14 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -116,12 +116,12 @@
 <!-- RECENT_ACTIVITY_START -->
 | Date (PKT) | Activity | Repository |
 |---|---|---|
+| `2026-12-12` | **Push** · Pushed 1 commit to `main` | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
+| `2026-12-12` | **Create** · Created branch `main` | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
 | `2026-12-12` | **Push** · Pushed 2 commits | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
 | `2026-12-01` | **Starred** · Starred repository | [**Cloud-NativeApplication-CCP**](https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP) |
 | `2026-11-11` | **Updated** · Active repository (Python) | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
 | `2026-11-10` | **Updated** · Active repository (Python) | [**VaultChainGaurd-InformationSec**](https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec) |
-| `2026-11-04` | **Updated** · Active repository (JavaScript) | [**HCI-Privacy-Gaurd**](https://github.com/AhmerKhanNiazi/HCI-Privacy-Gaurd) |
-| `2026-11-04` | **Updated** · Active repository (Python) | [**HCI-FOCUS-FLOW**](https://github.com/AhmerKhanNiazi/HCI-FOCUS-FLOW) |
 <!-- RECENT_ACTIVITY_END -->
 
 </details>
@@ -140,7 +140,7 @@
 | [**CVE-2026-0342**](https://nvd.nist.gov/vuln/detail/CVE-2026-0342) | EXPLOITED | Palo Alto Networks — PAN-OS | `2026-12-10` | Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability i... |
 | [**CVE-2026-105519**](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) | EXPLOITED | Microsoft — Windows | `2026-12-10` | Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivale... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1826 Tracked KEVs</code> · <code>Synced 2026-12-13 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1826 Tracked KEVs</code> · <code>Synced 2026-12-14 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -158,7 +158,7 @@
 | `2026-12-12` | **The Hacker News** | [**Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory**](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html) |
 | `2026-12-12` | **Dark Reading** | [**International Police Take Down Chaos Ransomware, Arrest 4**](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-13 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-14 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
