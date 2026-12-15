@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-14 (PKT)</code></p>
+<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-15 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -140,7 +140,7 @@
 | [**CVE-2026-0342**](https://nvd.nist.gov/vuln/detail/CVE-2026-0342) | EXPLOITED | Palo Alto Networks — PAN-OS | `2026-12-10` | Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability i... |
 | [**CVE-2026-105519**](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) | EXPLOITED | Microsoft — Windows | `2026-12-10` | Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivale... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1826 Tracked KEVs</code> · <code>Synced 2026-12-14 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1826 Tracked KEVs</code> · <code>Synced 2026-12-15 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-13` | **The Hacker News** | [**China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200**](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) |
-| `2026-12-12` | **The Hacker News** | [**Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps**](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) |
-| `2026-12-12` | **The Hacker News** | [**HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline**](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html) |
-| `2026-12-12` | **The Hacker News** | [**NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access**](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html) |
-| `2026-12-12` | **The Hacker News** | [**Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory**](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html) |
-| `2026-12-12` | **Dark Reading** | [**International Police Take Down Chaos Ransomware, Arrest 4**](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4) |
+| `2026-12-15` | **Dark Reading** | [**US Government Agencies Hit by AI-Driven NemesIIS Attacks**](https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks) |
+| `2026-12-15` | **Dark Reading** | [**StormBamboo Uses Nepali Disaster to Phish Tibetans**](https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans) |
+| `2026-12-14` | **The Hacker News** | [**Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication**](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html) |
+| `2026-12-14` | **The Hacker News** | [**Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown**](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html) |
+| `2026-12-14` | **The Hacker News** | [**⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More**](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html) |
+| `2026-12-14` | **Dark Reading** | [**Shai-Hulud Returns, This Time Targeting AI Agents**](https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-14 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-15 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
