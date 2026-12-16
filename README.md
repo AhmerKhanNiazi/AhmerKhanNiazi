@@ -151,12 +151,12 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-16` | **Dark Reading** | [**Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem**](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem) |
-| `2026-12-16` | **Dark Reading** | [**Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain**](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain) |
-| `2026-12-16` | **Dark Reading** | [**'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365**](https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365) |
-| `2026-12-15` | **Dark Reading** | [**Self-Spreading NemesIIS Worm Targeting Vulnerable Servers**](https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers) |
-| `2026-12-15` | **The Hacker News** | [**Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs**](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html) |
-| `2026-12-15` | **The Hacker News** | [**Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC**](https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html) |
+| `2026-12-16` | **Dark Reading** | [**'Operation Fake Badge' Targets Israelis for Remote System Takeover**](https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover) |
+| `2026-12-16` | **Dark Reading** | [**Privacy Is Hard. NIST Updates Framework to Make It Easier**](https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help) |
+| `2026-12-16` | **The Hacker News** | [**Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key**](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html) |
+| `2026-12-16` | **The Hacker News** | [**Rebuild the planet**](https://thehackernews.com/2026/12/rebuild-planet.html) |
+| `2026-12-16` | **The Hacker News** | [**GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images**](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html) |
+| `2026-12-16` | **The Hacker News** | [**Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts**](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-16 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
