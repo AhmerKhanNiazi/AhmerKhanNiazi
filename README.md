@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-16 (PKT)</code></p>
+<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-17 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -134,13 +134,13 @@
 
 | CVE ID | Status | Vendor / Product | Date Added | Summary |
 |---|---|---|---|---|
-| [**CVE-2026-142119**](https://nvd.nist.gov/vuln/detail/CVE-2026-142119) | EXPLOITED | ONLYOFFICE — Workspace | `2026-12-15` | ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux... |
-| [**CVE-2026-123903**](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | EXPLOITED | Broadcom — VMware vCenter Server | `2026-12-15` | Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory S... |
-| [**CVE-2026-140097**](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) | EXPLOITED | Vite — Vite | `2026-12-11` | Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated... |
-| [**CVE-2026-136858**](https://nvd.nist.gov/vuln/detail/CVE-2026-136858) | EXPLOITED | JetBrains — TeamCity | `2026-12-10` | JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerabil... |
-| [**CVE-2026-147577**](https://nvd.nist.gov/vuln/detail/CVE-2026-147577) | EXPLOITED | Fortinet — FortiAnalyzer and FortiManager | `2026-12-10` | Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows a... |
+| [**CVE-2022-32793**](https://nvd.nist.gov/vuln/detail/CVE-2022-32793) | EXPLOITED | Apple — Multiple Products | `2026-12-16` | Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Dr... |
+| [**CVE-2022-26771**](https://nvd.nist.gov/vuln/detail/CVE-2022-26771) | EXPLOITED | Apple — Multiple Products | `2026-12-16` | Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a mali... |
+| [**CVE-2024-3157**](https://nvd.nist.gov/vuln/detail/CVE-2024-3157) | EXPLOITED | Google — Chromium | `2026-12-16` | Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may al... |
+| [**CVE-2026-120017**](https://nvd.nist.gov/vuln/detail/CVE-2026-120017) | EXPLOITED | SAP — NetWeaver AS ABAP and ABAP Platform | `2026-12-16` | SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vu... |
+| [**CVE-2025-29927**](https://nvd.nist.gov/vuln/detail/CVE-2025-29927) | EXPLOITED | Vercel — Next.js | `2026-12-16` | "Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypas... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1828 Tracked KEVs</code> · <code>Synced 2026-12-16 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1850 Tracked KEVs</code> · <code>Synced 2026-12-17 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-16` | **Dark Reading** | [**'Operation Fake Badge' Targets Israelis for Remote System Takeover**](https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover) |
-| `2026-12-16` | **Dark Reading** | [**Privacy Is Hard. NIST Updates Framework to Make It Easier**](https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help) |
-| `2026-12-16` | **The Hacker News** | [**Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key**](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html) |
-| `2026-12-16` | **The Hacker News** | [**Rebuild the planet**](https://thehackernews.com/2026/12/rebuild-planet.html) |
-| `2026-12-16` | **The Hacker News** | [**GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images**](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html) |
-| `2026-12-16` | **The Hacker News** | [**Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts**](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html) |
+| `2026-12-17` | **Dark Reading** | [**Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks**](https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks) |
+| `2026-12-17` | **Dark Reading** | [**RandReaper UEFI Wiper Targets Israeli Security Ecosystem**](https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem) |
+| `2026-12-17` | **The Hacker News** | [**New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions**](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html) |
+| `2026-12-16` | **The Hacker News** | [**Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls**](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html) |
+| `2026-12-16` | **The Hacker News** | [**Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself**](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) |
+| `2026-12-16` | **The Hacker News** | [**Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens**](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-16 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-17 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>

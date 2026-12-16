@@ -1,52 +1,52 @@
 {
-  "generated_date": "2026-12-16",
-  "total_kev_count": 1828,
+  "generated_date": "2026-12-17",
+  "total_kev_count": 1850,
   "source": "CISA KEV Catalog",
   "threats": [
     {
-      "cve_id": "CVE-2026-142119",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-      "vendor_product": "ONLYOFFICE — Workspace",
-      "date_added": "2026-12-15",
+      "cve_id": "CVE-2022-32793",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+      "vendor_product": "Apple — Multiple Products",
+      "date_added": "2026-12-16",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux..."
+      "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Dr..."
     },
     {
-      "cve_id": "CVE-2026-123903",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "vendor_product": "Broadcom — VMware vCenter Server",
-      "date_added": "2026-12-15",
+      "cve_id": "CVE-2022-26771",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+      "vendor_product": "Apple — Multiple Products",
+      "date_added": "2026-12-16",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory S..."
+      "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a mali..."
     },
     {
-      "cve_id": "CVE-2026-140097",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-      "vendor_product": "Vite — Vite",
-      "date_added": "2026-12-11",
+      "cve_id": "CVE-2024-3157",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+      "vendor_product": "Google — Chromium",
+      "date_added": "2026-12-16",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated..."
+      "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may al..."
     },
     {
-      "cve_id": "CVE-2026-136858",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-      "vendor_product": "JetBrains — TeamCity",
-      "date_added": "2026-12-10",
+      "cve_id": "CVE-2026-120017",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+      "vendor_product": "SAP — NetWeaver AS ABAP and ABAP Platform",
+      "date_added": "2026-12-16",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerabil..."
+      "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vu..."
     },
     {
-      "cve_id": "CVE-2026-147577",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-      "vendor_product": "Fortinet — FortiAnalyzer and FortiManager",
-      "date_added": "2026-12-10",
+      "cve_id": "CVE-2025-29927",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+      "vendor_product": "Vercel — Next.js",
+      "date_added": "2026-12-16",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows a..."
+      "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypas..."
     }
   ]
 }
