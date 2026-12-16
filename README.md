@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-15 (PKT)</code></p>
+<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-16 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -134,13 +134,13 @@
 
 | CVE ID | Status | Vendor / Product | Date Added | Summary |
 |---|---|---|---|---|
+| [**CVE-2026-142119**](https://nvd.nist.gov/vuln/detail/CVE-2026-142119) | EXPLOITED | ONLYOFFICE — Workspace | `2026-12-15` | ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux... |
+| [**CVE-2026-123903**](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | EXPLOITED | Broadcom — VMware vCenter Server | `2026-12-15` | Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory S... |
 | [**CVE-2026-140097**](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) | EXPLOITED | Vite — Vite | `2026-12-11` | Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated... |
 | [**CVE-2026-136858**](https://nvd.nist.gov/vuln/detail/CVE-2026-136858) | EXPLOITED | JetBrains — TeamCity | `2026-12-10` | JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerabil... |
 | [**CVE-2026-147577**](https://nvd.nist.gov/vuln/detail/CVE-2026-147577) | EXPLOITED | Fortinet — FortiAnalyzer and FortiManager | `2026-12-10` | Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows a... |
-| [**CVE-2026-0342**](https://nvd.nist.gov/vuln/detail/CVE-2026-0342) | EXPLOITED | Palo Alto Networks — PAN-OS | `2026-12-10` | Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability i... |
-| [**CVE-2026-105519**](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) | EXPLOITED | Microsoft — Windows | `2026-12-10` | Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivale... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1826 Tracked KEVs</code> · <code>Synced 2026-12-15 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1828 Tracked KEVs</code> · <code>Synced 2026-12-16 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-15` | **Dark Reading** | [**US Government Agencies Hit by AI-Driven NemesIIS Attacks**](https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks) |
-| `2026-12-15` | **Dark Reading** | [**StormBamboo Uses Nepali Disaster to Phish Tibetans**](https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans) |
-| `2026-12-14` | **The Hacker News** | [**Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication**](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html) |
-| `2026-12-14` | **The Hacker News** | [**Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown**](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html) |
-| `2026-12-14` | **The Hacker News** | [**⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More**](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html) |
-| `2026-12-14` | **Dark Reading** | [**Shai-Hulud Returns, This Time Targeting AI Agents**](https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents) |
+| `2026-12-16` | **Dark Reading** | [**Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem**](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem) |
+| `2026-12-16` | **Dark Reading** | [**Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain**](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain) |
+| `2026-12-16` | **Dark Reading** | [**'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365**](https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365) |
+| `2026-12-15` | **Dark Reading** | [**Self-Spreading NemesIIS Worm Targeting Vulnerable Servers**](https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers) |
+| `2026-12-15` | **The Hacker News** | [**Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs**](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html) |
+| `2026-12-15` | **The Hacker News** | [**Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC**](https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-15 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-16 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>

@@ -1,8 +1,26 @@
 {
-  "generated_date": "2026-12-15",
-  "total_kev_count": 1826,
+  "generated_date": "2026-12-16",
+  "total_kev_count": 1828,
   "source": "CISA KEV Catalog",
   "threats": [
+    {
+      "cve_id": "CVE-2026-142119",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "vendor_product": "ONLYOFFICE — Workspace",
+      "date_added": "2026-12-15",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux..."
+    },
+    {
+      "cve_id": "CVE-2026-123903",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "vendor_product": "Broadcom — VMware vCenter Server",
+      "date_added": "2026-12-15",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory S..."
+    },
     {
       "cve_id": "CVE-2026-140097",
       "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
@@ -29,24 +47,6 @@
       "ransomware": "Unknown",
       "status": "EXPLOITED",
       "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows a..."
-    },
-    {
-      "cve_id": "CVE-2026-0342",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-      "vendor_product": "Palo Alto Networks — PAN-OS",
-      "date_added": "2026-12-10",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability i..."
-    },
-    {
-      "cve_id": "CVE-2026-105519",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-      "vendor_product": "Microsoft — Windows",
-      "date_added": "2026-12-10",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivale..."
     }
   ]
 }
