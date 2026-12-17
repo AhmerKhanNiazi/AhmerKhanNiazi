@@ -1,8 +1,35 @@
 {
-  "generated_date": "2026-12-17",
-  "total_kev_count": 1850,
+  "generated_date": "2026-12-18",
+  "total_kev_count": 1853,
   "source": "CISA KEV Catalog",
   "threats": [
+    {
+      "cve_id": "CVE-2026-151754",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "vendor_product": "Barracuda Networks — Email Security Gateway (ESG)",
+      "date_added": "2026-12-17",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an u..."
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "vendor_product": "Drupal — Core",
+      "date_added": "2026-12-17",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not suf..."
+    },
+    {
+      "cve_id": "CVE-2026-133146",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "vendor_product": "Ping Identity — PingAM",
+      "date_added": "2026-12-17",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow a..."
+    },
     {
       "cve_id": "CVE-2022-32793",
       "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
@@ -20,33 +47,6 @@
       "ransomware": "Unknown",
       "status": "EXPLOITED",
       "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a mali..."
-    },
-    {
-      "cve_id": "CVE-2024-3157",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-      "vendor_product": "Google — Chromium",
-      "date_added": "2026-12-16",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may al..."
-    },
-    {
-      "cve_id": "CVE-2026-120017",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "vendor_product": "SAP — NetWeaver AS ABAP and ABAP Platform",
-      "date_added": "2026-12-16",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vu..."
-    },
-    {
-      "cve_id": "CVE-2025-29927",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-      "vendor_product": "Vercel — Next.js",
-      "date_added": "2026-12-16",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypas..."
     }
   ]
 }

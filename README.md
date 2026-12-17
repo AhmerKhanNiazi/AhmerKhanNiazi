@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-17 (PKT)</code></p>
+<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-18 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -134,13 +134,13 @@
 
 | CVE ID | Status | Vendor / Product | Date Added | Summary |
 |---|---|---|---|---|
+| [**CVE-2026-151754**](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | EXPLOITED | Barracuda Networks — Email Security Gateway (ESG) | `2026-12-17` | Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an u... |
+| [**CVE-2026-154269**](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | EXPLOITED | Drupal — Core | `2026-12-17` | Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not suf... |
+| [**CVE-2026-133146**](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | EXPLOITED | Ping Identity — PingAM | `2026-12-17` | Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow a... |
 | [**CVE-2022-32793**](https://nvd.nist.gov/vuln/detail/CVE-2022-32793) | EXPLOITED | Apple — Multiple Products | `2026-12-16` | Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Dr... |
 | [**CVE-2022-26771**](https://nvd.nist.gov/vuln/detail/CVE-2022-26771) | EXPLOITED | Apple — Multiple Products | `2026-12-16` | Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a mali... |
-| [**CVE-2024-3157**](https://nvd.nist.gov/vuln/detail/CVE-2024-3157) | EXPLOITED | Google — Chromium | `2026-12-16` | Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may al... |
-| [**CVE-2026-120017**](https://nvd.nist.gov/vuln/detail/CVE-2026-120017) | EXPLOITED | SAP — NetWeaver AS ABAP and ABAP Platform | `2026-12-16` | SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vu... |
-| [**CVE-2025-29927**](https://nvd.nist.gov/vuln/detail/CVE-2025-29927) | EXPLOITED | Vercel — Next.js | `2026-12-16` | "Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypas... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1850 Tracked KEVs</code> · <code>Synced 2026-12-17 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1853 Tracked KEVs</code> · <code>Synced 2026-12-18 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-17` | **The Hacker News** | [**To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17**](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html) |
-| `2026-12-17` | **The Hacker News** | [**Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs**](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html) |
-| `2026-12-17` | **The Hacker News** | [**Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing**](https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html) |
-| `2026-12-17` | **The Hacker News** | [**Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools**](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html) |
-| `2026-12-17` | **The Hacker News** | [**Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data**](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html) |
-| `2026-12-17` | **Dark Reading** | [**UAE, Saudi Institutions Targeted by Hackers for Hire**](https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire) |
+| `2026-12-18` | **The Hacker News** | [**Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution**](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html) |
+| `2026-12-17` | **The Hacker News** | [**ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories**](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) |
+| `2026-12-17` | **The Hacker News** | [**PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module**](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html) |
+| `2026-12-17` | **The Hacker News** | [**AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment**](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html) |
+| `2026-12-17` | **The Hacker News** | [**AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical**](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) |
+| `2026-12-17` | **The Hacker News** | [**Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests**](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-17 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-18 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
