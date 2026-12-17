@@ -151,12 +151,12 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-17` | **Dark Reading** | [**Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks**](https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks) |
-| `2026-12-17` | **Dark Reading** | [**RandReaper UEFI Wiper Targets Israeli Security Ecosystem**](https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem) |
-| `2026-12-17` | **The Hacker News** | [**New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions**](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html) |
-| `2026-12-16` | **The Hacker News** | [**Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls**](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html) |
-| `2026-12-16` | **The Hacker News** | [**Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself**](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) |
-| `2026-12-16` | **The Hacker News** | [**Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens**](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html) |
+| `2026-12-17` | **The Hacker News** | [**To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17**](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html) |
+| `2026-12-17` | **The Hacker News** | [**Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs**](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html) |
+| `2026-12-17` | **The Hacker News** | [**Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing**](https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html) |
+| `2026-12-17` | **The Hacker News** | [**Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools**](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html) |
+| `2026-12-17` | **The Hacker News** | [**Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data**](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html) |
+| `2026-12-17` | **Dark Reading** | [**UAE, Saudi Institutions Targeted by Hackers for Hire**](https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-17 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
