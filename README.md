@@ -151,12 +151,12 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
+| `2026-12-18` | **Dark Reading** | [**Time to Ownership Is Your Largest Hidden Delay in Reducing Risk**](https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk) |
+| `2026-12-18` | **Dark Reading** | [**Amid Increasing Attacks, Small Businesses Need More Government Support**](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support) |
+| `2026-12-18` | **The Hacker News** | [**Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft**](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html) |
+| `2026-12-18` | **The Hacker News** | [**Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors**](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html) |
+| `2026-12-18` | **The Hacker News** | [**How to Prove Your AI Guardrails Stop Real Attacks**](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html) |
 | `2026-12-18` | **The Hacker News** | [**Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0**](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html) |
-| `2026-12-18` | **The Hacker News** | [**CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal**](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) |
-| `2026-12-18` | **The Hacker News** | [**1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft**](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html) |
-| `2026-12-18` | **The Hacker News** | [**Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks**](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html) |
-| `2026-12-18` | **The Hacker News** | [**Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution**](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html) |
-| `2026-12-18` | **The Hacker News** | [**SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability**](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-18 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
