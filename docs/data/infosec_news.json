@@ -1,10 +1,31 @@
 {
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "sources": [
     "The Hacker News",
     "Dark Reading"
   ],
   "articles": [
+    {
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "source": "Dark Reading",
+      "published_pkt": "2026-12-18",
+      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, n..."
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-18",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic d..."
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-18",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Busi..."
+    },
     {
       "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
       "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
@@ -25,27 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2026-12-18",
       "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway..."
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-18",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macO..."
-    },
-    {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-18",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taugh..."
-    },
-    {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-18",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching prox..."
     }
   ]
 }

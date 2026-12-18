@@ -1,52 +1,52 @@
 {
-  "generated_date": "2026-12-18",
-  "total_kev_count": 1853,
+  "generated_date": "2026-12-19",
+  "total_kev_count": 1861,
   "source": "CISA KEV Catalog",
   "threats": [
     {
-      "cve_id": "CVE-2026-151754",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-      "vendor_product": "Barracuda Networks — Email Security Gateway (ESG)",
-      "date_added": "2026-12-17",
+      "cve_id": "CVE-2026-152070",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "vendor_product": "Acronis — Acronis Backup",
+      "date_added": "2026-12-18",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an u..."
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system..."
     },
     {
-      "cve_id": "CVE-2026-154269",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-      "vendor_product": "Drupal — Core",
-      "date_added": "2026-12-17",
+      "cve_id": "CVE-2026-152079",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "vendor_product": "Acronis — Acronis Backup",
+      "date_added": "2026-12-18",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not suf..."
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for..."
     },
     {
-      "cve_id": "CVE-2026-133146",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "vendor_product": "Ping Identity — PingAM",
-      "date_added": "2026-12-17",
+      "cve_id": "CVE-2026-146888",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "vendor_product": "Mitel — MiCollab",
+      "date_added": "2026-12-18",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow a..."
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remo..."
     },
     {
-      "cve_id": "CVE-2022-32793",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-      "vendor_product": "Apple — Multiple Products",
-      "date_added": "2026-12-16",
+      "cve_id": "CVE-2026-146879",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "vendor_product": "Mitel — MiCollab",
+      "date_added": "2026-12-18",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Dr..."
+      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conf..."
     },
     {
-      "cve_id": "CVE-2022-26771",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-      "vendor_product": "Apple — Multiple Products",
-      "date_added": "2026-12-16",
+      "cve_id": "CVE-2026-146868",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "vendor_product": "Mitel — MiCollab and MiVoice",
+      "date_added": "2026-12-18",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a mali..."
+      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted uploa..."
     }
   ]
 }

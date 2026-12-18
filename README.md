@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-18 (PKT)</code></p>
+<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-19 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -134,13 +134,13 @@
 
 | CVE ID | Status | Vendor / Product | Date Added | Summary |
 |---|---|---|---|---|
-| [**CVE-2026-151754**](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | EXPLOITED | Barracuda Networks — Email Security Gateway (ESG) | `2026-12-17` | Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an u... |
-| [**CVE-2026-154269**](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | EXPLOITED | Drupal — Core | `2026-12-17` | Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not suf... |
-| [**CVE-2026-133146**](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | EXPLOITED | Ping Identity — PingAM | `2026-12-17` | Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow a... |
-| [**CVE-2022-32793**](https://nvd.nist.gov/vuln/detail/CVE-2022-32793) | EXPLOITED | Apple — Multiple Products | `2026-12-16` | Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Dr... |
-| [**CVE-2022-26771**](https://nvd.nist.gov/vuln/detail/CVE-2022-26771) | EXPLOITED | Apple — Multiple Products | `2026-12-16` | Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a mali... |
+| [**CVE-2026-152070**](https://nvd.nist.gov/vuln/detail/CVE-2026-152070) | EXPLOITED | Acronis — Acronis Backup | `2026-12-18` | Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system... |
+| [**CVE-2026-152079**](https://nvd.nist.gov/vuln/detail/CVE-2026-152079) | EXPLOITED | Acronis — Acronis Backup | `2026-12-18` | Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for... |
+| [**CVE-2026-146888**](https://nvd.nist.gov/vuln/detail/CVE-2026-146888) | EXPLOITED | Mitel — MiCollab | `2026-12-18` | Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remo... |
+| [**CVE-2026-146879**](https://nvd.nist.gov/vuln/detail/CVE-2026-146879) | EXPLOITED | Mitel — MiCollab | `2026-12-18` | Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conf... |
+| [**CVE-2026-146868**](https://nvd.nist.gov/vuln/detail/CVE-2026-146868) | EXPLOITED | Mitel — MiCollab and MiVoice | `2026-12-18` | Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted uploa... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1853 Tracked KEVs</code> · <code>Synced 2026-12-18 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1861 Tracked KEVs</code> · <code>Synced 2026-12-19 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
+| `2026-12-18` | **Dark Reading** | [**Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack**](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack) |
+| `2026-12-18` | **The Hacker News** | [**New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks**](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html) |
+| `2026-12-18` | **The Hacker News** | [**Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs**](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html) |
 | `2026-12-18` | **Dark Reading** | [**Time to Ownership Is Your Largest Hidden Delay in Reducing Risk**](https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk) |
 | `2026-12-18` | **Dark Reading** | [**Amid Increasing Attacks, Small Businesses Need More Government Support**](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support) |
 | `2026-12-18` | **The Hacker News** | [**Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft**](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html) |
-| `2026-12-18` | **The Hacker News** | [**Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors**](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html) |
-| `2026-12-18` | **The Hacker News** | [**How to Prove Your AI Guardrails Stop Real Attacks**](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html) |
-| `2026-12-18` | **The Hacker News** | [**Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0**](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-18 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-19 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
