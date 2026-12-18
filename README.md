@@ -151,12 +151,12 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-18` | **Dark Reading** | [**Abbott Suffers 14M+ Data Breach & Class 1 Device Recall**](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall) |
-| `2026-12-18` | **Dark Reading** | [**What We Missed: Chinese Code Found in Air Force's Platform One**](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one) |
-| `2026-12-18` | **The Hacker News** | [**Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution**](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html) |
-| `2026-12-17` | **The Hacker News** | [**ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories**](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) |
-| `2026-12-17` | **The Hacker News** | [**PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module**](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html) |
-| `2026-12-17` | **The Hacker News** | [**AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment**](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html) |
+| `2026-12-18` | **The Hacker News** | [**Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0**](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html) |
+| `2026-12-18` | **The Hacker News** | [**CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal**](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) |
+| `2026-12-18` | **The Hacker News** | [**1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft**](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html) |
+| `2026-12-18` | **The Hacker News** | [**Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks**](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html) |
+| `2026-12-18` | **The Hacker News** | [**Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution**](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html) |
+| `2026-12-18` | **The Hacker News** | [**SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability**](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-18 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
