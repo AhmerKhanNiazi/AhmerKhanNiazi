@@ -6,6 +6,20 @@
   ],
   "articles": [
     {
+      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "source": "Dark Reading",
+      "published_pkt": "2026-12-18",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions."
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "source": "Dark Reading",
+      "published_pkt": "2026-12-18",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a majo..."
+    },
+    {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
       "source": "The Hacker News",
@@ -32,20 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2026-12-17",
       "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attac..."
-    },
-    {
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-17",
-      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and..."
-    },
-    {
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-17",
-      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for..."
     }
   ]
 }

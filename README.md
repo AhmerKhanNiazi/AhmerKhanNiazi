@@ -151,12 +151,12 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
+| `2026-12-18` | **Dark Reading** | [**Abbott Suffers 14M+ Data Breach & Class 1 Device Recall**](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall) |
+| `2026-12-18` | **Dark Reading** | [**What We Missed: Chinese Code Found in Air Force's Platform One**](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one) |
 | `2026-12-18` | **The Hacker News** | [**Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution**](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html) |
 | `2026-12-17` | **The Hacker News** | [**ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories**](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) |
 | `2026-12-17` | **The Hacker News** | [**PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module**](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html) |
 | `2026-12-17` | **The Hacker News** | [**AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment**](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html) |
-| `2026-12-17` | **The Hacker News** | [**AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical**](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) |
-| `2026-12-17` | **The Hacker News** | [**Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests**](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-18 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
