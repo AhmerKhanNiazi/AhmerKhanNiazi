@@ -151,12 +151,12 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
+| `2026-12-19` | **Dark Reading** | [**Hackers Hit 2 Polish Energy Companies, Cause Disruption**](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption) |
 | `2026-12-18` | **Dark Reading** | [**Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack**](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack) |
 | `2026-12-18` | **The Hacker News** | [**New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks**](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html) |
 | `2026-12-18` | **The Hacker News** | [**Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs**](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html) |
 | `2026-12-18` | **Dark Reading** | [**Time to Ownership Is Your Largest Hidden Delay in Reducing Risk**](https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk) |
 | `2026-12-18` | **Dark Reading** | [**Amid Increasing Attacks, Small Businesses Need More Government Support**](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support) |
-| `2026-12-18` | **The Hacker News** | [**Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft**](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-19 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
