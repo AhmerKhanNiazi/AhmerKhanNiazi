@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-19 (PKT)</code></p>
+<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-20 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -140,7 +140,7 @@
 | [**CVE-2026-146879**](https://nvd.nist.gov/vuln/detail/CVE-2026-146879) | EXPLOITED | Mitel — MiCollab | `2026-12-18` | Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conf... |
 | [**CVE-2026-146868**](https://nvd.nist.gov/vuln/detail/CVE-2026-146868) | EXPLOITED | Mitel — MiCollab and MiVoice | `2026-12-18` | Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted uploa... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1861 Tracked KEVs</code> · <code>Synced 2026-12-19 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1861 Tracked KEVs</code> · <code>Synced 2026-12-20 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -158,7 +158,7 @@
 | `2026-12-18` | **Dark Reading** | [**Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack**](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack) |
 | `2026-12-18` | **The Hacker News** | [**New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks**](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-19 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-20 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
