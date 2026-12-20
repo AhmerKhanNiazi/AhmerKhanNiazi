@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "sources": [
     "The Hacker News",
     "Dark Reading"
@@ -34,18 +34,18 @@
       "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and m..."
     },
     {
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "source": "Dark Reading",
+      "published_pkt": "2026-12-19",
+      "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptograph..."
+    },
+    {
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
       "source": "Dark Reading",
       "published_pkt": "2026-12-18",
       "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, n..."
-    },
-    {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-18",
-      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic d..."
     }
   ]
 }
