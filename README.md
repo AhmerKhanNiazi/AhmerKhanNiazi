@@ -151,12 +151,12 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-19` | **The Hacker News** | [**Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP**](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html) |
-| `2026-12-19` | **The Hacker News** | [**Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA**](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html) |
-| `2026-12-19` | **The Hacker News** | [**Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers**](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html) |
-| `2026-12-19` | **Dark Reading** | [**Hackers Hit 2 Polish Energy Companies, Cause Disruption**](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption) |
-| `2026-12-19` | **Dark Reading** | [**How CISOs Are Compressing Post-Quantum Migration Plans**](https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans) |
-| `2026-12-18` | **Dark Reading** | [**Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack**](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack) |
+| `2026-12-21` | **The Hacker News** | [**Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer**](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html) |
+| `2026-12-21` | **The Hacker News** | [**Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests**](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html) |
+| `2026-12-21` | **Dark Reading** | [**Hollie Hennessy: OT has no air gap. Here's what leaders must fix**](https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix) |
+| `2026-12-21` | **The Hacker News** | [**Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps**](https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html) |
+| `2026-12-21` | **The Hacker News** | [**Your Post-Quantum Migration Needs Five Deadlines**](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html) |
+| `2026-12-21` | **Dark Reading** | [**Theresa Lanowitz on AI-driven offensive security and cyber resilience**](https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-21 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
