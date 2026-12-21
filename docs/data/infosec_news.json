@@ -1,51 +1,51 @@
 {
-  "generated_date": "2026-12-21",
+  "generated_date": "2026-12-22",
   "sources": [
     "The Hacker News",
     "Dark Reading"
   ],
   "articles": [
     {
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-21",
-      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, soft..."
-    },
-    {
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-21",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-so..."
-    },
-    {
-      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-      "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "source": "Dark Reading",
-      "published_pkt": "2026-12-21",
-      "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how..."
+      "published_pkt": "2026-12-22",
+      "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the c..."
     },
     {
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-21",
-      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed t..."
-    },
-    {
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-21",
-      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one fo..."
-    },
-    {
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
       "source": "Dark Reading",
+      "published_pkt": "2026-12-22",
+      "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from uns..."
+    },
+    {
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "source": "The Hacker News",
       "published_pkt": "2026-12-21",
-      "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing fa..."
+      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database o..."
+    },
+    {
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-21",
+      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a resear..."
+    },
+    {
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-21",
+      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages..."
+    },
+    {
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-21",
+      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, sug..."
     }
   ]
 }

@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-21 (PKT)</code></p>
+<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-22 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -140,7 +140,7 @@
 | [**CVE-2026-146879**](https://nvd.nist.gov/vuln/detail/CVE-2026-146879) | EXPLOITED | Mitel — MiCollab | `2026-12-18` | Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conf... |
 | [**CVE-2026-146868**](https://nvd.nist.gov/vuln/detail/CVE-2026-146868) | EXPLOITED | Mitel — MiCollab and MiVoice | `2026-12-18` | Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted uploa... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1861 Tracked KEVs</code> · <code>Synced 2026-12-21 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1861 Tracked KEVs</code> · <code>Synced 2026-12-22 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-21` | **The Hacker News** | [**Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer**](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html) |
-| `2026-12-21` | **The Hacker News** | [**Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests**](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html) |
-| `2026-12-21` | **Dark Reading** | [**Hollie Hennessy: OT has no air gap. Here's what leaders must fix**](https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix) |
-| `2026-12-21` | **The Hacker News** | [**Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps**](https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html) |
-| `2026-12-21` | **The Hacker News** | [**Your Post-Quantum Migration Needs Five Deadlines**](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html) |
-| `2026-12-21` | **Dark Reading** | [**Theresa Lanowitz on AI-driven offensive security and cyber resilience**](https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience) |
+| `2026-12-22` | **Dark Reading** | [**1Password Breach Illustrates the Dangers of Fake Interviews**](https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews) |
+| `2026-12-22` | **Dark Reading** | [**Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains**](https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains) |
+| `2026-12-21` | **The Hacker News** | [**Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365**](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html) |
+| `2026-12-21` | **The Hacker News** | [**ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member**](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html) |
+| `2026-12-21` | **The Hacker News** | [**Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages**](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html) |
+| `2026-12-21` | **The Hacker News** | [**Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks**](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-21 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-22 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
