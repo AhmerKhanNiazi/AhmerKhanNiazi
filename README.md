@@ -151,12 +151,12 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
+| `2026-12-22` | **The Hacker News** | [**Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks**](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html) |
+| `2026-12-22` | **The Hacker News** | [**Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign**](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html) |
+| `2026-12-22` | **The Hacker News** | [**ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants**](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html) |
 | `2026-12-22` | **Dark Reading** | [**1Password Breach Illustrates the Dangers of Fake Interviews**](https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews) |
 | `2026-12-22` | **Dark Reading** | [**Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains**](https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains) |
 | `2026-12-21` | **The Hacker News** | [**Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365**](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html) |
-| `2026-12-21` | **The Hacker News** | [**ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member**](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html) |
-| `2026-12-21` | **The Hacker News** | [**Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages**](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html) |
-| `2026-12-21` | **The Hacker News** | [**Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks**](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-22 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->

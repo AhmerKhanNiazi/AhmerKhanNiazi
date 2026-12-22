@@ -6,6 +6,27 @@
   ],
   "articles": [
     {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-22",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been e..."
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-22",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Iva..."
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-22",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"un..."
+    },
+    {
       "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "source": "Dark Reading",
@@ -25,27 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2026-12-21",
       "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database o..."
-    },
-    {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-21",
-      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a resear..."
-    },
-    {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-21",
-      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages..."
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-21",
-      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, sug..."
     }
   ]
 }
