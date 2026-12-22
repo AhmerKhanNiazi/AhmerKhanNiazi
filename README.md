@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-22 (PKT)</code></p>
+<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-23 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -134,13 +134,13 @@
 
 | CVE ID | Status | Vendor / Product | Date Added | Summary |
 |---|---|---|---|---|
+| [**CVE-2026-138442**](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | EXPLOITED | ServiceNow — ServiceNow AI Platform | `2026-12-22` | ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsaf... |
+| [**CVE-2026-145459**](https://nvd.nist.gov/vuln/detail/CVE-2026-145459) | EXPLOITED | Apple — iOS and iPadOS | `2026-12-22` | Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a malic... |
 | [**CVE-2026-152070**](https://nvd.nist.gov/vuln/detail/CVE-2026-152070) | EXPLOITED | Acronis — Acronis Backup | `2026-12-18` | Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system... |
 | [**CVE-2026-152079**](https://nvd.nist.gov/vuln/detail/CVE-2026-152079) | EXPLOITED | Acronis — Acronis Backup | `2026-12-18` | Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for... |
 | [**CVE-2026-146888**](https://nvd.nist.gov/vuln/detail/CVE-2026-146888) | EXPLOITED | Mitel — MiCollab | `2026-12-18` | Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remo... |
-| [**CVE-2026-146879**](https://nvd.nist.gov/vuln/detail/CVE-2026-146879) | EXPLOITED | Mitel — MiCollab | `2026-12-18` | Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conf... |
-| [**CVE-2026-146868**](https://nvd.nist.gov/vuln/detail/CVE-2026-146868) | EXPLOITED | Mitel — MiCollab and MiVoice | `2026-12-18` | Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted uploa... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1861 Tracked KEVs</code> · <code>Synced 2026-12-22 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1863 Tracked KEVs</code> · <code>Synced 2026-12-23 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
+| `2026-12-23` | **Dark Reading** | [**Alleged ShinyHunters Members, BreachForums Founders Indicted**](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted) |
+| `2026-12-23` | **Dark Reading** | [**Zero-Click RCE Chain Opens Devices to Takeover via Google Messages**](https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages) |
+| `2026-12-22` | **The Hacker News** | [**Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes**](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html) |
+| `2026-12-22` | **The Hacker News** | [**New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA**](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html) |
+| `2026-12-22` | **The Hacker News** | [**Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials**](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html) |
 | `2026-12-22` | **The Hacker News** | [**Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities**](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html) |
-| `2026-12-22` | **The Hacker News** | [**Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym**](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html) |
-| `2026-12-22` | **The Hacker News** | [**OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access**](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html) |
-| `2026-12-22` | **The Hacker News** | [**U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies**](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html) |
-| `2026-12-22` | **The Hacker News** | [**Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks**](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html) |
-| `2026-12-22` | **The Hacker News** | [**Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign**](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-22 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-23 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
