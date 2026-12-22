@@ -6,6 +6,34 @@
   ],
   "articles": [
     {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-22",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, da..."
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-22",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and..."
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-22",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web..."
+    },
+    {
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-22",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of..."
+    },
+    {
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
       "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
       "source": "The Hacker News",
@@ -18,34 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2026-12-22",
       "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Iva..."
-    },
-    {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-22",
-      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"un..."
-    },
-    {
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "source": "Dark Reading",
-      "published_pkt": "2026-12-22",
-      "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the c..."
-    },
-    {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "source": "Dark Reading",
-      "published_pkt": "2026-12-22",
-      "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from uns..."
-    },
-    {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-21",
-      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database o..."
     }
   ]
 }

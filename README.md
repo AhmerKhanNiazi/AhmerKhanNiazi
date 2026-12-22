@@ -151,12 +151,12 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
+| `2026-12-22` | **The Hacker News** | [**Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities**](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html) |
+| `2026-12-22` | **The Hacker News** | [**Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym**](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html) |
+| `2026-12-22` | **The Hacker News** | [**OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access**](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html) |
+| `2026-12-22` | **The Hacker News** | [**U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies**](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html) |
 | `2026-12-22` | **The Hacker News** | [**Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks**](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html) |
 | `2026-12-22` | **The Hacker News** | [**Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign**](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html) |
-| `2026-12-22` | **The Hacker News** | [**ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants**](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html) |
-| `2026-12-22` | **Dark Reading** | [**1Password Breach Illustrates the Dangers of Fake Interviews**](https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews) |
-| `2026-12-22` | **Dark Reading** | [**Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains**](https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains) |
-| `2026-12-21` | **The Hacker News** | [**Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365**](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-22 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
