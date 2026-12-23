@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-23 (PKT)</code></p>
+<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-24 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -134,13 +134,13 @@
 
 | CVE ID | Status | Vendor / Product | Date Added | Summary |
 |---|---|---|---|---|
+| [**CVE-2026-156442**](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) | EXPLOITED | Quantum — CatDV | `2026-12-23` | Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vu... |
+| [**CVE-2026-156441**](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) | EXPLOITED | Quantum — CatDV | `2026-12-23` | Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows... |
+| [**CVE-2026-125615**](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | EXPLOITED | Six Apart — Movable Type | `2026-12-23` | Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an... |
+| [**CVE-2026-144980**](https://nvd.nist.gov/vuln/detail/CVE-2026-144980) | EXPLOITED | Six Apart — Movable Type | `2026-12-23` | Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a... |
 | [**CVE-2026-138442**](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | EXPLOITED | ServiceNow — ServiceNow AI Platform | `2026-12-22` | ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsaf... |
-| [**CVE-2026-145459**](https://nvd.nist.gov/vuln/detail/CVE-2026-145459) | EXPLOITED | Apple — iOS and iPadOS | `2026-12-22` | Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a malic... |
-| [**CVE-2026-152070**](https://nvd.nist.gov/vuln/detail/CVE-2026-152070) | EXPLOITED | Acronis — Acronis Backup | `2026-12-18` | Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system... |
-| [**CVE-2026-152079**](https://nvd.nist.gov/vuln/detail/CVE-2026-152079) | EXPLOITED | Acronis — Acronis Backup | `2026-12-18` | Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for... |
-| [**CVE-2026-146888**](https://nvd.nist.gov/vuln/detail/CVE-2026-146888) | EXPLOITED | Mitel — MiCollab | `2026-12-18` | Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remo... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1863 Tracked KEVs</code> · <code>Synced 2026-12-23 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1867 Tracked KEVs</code> · <code>Synced 2026-12-24 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-23` | **The Hacker News** | [**Why Helpdesk Verification Has to Work Both Ways**](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html) |
-| `2026-12-23` | **The Hacker News** | [**Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets**](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html) |
-| `2026-12-23` | **The Hacker News** | [**Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins**](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html) |
-| `2026-12-23` | **The Hacker News** | [**WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats**](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html) |
-| `2026-12-23` | **The Hacker News** | [**Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created**](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html) |
-| `2026-12-23` | **Dark Reading** | [**Alleged ShinyHunters Members, BreachForums Founders Indicted**](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted) |
+| `2026-12-24` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-24` | **Dark Reading** | [**Carnegie Mellon, Duke Face AI-Assisted Cyberattacks**](https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks) |
+| `2026-12-24` | **The Hacker News** | [**Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner**](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html) |
+| `2026-12-23` | **Dark Reading** | [**'SyncPress' Campaign Kicks Off WordPress Attackapalooza**](https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza) |
+| `2026-12-23` | **The Hacker News** | [**New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords**](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html) |
+| `2026-12-23` | **The Hacker News** | [**Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords**](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-23 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-24 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
