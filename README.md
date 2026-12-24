@@ -152,11 +152,11 @@
 | Date (PKT) | Source | Headline |
 |---|---|---|
 | `2026-12-24` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-24` | **The Hacker News** | [**Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure**](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html) |
+| `2026-12-24` | **The Hacker News** | [**Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw**](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html) |
+| `2026-12-24` | **The Hacker News** | [**Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server**](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html) |
+| `2026-12-24` | **The Hacker News** | [**Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files**](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html) |
 | `2026-12-24` | **Dark Reading** | [**Carnegie Mellon, Duke Face AI-Assisted Cyberattacks**](https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks) |
-| `2026-12-24` | **The Hacker News** | [**Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner**](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html) |
-| `2026-12-23` | **Dark Reading** | [**'SyncPress' Campaign Kicks Off WordPress Attackapalooza**](https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza) |
-| `2026-12-23` | **The Hacker News** | [**New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords**](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html) |
-| `2026-12-23` | **The Hacker News** | [**Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords**](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-24 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
