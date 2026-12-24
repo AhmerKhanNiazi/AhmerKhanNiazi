@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>11 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-24 (PKT)</code></p>
+<p align="center"><code>12 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-25 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -116,12 +116,12 @@
 <!-- RECENT_ACTIVITY_START -->
 | Date (PKT) | Activity | Repository |
 |---|---|---|
+| `2026-12-24` | **Push** · Pushed 1 commit to `main` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
 | `2026-12-12` | **Push** · Pushed 1 commit to `main` | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
 | `2026-12-12` | **Create** · Created branch `main` | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
 | `2026-12-12` | **Push** · Pushed 2 commits | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
 | `2026-12-01` | **Starred** · Starred repository | [**Cloud-NativeApplication-CCP**](https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP) |
 | `2026-11-11` | **Updated** · Active repository (Python) | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
-| `2026-11-10` | **Updated** · Active repository (Python) | [**VaultChainGaurd-InformationSec**](https://github.com/AhmerKhanNiazi/VaultChainGaurd-InformationSec) |
 <!-- RECENT_ACTIVITY_END -->
 
 </details>
@@ -140,7 +140,7 @@
 | [**CVE-2026-144980**](https://nvd.nist.gov/vuln/detail/CVE-2026-144980) | EXPLOITED | Six Apart — Movable Type | `2026-12-23` | Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a... |
 | [**CVE-2026-138442**](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | EXPLOITED | ServiceNow — ServiceNow AI Platform | `2026-12-22` | ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsaf... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1867 Tracked KEVs</code> · <code>Synced 2026-12-24 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1867 Tracked KEVs</code> · <code>Synced 2026-12-25 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-24` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
-| `2026-12-24` | **The Hacker News** | [**Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure**](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html) |
-| `2026-12-24` | **The Hacker News** | [**Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw**](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html) |
-| `2026-12-24` | **The Hacker News** | [**Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server**](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html) |
-| `2026-12-24` | **The Hacker News** | [**Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files**](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html) |
-| `2026-12-24` | **Dark Reading** | [**Carnegie Mellon, Duke Face AI-Assisted Cyberattacks**](https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks) |
+| `2026-12-25` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-24` | **The Hacker News** | [**PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers**](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html) |
+| `2026-12-24` | **Dark Reading** | [**The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting**](https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting) |
+| `2026-12-24` | **The Hacker News** | [**Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals**](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html) |
+| `2026-12-24` | **The Hacker News** | [**ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories**](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html) |
+| `2026-12-24` | **Dark Reading** | [**As AI Finds More Flaws, Insurers Debate the Breach Risk**](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-24 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-25 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
