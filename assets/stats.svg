@@ -8,11 +8,11 @@
   <text x="858" y="40" text-anchor="end" font-family="'Courier New',monospace" font-size="10" fill="#71717a" letter-spacing="0.6">PUBLIC REPOSITORIES</text>
   <line x1="42" y1="206" x2="858" y2="206" stroke="#1c1c1f" stroke-width="1"/>
   <text x="42" y="223" font-family="'Courier New',monospace" font-size="9.5" fill="#71717a">github.com/AhmerKhanNiazi</text>
-  <text x="858" y="223" text-anchor="end" font-family="'Courier New',monospace" font-size="9.5" fill="#a1a1aa">SYNCED 2026-12-25 · PKT</text>
+  <text x="858" y="223" text-anchor="end" font-family="'Courier New',monospace" font-size="9.5" fill="#a1a1aa">SYNCED 2026-12-26 · PKT</text>
 
   <rect x="42" y="56" width="184" height="62" rx="8" fill="#141414" stroke="#27272a" stroke-width="1"/>
   <text x="58" y="77" font-family="'Courier New',monospace" font-size="9.5" fill="#a1a1aa" letter-spacing="0.8">PUBLIC REPOS</text>
-  <text x="58" y="105" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="25" fill="#ffffff">12</text>
+  <text x="58" y="105" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="25" fill="#ffffff">13</text>
   <rect x="242" y="56" width="184" height="62" rx="8" fill="#141414" stroke="#27272a" stroke-width="1"/>
   <text x="258" y="77" font-family="'Courier New',monospace" font-size="9.5" fill="#a1a1aa" letter-spacing="0.8">TOTAL STARS</text>
   <text x="258" y="105" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="25" fill="#ffffff">15</text>
@@ -24,23 +24,23 @@
   <text x="258" y="179" font-family="'Inter',-apple-system,sans-serif" font-weight="700" font-size="25" fill="#ffffff">6</text>
   <text x="468" y="64" font-family="'Courier New',monospace" font-weight="700" font-size="11" fill="#ffffff" letter-spacing="0.8">LANGUAGE TELEMETRY</text>
   <text x="468" y="84" font-family="'Courier New',monospace" font-size="11" fill="#ffffff">Python</text>
-  <text x="842" y="84" text-anchor="end" font-family="'Courier New',monospace" font-size="10.5" fill="#a1a1aa">5 (42%)</text>
+  <text x="842" y="84" text-anchor="end" font-family="'Courier New',monospace" font-size="10.5" fill="#a1a1aa">5 (38%)</text>
   <rect x="468" y="89" width="374" height="7" rx="3.5" fill="#141414" stroke="#27272a" stroke-width="0.6"/>
-  <rect x="468" y="89" width="156" height="7" rx="3.5" fill="#ffffff"/>
+  <rect x="468" y="89" width="144" height="7" rx="3.5" fill="#ffffff"/>
   <text x="468" y="109" font-family="'Courier New',monospace" font-size="11" fill="#ffffff">JavaScript</text>
-  <text x="842" y="109" text-anchor="end" font-family="'Courier New',monospace" font-size="10.5" fill="#a1a1aa">4 (33%)</text>
+  <text x="842" y="109" text-anchor="end" font-family="'Courier New',monospace" font-size="10.5" fill="#a1a1aa">4 (31%)</text>
   <rect x="468" y="114" width="374" height="7" rx="3.5" fill="#141414" stroke="#27272a" stroke-width="0.6"/>
-  <rect x="468" y="114" width="125" height="7" rx="3.5" fill="#d4d4d8"/>
-  <text x="468" y="134" font-family="'Courier New',monospace" font-size="11" fill="#ffffff">C</text>
-  <text x="842" y="134" text-anchor="end" font-family="'Courier New',monospace" font-size="10.5" fill="#a1a1aa">1 (8%)</text>
+  <rect x="468" y="114" width="115" height="7" rx="3.5" fill="#d4d4d8"/>
+  <text x="468" y="134" font-family="'Courier New',monospace" font-size="11" fill="#ffffff">Other</text>
+  <text x="842" y="134" text-anchor="end" font-family="'Courier New',monospace" font-size="10.5" fill="#a1a1aa">2 (15%)</text>
   <rect x="468" y="139" width="374" height="7" rx="3.5" fill="#141414" stroke="#27272a" stroke-width="0.6"/>
-  <rect x="468" y="139" width="31" height="7" rx="3.5" fill="#a1a1aa"/>
-  <text x="468" y="159" font-family="'Courier New',monospace" font-size="11" fill="#ffffff">Java</text>
+  <rect x="468" y="139" width="58" height="7" rx="3.5" fill="#a1a1aa"/>
+  <text x="468" y="159" font-family="'Courier New',monospace" font-size="11" fill="#ffffff">C</text>
   <text x="842" y="159" text-anchor="end" font-family="'Courier New',monospace" font-size="10.5" fill="#a1a1aa">1 (8%)</text>
   <rect x="468" y="164" width="374" height="7" rx="3.5" fill="#141414" stroke="#27272a" stroke-width="0.6"/>
-  <rect x="468" y="164" width="31" height="7" rx="3.5" fill="#71717a"/>
-  <text x="468" y="184" font-family="'Courier New',monospace" font-size="11" fill="#ffffff">Other</text>
+  <rect x="468" y="164" width="29" height="7" rx="3.5" fill="#71717a"/>
+  <text x="468" y="184" font-family="'Courier New',monospace" font-size="11" fill="#ffffff">Java</text>
   <text x="842" y="184" text-anchor="end" font-family="'Courier New',monospace" font-size="10.5" fill="#a1a1aa">1 (8%)</text>
   <rect x="468" y="189" width="374" height="7" rx="3.5" fill="#141414" stroke="#27272a" stroke-width="0.6"/>
-  <rect x="468" y="189" width="31" height="7" rx="3.5" fill="#52525b"/>
+  <rect x="468" y="189" width="29" height="7" rx="3.5" fill="#52525b"/>
 </svg>

@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>12 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-25 (PKT)</code></p>
+<p align="center"><code>13 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-26 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -116,12 +116,12 @@
 <!-- RECENT_ACTIVITY_START -->
 | Date (PKT) | Activity | Repository |
 |---|---|---|
+| `2026-12-25` | **Push** · Pushed 1 commit to `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 | `2026-12-24` | **Push** · Pushed 1 commit to `main` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
+| `2026-12-26` | **Release** · Published release `v4.10.4` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
+| `2026-12-24` | **Push** · Pushed 2 commits | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
 | `2026-12-12` | **Push** · Pushed 1 commit to `main` | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
 | `2026-12-12` | **Create** · Created branch `main` | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
-| `2026-12-12` | **Push** · Pushed 2 commits | [**university-events-dbms**](https://github.com/AhmerKhanNiazi/university-events-dbms) |
-| `2026-12-01` | **Starred** · Starred repository | [**Cloud-NativeApplication-CCP**](https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP) |
-| `2026-11-11` | **Updated** · Active repository (Python) | [**SecureVault-Network-Security**](https://github.com/AhmerKhanNiazi/SecureVault-Network-Security) |
 <!-- RECENT_ACTIVITY_END -->
 
 </details>
@@ -140,7 +140,7 @@
 | [**CVE-2026-144980**](https://nvd.nist.gov/vuln/detail/CVE-2026-144980) | EXPLOITED | Six Apart — Movable Type | `2026-12-23` | Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a... |
 | [**CVE-2026-138442**](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | EXPLOITED | ServiceNow — ServiceNow AI Platform | `2026-12-22` | ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsaf... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1867 Tracked KEVs</code> · <code>Synced 2026-12-25 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1867 Tracked KEVs</code> · <code>Synced 2026-12-26 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-25` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-26` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-25` | **The Hacker News** | [**Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites**](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html) |
+| `2026-12-25` | **The Hacker News** | [**Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds**](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) |
+| `2026-12-25` | **The Hacker News** | [**Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version**](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html) |
 | `2026-12-25` | **The Hacker News** | [**Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords**](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html) |
 | `2026-12-25` | **The Hacker News** | [**Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track**](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html) |
-| `2026-12-25` | **The Hacker News** | [**iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap**](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html) |
-| `2026-12-25` | **The Hacker News** | [**Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL**](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html) |
-| `2026-12-25` | **The Hacker News** | [**Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian**](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-25 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-26 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>

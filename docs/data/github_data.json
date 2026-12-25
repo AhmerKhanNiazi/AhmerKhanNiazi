@@ -1,26 +1,26 @@
 {
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "profile": {
     "login": "AhmerKhanNiazi",
     "name": "Ahmer Khan Niazi",
     "avatar_url": "https://avatars.githubusercontent.com/u/112165297?v=4",
     "html_url": "https://github.com/AhmerKhanNiazi",
-    "public_repos": 13,
+    "public_repos": 14,
     "followers": 6,
     "following": 4,
     "bio": "CyberSecurity Undergrad Systems Internals | Kernel / Hardware Level Breakpointing / Software Level Breakpointing • eBPF (Em Stealthy So High)",
     "location": "Karachi, Pakistan."
   },
   "stats": {
-    "total_public_repos": 12,
+    "total_public_repos": 13,
     "total_stars": 15,
     "total_forks": 0,
     "languages": {
       "Python": 5,
       "JavaScript": 4,
+      "Other": 2,
       "C": 1,
-      "Java": 1,
-      "Other": 1
+      "Java": 1
     }
   },
   "repos": [
@@ -183,6 +183,20 @@
       "pushed_at": "2026-07-15T10:29:47Z"
     },
     {
+      "name": "SecureVault-LAN-Releases",
+      "full_name": "AhmerKhanNiazi/SecureVault-LAN-Releases",
+      "html_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases",
+      "description": "Binary-only signed OTA releases for SecureVault LAN (no source code).",
+      "language": "Other",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "homepage": "",
+      "created_at": "2026-12-25T18:02:41Z",
+      "updated_at": "2026-12-25T18:02:43Z",
+      "pushed_at": "2026-12-25T19:35:37Z"
+    },
+    {
       "name": "ESP32-Extender",
       "full_name": "AhmerKhanNiazi/ESP32-Extender",
       "html_url": "https://github.com/AhmerKhanNiazi/ESP32-Extender",
@@ -213,12 +227,36 @@
   ],
   "recent_activity": [
     {
+      "date": "2026-12-25",
+      "icon": "",
+      "action": "Push",
+      "repo_name": "SecureVault-LAN-Releases",
+      "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases",
+      "detail": "Pushed 1 commit to `main`"
+    },
+    {
       "date": "2026-12-24",
       "icon": "",
       "action": "Push",
       "repo_name": "ESP32-Extender",
       "repo_url": "https://github.com/AhmerKhanNiazi/ESP32-Extender",
       "detail": "Pushed 1 commit to `main`"
+    },
+    {
+      "date": "2026-12-26",
+      "icon": "",
+      "action": "Release",
+      "repo_name": "SecureVault-LAN-Releases",
+      "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases",
+      "detail": "Published release `v4.10.4`"
+    },
+    {
+      "date": "2026-12-24",
+      "icon": "",
+      "action": "Push",
+      "repo_name": "ESP32-Extender",
+      "repo_url": "https://github.com/AhmerKhanNiazi/ESP32-Extender",
+      "detail": "Pushed 2 commits"
     },
     {
       "date": "2026-12-12",
@@ -235,30 +273,6 @@
       "repo_name": "university-events-dbms",
       "repo_url": "https://github.com/AhmerKhanNiazi/university-events-dbms",
       "detail": "Created branch `main`"
-    },
-    {
-      "date": "2026-12-12",
-      "icon": "",
-      "action": "Push",
-      "repo_name": "university-events-dbms",
-      "repo_url": "https://github.com/AhmerKhanNiazi/university-events-dbms",
-      "detail": "Pushed 2 commits"
-    },
-    {
-      "date": "2026-12-01",
-      "icon": "",
-      "action": "Starred",
-      "repo_name": "Cloud-NativeApplication-CCP",
-      "repo_url": "https://github.com/AhmerKhanNiazi/Cloud-NativeApplication-CCP",
-      "detail": "Starred repository"
-    },
-    {
-      "date": "2026-11-11",
-      "icon": "",
-      "action": "Updated",
-      "repo_name": "SecureVault-Network-Security",
-      "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-Network-Security",
-      "detail": "Active repository (Python)"
     }
   ]
 }
