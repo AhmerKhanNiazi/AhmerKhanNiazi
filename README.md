@@ -152,11 +152,11 @@
 | Date (PKT) | Source | Headline |
 |---|---|---|
 | `2026-12-25` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
-| `2026-12-24` | **The Hacker News** | [**PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers**](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html) |
-| `2026-12-24` | **Dark Reading** | [**The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting**](https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting) |
-| `2026-12-24` | **The Hacker News** | [**Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals**](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html) |
-| `2026-12-24` | **The Hacker News** | [**ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories**](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html) |
-| `2026-12-24` | **Dark Reading** | [**As AI Finds More Flaws, Insurers Debate the Breach Risk**](https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk) |
+| `2026-12-25` | **The Hacker News** | [**Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords**](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html) |
+| `2026-12-25` | **The Hacker News** | [**Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track**](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html) |
+| `2026-12-25` | **The Hacker News** | [**iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap**](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html) |
+| `2026-12-25` | **The Hacker News** | [**Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL**](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html) |
+| `2026-12-25` | **The Hacker News** | [**Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian**](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-25 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
