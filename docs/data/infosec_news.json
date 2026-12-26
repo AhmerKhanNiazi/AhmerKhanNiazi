@@ -13,6 +13,20 @@
       "summary": "Cybersecurity news briefing."
     },
     {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-26",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the atta..."
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-26",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card i..."
+    },
+    {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
       "source": "The Hacker News",
@@ -32,20 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2026-12-25",
       "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own mone..."
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-25",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run cod..."
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-25",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to..."
     }
   ]
 }

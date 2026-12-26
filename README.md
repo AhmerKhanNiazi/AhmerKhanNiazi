@@ -116,12 +116,12 @@
 <!-- RECENT_ACTIVITY_START -->
 | Date (PKT) | Activity | Repository |
 |---|---|---|
+| `2026-12-25` | **Push** · Pushed 1 commit to `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 | `2026-12-25` | **Create** · Created branch `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 | `2026-12-24` | **Push** · Pushed 1 commit to `main` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
 | `2026-12-25` | **Push** · Pushed 1 commit to `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 | `2026-12-24` | **Push** · Pushed 1 commit to `main` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
 | `2026-12-26` | **Release** · Published release `v4.10.4` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
-| `2026-12-24` | **Push** · Pushed 1 commit to `main` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
 <!-- RECENT_ACTIVITY_END -->
 
 </details>
@@ -152,11 +152,11 @@
 | Date (PKT) | Source | Headline |
 |---|---|---|
 | `2026-12-26` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-26` | **The Hacker News** | [**Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs**](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) |
+| `2026-12-26` | **The Hacker News** | [**WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data**](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html) |
 | `2026-12-26` | **The Hacker News** | [**INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects**](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html) |
 | `2026-12-25` | **The Hacker News** | [**Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites**](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html) |
 | `2026-12-25` | **The Hacker News** | [**Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds**](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) |
-| `2026-12-25` | **The Hacker News** | [**Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version**](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html) |
-| `2026-12-25` | **The Hacker News** | [**Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords**](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-26 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
