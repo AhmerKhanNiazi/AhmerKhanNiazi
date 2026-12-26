@@ -13,6 +13,13 @@
       "summary": "Cybersecurity news briefing."
     },
     {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-26",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142..."
+    },
+    {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "source": "The Hacker News",
@@ -39,13 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2026-12-25",
       "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to..."
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-25",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed..."
     }
   ]
 }
