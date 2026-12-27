@@ -116,12 +116,12 @@
 <!-- RECENT_ACTIVITY_START -->
 | Date (PKT) | Activity | Repository |
 |---|---|---|
+| `2026-12-26` | **Push** · Pushed 1 commit to `main` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
+| `2026-12-27` | **Release** · Published release `v4.10.8` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 | `2026-12-26` | **Push** · Pushed 1 commit to `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 | `2026-12-26` | **Push** · Pushed 1 commit to `main` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
 | `2026-12-26` | **Push** · Pushed 2 commits | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 | `2026-12-26` | **Release** · Published release `v4.10.7` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
-| `2026-12-25` | **Push** · Pushed 1 commit to `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
-| `2026-12-25` | **Create** · Created branch `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 <!-- RECENT_ACTIVITY_END -->
 
 </details>
