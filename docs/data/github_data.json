@@ -230,6 +230,14 @@
       "date": "2026-12-26",
       "icon": "",
       "action": "Push",
+      "repo_name": "ESP32-Extender",
+      "repo_url": "https://github.com/AhmerKhanNiazi/ESP32-Extender",
+      "detail": "Pushed 2 commits"
+    },
+    {
+      "date": "2026-12-26",
+      "icon": "",
+      "action": "Push",
       "repo_name": "SecureVault-LAN-Releases",
       "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases",
       "detail": "Pushed 1 commit to `main`"
@@ -264,14 +272,6 @@
       "action": "Push",
       "repo_name": "ESP32-Extender",
       "repo_url": "https://github.com/AhmerKhanNiazi/ESP32-Extender",
-      "detail": "Pushed 1 commit to `main`"
-    },
-    {
-      "date": "2026-12-26",
-      "icon": "",
-      "action": "Push",
-      "repo_name": "SecureVault-LAN-Releases",
-      "repo_url": "https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases",
       "detail": "Pushed 1 commit to `main`"
     }
   ]
