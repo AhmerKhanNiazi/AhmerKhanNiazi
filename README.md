@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>13 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-29 (PKT)</code></p>
+<p align="center"><code>13 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-30 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -116,7 +116,7 @@
 <!-- RECENT_ACTIVITY_START -->
 | Date (PKT) | Activity | Repository |
 |---|---|---|
-| `2026-12-29` | **Push** · Pushed 1 commit to `main` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
+| `2026-12-29` | **Push** · Pushed 3 commits | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
 | `2026-12-29` | **Release** · Published release `v2.8.0` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
 | `2026-12-27` | **Push** · Pushed 1 commit to `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 | `2026-12-26` | **Push** · Pushed 3 commits | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
@@ -134,13 +134,13 @@
 
 | CVE ID | Status | Vendor / Product | Date Added | Summary |
 |---|---|---|---|---|
+| [**CVE-2026-161211**](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | EXPLOITED | Validator — Nu.Validator | `2026-12-29` | Validator Nu.Validator contains an improper control of generation of code vulnerability which can allo... |
+| [**CVE-2026-52728**](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | EXPLOITED | pluginsGLPI — GenericObject | `2026-12-29` | pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-t... |
+| [**CVE-2020-15175**](https://nvd.nist.gov/vuln/detail/CVE-2020-15175) | EXPLOITED | GLPI Project / Teclib — GLPI | `2026-12-29` | Teclib GLPI contains a files or directories accessible to external parties vulnerability in the plugin... |
+| [**CVE-2026-149358**](https://nvd.nist.gov/vuln/detail/CVE-2026-149358) | EXPLOITED | CAREL — boss Supervisors | `2026-12-29` | CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker w... |
 | [**CVE-2026-152654**](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | EXPLOITED | SonicWall — SMA1000 Appliances | `2026-12-28` | SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in th... |
-| [**CVE-2026-139968**](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | EXPLOITED | Six Apart — Movable Type | `2026-12-28` | Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated... |
-| [**CVE-2026-155261**](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | EXPLOITED | Rocket Software — Rocket Terminal Emulator | `2026-12-28` | Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for c... |
-| [**CVE-2026-156442**](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) | EXPLOITED | Quantum — CatDV | `2026-12-23` | Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vu... |
-| [**CVE-2026-156441**](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) | EXPLOITED | Quantum — CatDV | `2026-12-23` | Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1870 Tracked KEVs</code> · <code>Synced 2026-12-29 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1874 Tracked KEVs</code> · <code>Synced 2026-12-30 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-29` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-30` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-29` | **The Hacker News** | [**Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack**](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) |
+| `2026-12-29` | **The Hacker News** | [**Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code**](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) |
+| `2026-12-29` | **The Hacker News** | [**QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough**](https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html) |
+| `2026-12-29` | **Dark Reading** | [**3 AI Adoption Risks That Can Be Corrected — If You Act Now**](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now) |
 | `2026-12-29` | **Dark Reading** | [**Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention**](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention) |
-| `2026-12-29` | **The Hacker News** | [**New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules**](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html) |
-| `2026-12-29` | **The Hacker News** | [**Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code**](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html) |
-| `2026-12-29` | **The Hacker News** | [**A Defensive Framework to Mitigate Agentic Attacks**](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html) |
-| `2026-12-29` | **The Hacker News** | [**CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws**](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-29 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-30 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
