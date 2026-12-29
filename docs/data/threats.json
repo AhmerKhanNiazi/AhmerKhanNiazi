@@ -1,8 +1,35 @@
 {
-  "generated_date": "2026-12-28",
-  "total_kev_count": 1867,
+  "generated_date": "2026-12-29",
+  "total_kev_count": 1870,
   "source": "CISA KEV Catalog",
   "threats": [
+    {
+      "cve_id": "CVE-2026-152654",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "vendor_product": "SonicWall — SMA1000 Appliances",
+      "date_added": "2026-12-28",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in th..."
+    },
+    {
+      "cve_id": "CVE-2026-139968",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "vendor_product": "Six Apart — Movable Type",
+      "date_added": "2026-12-28",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated..."
+    },
+    {
+      "cve_id": "CVE-2026-155261",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+      "vendor_product": "Rocket Software — Rocket Terminal Emulator",
+      "date_added": "2026-12-28",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for c..."
+    },
     {
       "cve_id": "CVE-2026-156442",
       "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
@@ -20,33 +47,6 @@
       "ransomware": "Unknown",
       "status": "EXPLOITED",
       "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows..."
-    },
-    {
-      "cve_id": "CVE-2026-125615",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-      "vendor_product": "Six Apart — Movable Type",
-      "date_added": "2026-12-23",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an..."
-    },
-    {
-      "cve_id": "CVE-2026-144980",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-      "vendor_product": "Six Apart — Movable Type",
-      "date_added": "2026-12-23",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a..."
-    },
-    {
-      "cve_id": "CVE-2026-138442",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-      "vendor_product": "ServiceNow — ServiceNow AI Platform",
-      "date_added": "2026-12-22",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsaf..."
     }
   ]
 }

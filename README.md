@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>13 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-28 (PKT)</code></p>
+<p align="center"><code>13 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-29 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -134,13 +134,13 @@
 
 | CVE ID | Status | Vendor / Product | Date Added | Summary |
 |---|---|---|---|---|
+| [**CVE-2026-152654**](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | EXPLOITED | SonicWall — SMA1000 Appliances | `2026-12-28` | SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in th... |
+| [**CVE-2026-139968**](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | EXPLOITED | Six Apart — Movable Type | `2026-12-28` | Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated... |
+| [**CVE-2026-155261**](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | EXPLOITED | Rocket Software — Rocket Terminal Emulator | `2026-12-28` | Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for c... |
 | [**CVE-2026-156442**](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) | EXPLOITED | Quantum — CatDV | `2026-12-23` | Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vu... |
 | [**CVE-2026-156441**](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) | EXPLOITED | Quantum — CatDV | `2026-12-23` | Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows... |
-| [**CVE-2026-125615**](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | EXPLOITED | Six Apart — Movable Type | `2026-12-23` | Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an... |
-| [**CVE-2026-144980**](https://nvd.nist.gov/vuln/detail/CVE-2026-144980) | EXPLOITED | Six Apart — Movable Type | `2026-12-23` | Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a... |
-| [**CVE-2026-138442**](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | EXPLOITED | ServiceNow — ServiceNow AI Platform | `2026-12-22` | ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsaf... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1867 Tracked KEVs</code> · <code>Synced 2026-12-28 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1870 Tracked KEVs</code> · <code>Synced 2026-12-29 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-28` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
-| `2026-12-28` | **The Hacker News** | [**Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups**](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html) |
-| `2026-12-28` | **The Hacker News** | [**Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved**](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html) |
-| `2026-12-28` | **The Hacker News** | [**Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled**](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html) |
-| `2026-12-28` | **The Hacker News** | [**Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public**](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html) |
-| `2026-12-28` | **The Hacker News** | [**Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks**](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html) |
+| `2026-12-29` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-28` | **The Hacker News** | [**⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More**](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html) |
+| `2026-12-28` | **The Hacker News** | [**React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget**](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html) |
+| `2026-12-28` | **The Hacker News** | [**Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation**](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html) |
+| `2026-12-28` | **The Hacker News** | [**CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo**](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html) |
+| `2026-12-28` | **The Hacker News** | [**Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic**](https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-28 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-29 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
