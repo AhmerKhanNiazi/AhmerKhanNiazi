@@ -13,39 +13,39 @@
       "summary": "Cybersecurity news briefing."
     },
     {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-28",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been dig..."
+      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+      "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "source": "Dark Reading",
+      "published_pkt": "2026-12-29",
+      "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum tr..."
     },
     {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
       "source": "The Hacker News",
-      "published_pkt": "2026-12-28",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor ha..."
+      "published_pkt": "2026-12-29",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's..."
     },
     {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
       "source": "The Hacker News",
-      "published_pkt": "2026-12-28",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of..."
+      "published_pkt": "2026-12-29",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if success..."
     },
     {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "source": "The Hacker News",
-      "published_pkt": "2026-12-28",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that emplo..."
+      "published_pkt": "2026-12-29",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offens..."
     },
     {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
       "source": "The Hacker News",
-      "published_pkt": "2026-12-28",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI)..."
+      "published_pkt": "2026-12-29",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting..."
     }
   ]
 }

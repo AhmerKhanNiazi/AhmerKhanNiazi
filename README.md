@@ -116,12 +116,12 @@
 <!-- RECENT_ACTIVITY_START -->
 | Date (PKT) | Activity | Repository |
 |---|---|---|
+| `2026-12-29` | **Push** · Pushed 1 commit to `main` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
+| `2026-12-29` | **Release** · Published release `v2.8.0` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
 | `2026-12-27` | **Push** · Pushed 1 commit to `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 | `2026-12-26` | **Push** · Pushed 3 commits | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
 | `2026-12-26` | **Push** · Pushed 1 commit to `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 | `2026-12-26` | **Push** · Pushed 1 commit to `main` | [**ESP32-Extender**](https://github.com/AhmerKhanNiazi/ESP32-Extender) |
-| `2026-12-27` | **Release** · Published release `v4.10.8` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
-| `2026-12-26` | **Push** · Pushed 1 commit to `main` | [**SecureVault-LAN-Releases**](https://github.com/AhmerKhanNiazi/SecureVault-LAN-Releases) |
 <!-- RECENT_ACTIVITY_END -->
 
 </details>
@@ -152,11 +152,11 @@
 | Date (PKT) | Source | Headline |
 |---|---|---|
 | `2026-12-29` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
-| `2026-12-28` | **The Hacker News** | [**⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More**](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html) |
-| `2026-12-28` | **The Hacker News** | [**React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget**](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html) |
-| `2026-12-28` | **The Hacker News** | [**Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation**](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html) |
-| `2026-12-28` | **The Hacker News** | [**CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo**](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html) |
-| `2026-12-28` | **The Hacker News** | [**Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic**](https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html) |
+| `2026-12-29` | **Dark Reading** | [**Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention**](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention) |
+| `2026-12-29` | **The Hacker News** | [**New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules**](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html) |
+| `2026-12-29` | **The Hacker News** | [**Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code**](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html) |
+| `2026-12-29` | **The Hacker News** | [**A Defensive Framework to Mitigate Agentic Attacks**](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html) |
+| `2026-12-29` | **The Hacker News** | [**CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws**](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-29 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
