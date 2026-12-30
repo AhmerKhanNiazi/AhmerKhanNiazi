@@ -13,6 +13,27 @@
       "summary": "Cybersecurity news briefing."
     },
     {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-30",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a..."
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-30",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control..."
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-30",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affectin..."
+    },
+    {
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
       "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
       "source": "The Hacker News",
@@ -25,27 +46,6 @@
       "source": "Dark Reading",
       "published_pkt": "2026-12-30",
       "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku expla..."
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-29",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach..."
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-29",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop..."
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-29",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix..."
     }
   ]
 }

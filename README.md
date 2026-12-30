@@ -152,11 +152,11 @@
 | Date (PKT) | Source | Headline |
 |---|---|---|
 | `2026-12-30` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-30` | **The Hacker News** | [**New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions**](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) |
+| `2026-12-30` | **The Hacker News** | [**Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos**](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html) |
+| `2026-12-30` | **The Hacker News** | [**CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach**](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html) |
 | `2026-12-30` | **The Hacker News** | [**Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials**](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html) |
 | `2026-12-30` | **Dark Reading** | [**Why One-Size-Fits-All AI Governance Fails in APAC**](https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac) |
-| `2026-12-29` | **The Hacker News** | [**Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack**](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) |
-| `2026-12-29` | **The Hacker News** | [**Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code**](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) |
-| `2026-12-29` | **The Hacker News** | [**QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough**](https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-30 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
