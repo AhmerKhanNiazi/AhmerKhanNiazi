@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-30",
+  "generated_date": "2026-12-31",
   "sources": [
     "The Hacker News",
     "Dark Reading"
@@ -9,8 +9,29 @@
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
-      "published_pkt": "2026-12-30",
+      "published_pkt": "2026-12-31",
       "summary": "Cybersecurity news briefing."
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-30",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentica..."
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-30",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could..."
+    },
+    {
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "source": "Dark Reading",
+      "published_pkt": "2026-12-30",
+      "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targ..."
     },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -25,27 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2026-12-30",
       "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control..."
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-30",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affectin..."
-    },
-    {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-30",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credent..."
-    },
-    {
-      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
-      "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
-      "source": "Dark Reading",
-      "published_pkt": "2026-12-30",
-      "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku expla..."
     }
   ]
 }

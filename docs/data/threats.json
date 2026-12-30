@@ -1,52 +1,52 @@
 {
-  "generated_date": "2026-12-30",
-  "total_kev_count": 1874,
+  "generated_date": "2026-12-31",
+  "total_kev_count": 1882,
   "source": "CISA KEV Catalog",
   "threats": [
     {
-      "cve_id": "CVE-2026-161211",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
-      "vendor_product": "Validator — Nu.Validator",
-      "date_added": "2026-12-29",
+      "cve_id": "CVE-2026-107105",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "vendor_product": "Trellix — Trellix HX Console",
+      "date_added": "2026-12-30",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allo..."
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability...."
     },
     {
-      "cve_id": "CVE-2026-52728",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
-      "vendor_product": "pluginsGLPI — GenericObject",
-      "date_added": "2026-12-29",
+      "cve_id": "CVE-2026-149566",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "vendor_product": "Broadcom — VMware vCenter",
+      "date_added": "2026-12-30",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-t..."
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that a..."
     },
     {
-      "cve_id": "CVE-2020-15175",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
-      "vendor_product": "GLPI Project / Teclib — GLPI",
-      "date_added": "2026-12-29",
+      "cve_id": "CVE-2026-13403",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+      "vendor_product": "Trellix — Trellix HX Console",
+      "date_added": "2026-12-30",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the plugin..."
+      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF gene..."
     },
     {
-      "cve_id": "CVE-2026-149358",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
-      "vendor_product": "CAREL — boss Supervisors",
-      "date_added": "2026-12-29",
+      "cve_id": "CVE-2026-107101",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "vendor_product": "Trellix — Trellix HX Console",
+      "date_added": "2026-12-30",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker w..."
+      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host..."
     },
     {
-      "cve_id": "CVE-2026-152654",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-      "vendor_product": "SonicWall — SMA1000 Appliances",
-      "date_added": "2026-12-28",
+      "cve_id": "CVE-2026-94182",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+      "vendor_product": "PaperCut — PaperCut NG/MF",
+      "date_added": "2026-12-30",
       "ransomware": "Unknown",
       "status": "EXPLOITED",
-      "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in th..."
+      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionali..."
     }
   ]
 }
