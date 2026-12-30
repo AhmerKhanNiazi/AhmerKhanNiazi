@@ -13,6 +13,20 @@
       "summary": "Cybersecurity news briefing."
     },
     {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "published_pkt": "2026-12-30",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credent..."
+    },
+    {
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "source": "Dark Reading",
+      "published_pkt": "2026-12-30",
+      "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku expla..."
+    },
+    {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "source": "The Hacker News",
@@ -32,20 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2026-12-29",
       "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix..."
-    },
-    {
-      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
-      "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
-      "source": "Dark Reading",
-      "published_pkt": "2026-12-29",
-      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents..."
-    },
-    {
-      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
-      "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
-      "source": "Dark Reading",
-      "published_pkt": "2026-12-29",
-      "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum tr..."
     }
   ]
 }
