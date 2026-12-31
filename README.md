@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>13 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2026-12-31 (PKT)</code></p>
+<p align="center"><code>13 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2027-01-01 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -134,13 +134,13 @@
 
 | CVE ID | Status | Vendor / Product | Date Added | Summary |
 |---|---|---|---|---|
+| [**CVE-2026-160777**](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) | EXPLOITED | Halo Service Solutions — HaloPSA | `2026-12-31` | Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vu... |
 | [**CVE-2026-107105**](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) | EXPLOITED | Trellix — Trellix HX Console | `2026-12-30` | Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability.... |
 | [**CVE-2026-149566**](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) | EXPLOITED | Broadcom — VMware vCenter | `2026-12-30` | Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that a... |
 | [**CVE-2026-13403**](https://nvd.nist.gov/vuln/detail/CVE-2026-13403) | EXPLOITED | Trellix — Trellix HX Console | `2026-12-30` | Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF gene... |
 | [**CVE-2026-107101**](https://nvd.nist.gov/vuln/detail/CVE-2026-107101) | EXPLOITED | Trellix — Trellix HX Console | `2026-12-30` | Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host... |
-| [**CVE-2026-94182**](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) | EXPLOITED | PaperCut — PaperCut NG/MF | `2026-12-30` | PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionali... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1882 Tracked KEVs</code> · <code>Synced 2026-12-31 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1883 Tracked KEVs</code> · <code>Synced 2027-01-01 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2026-12-31` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2027-01-01` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-31` | **The Hacker News** | [**ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks**](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html) |
+| `2026-12-31` | **Dark Reading** | [**Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security**](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security) |
+| `2026-12-31` | **Dark Reading** | [**The Good News: Cybersecurity's Bright Spots in 2026**](https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026) |
 | `2026-12-31` | **The Hacker News** | [**GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions**](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html) |
 | `2026-12-31` | **The Hacker News** | [**Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft**](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html) |
-| `2026-12-31` | **The Hacker News** | [**CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut**](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html) |
-| `2026-12-31` | **The Hacker News** | [**Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices**](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html) |
-| `2026-12-31` | **The Hacker News** | [**NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries**](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-31 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2027-01-01 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>

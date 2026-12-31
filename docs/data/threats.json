@@ -1,8 +1,17 @@
 {
-  "generated_date": "2026-12-31",
-  "total_kev_count": 1882,
+  "generated_date": "2027-01-01",
+  "total_kev_count": 1883,
   "source": "CISA KEV Catalog",
   "threats": [
+    {
+      "cve_id": "CVE-2026-160777",
+      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "vendor_product": "Halo Service Solutions — HaloPSA",
+      "date_added": "2026-12-31",
+      "ransomware": "Unknown",
+      "status": "EXPLOITED",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vu..."
+    },
     {
       "cve_id": "CVE-2026-107105",
       "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
@@ -38,15 +47,6 @@
       "ransomware": "Unknown",
       "status": "EXPLOITED",
       "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host..."
-    },
-    {
-      "cve_id": "CVE-2026-94182",
-      "nvd_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
-      "vendor_product": "PaperCut — PaperCut NG/MF",
-      "date_added": "2026-12-30",
-      "ransomware": "Unknown",
-      "status": "EXPLOITED",
-      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionali..."
     }
   ]
 }
