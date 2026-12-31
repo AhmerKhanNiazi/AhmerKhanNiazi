@@ -152,11 +152,11 @@
 | Date (PKT) | Source | Headline |
 |---|---|---|
 | `2026-12-31` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2026-12-31` | **The Hacker News** | [**NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries**](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html) |
+| `2026-12-31` | **The Hacker News** | [**Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts**](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html) |
+| `2026-12-31` | **The Hacker News** | [**AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure**](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html) |
 | `2026-12-30` | **The Hacker News** | [**Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds**](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html) |
 | `2026-12-30` | **The Hacker News** | [**Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls**](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html) |
-| `2026-12-30` | **Dark Reading** | [**Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates**](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation) |
-| `2026-12-30` | **The Hacker News** | [**New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions**](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) |
-| `2026-12-30` | **The Hacker News** | [**Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos**](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2026-12-31 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
