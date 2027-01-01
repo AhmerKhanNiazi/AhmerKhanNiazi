@@ -13,6 +13,13 @@
       "summary": "Cybersecurity news briefing."
     },
     {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "published_pkt": "2027-01-01",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tool..."
+    },
+    {
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "source": "The Hacker News",
@@ -39,13 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2026-12-31",
       "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could hav..."
-    },
-    {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "source": "The Hacker News",
-      "published_pkt": "2026-12-31",
-      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent..."
     }
   ]
 }

@@ -152,11 +152,11 @@
 | Date (PKT) | Source | Headline |
 |---|---|---|
 | `2027-01-01` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2027-01-01` | **The Hacker News** | [**ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories**](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html) |
 | `2026-12-31` | **The Hacker News** | [**ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks**](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html) |
 | `2026-12-31` | **Dark Reading** | [**Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security**](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security) |
 | `2026-12-31` | **Dark Reading** | [**The Good News: Cybersecurity's Bright Spots in 2026**](https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026) |
 | `2026-12-31` | **The Hacker News** | [**GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions**](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html) |
-| `2026-12-31` | **The Hacker News** | [**Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft**](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2027-01-01 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
