@@ -13,39 +13,39 @@
       "summary": "Cybersecurity news briefing."
     },
     {
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "source": "The Hacker News",
       "published_pkt": "2027-01-01",
-      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tool..."
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and h..."
     },
     {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
       "source": "The Hacker News",
-      "published_pkt": "2026-12-31",
-      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a susp..."
+      "published_pkt": "2027-01-01",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"..."
     },
     {
-      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
-      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
-      "source": "Dark Reading",
-      "published_pkt": "2026-12-31",
-      "summary": "Cybersecurity news briefing."
-    },
-    {
-      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
-      "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
-      "source": "Dark Reading",
-      "published_pkt": "2026-12-31",
-      "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public securi..."
-    },
-    {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "source": "The Hacker News",
-      "published_pkt": "2026-12-31",
-      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could hav..."
+      "published_pkt": "2027-01-01",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud preven..."
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "published_pkt": "2027-01-01",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including F..."
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "published_pkt": "2027-01-01",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and con..."
     }
   ]
 }
