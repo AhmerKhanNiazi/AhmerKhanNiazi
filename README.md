@@ -96,7 +96,7 @@
   </tr>
 </table>
 
-<p align="center"><code>13 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2027-01-01 (PKT)</code></p>
+<p align="center"><code>13 Public Repos</code> · <code>★ 15 Total Stars</code> · <code>Synced 2027-01-02 (PKT)</code></p>
 <!-- REPO_SHOWCASE_END -->
 
 <div align="center">
@@ -140,7 +140,7 @@
 | [**CVE-2026-13403**](https://nvd.nist.gov/vuln/detail/CVE-2026-13403) | EXPLOITED | Trellix — Trellix HX Console | `2026-12-30` | Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF gene... |
 | [**CVE-2026-107101**](https://nvd.nist.gov/vuln/detail/CVE-2026-107101) | EXPLOITED | Trellix — Trellix HX Console | `2026-12-30` | Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host... |
 
-<p align="center"><code>Official CISA KEV Catalog</code> · <code>1883 Tracked KEVs</code> · <code>Synced 2027-01-01 (PKT)</code></p>
+<p align="center"><code>Official CISA KEV Catalog</code> · <code>1883 Tracked KEVs</code> · <code>Synced 2027-01-02 (PKT)</code></p>
 <!-- THREAT_FEED_END -->
 
 </details>
@@ -151,14 +151,14 @@
 <!-- INFOSEC_NEWS_START -->
 | Date (PKT) | Source | Headline |
 |---|---|---|
-| `2027-01-01` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2027-01-02` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
 | `2027-01-01` | **The Hacker News** | [**AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count**](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) |
 | `2027-01-01` | **The Hacker News** | [**ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates**](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html) |
 | `2027-01-01` | **The Hacker News** | [**Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years**](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) |
 | `2027-01-01` | **The Hacker News** | [**Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets**](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html) |
 | `2027-01-01` | **The Hacker News** | [**Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens**](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html) |
 
-<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2027-01-01 (PKT)</code></p>
+<p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2027-01-02 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->
 
 </details>
