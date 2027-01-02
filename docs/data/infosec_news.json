@@ -13,6 +13,13 @@
       "summary": "Cybersecurity news briefing."
     },
     {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "published_pkt": "2027-01-02",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect tar..."
+    },
+    {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
       "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "source": "The Hacker News",
@@ -39,13 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2027-01-01",
       "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including F..."
-    },
-    {
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "source": "The Hacker News",
-      "published_pkt": "2027-01-01",
-      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and con..."
     }
   ]
 }
