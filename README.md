@@ -152,11 +152,11 @@
 | Date (PKT) | Source | Headline |
 |---|---|---|
 | `2027-01-02` | **Dark Reading** | [**\[VIRTUAL EVENT\] Know Your Attack Surface: Getting Ahead of Cyber Threats**](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats) |
+| `2027-01-02` | **The Hacker News** | [**Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down**](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html) |
+| `2027-01-02` | **The Hacker News** | [**Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses**](https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html) |
+| `2027-01-02` | **The Hacker News** | [**Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software**](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html) |
 | `2027-01-02` | **The Hacker News** | [**New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction**](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html) |
 | `2027-01-01` | **The Hacker News** | [**AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count**](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) |
-| `2027-01-01` | **The Hacker News** | [**ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates**](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html) |
-| `2027-01-01` | **The Hacker News** | [**Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years**](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) |
-| `2027-01-01` | **The Hacker News** | [**Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets**](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html) |
 
 <p align="center"><code>Sources: The Hacker News · Dark Reading</code> · <code>Synced 2027-01-02 (PKT)</code></p>
 <!-- INFOSEC_NEWS_END -->

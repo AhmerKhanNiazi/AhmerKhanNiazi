@@ -13,6 +13,27 @@
       "summary": "Cybersecurity news briefing."
     },
     {
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "source": "The Hacker News",
+      "published_pkt": "2027-01-02",
+      "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning..."
+    },
+    {
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "source": "The Hacker News",
+      "published_pkt": "2027-01-02",
+      "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using cr..."
+    },
+    {
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "source": "The Hacker News",
+      "published_pkt": "2027-01-02",
+      "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after atta..."
+    },
+    {
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
       "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
       "source": "The Hacker News",
@@ -25,27 +46,6 @@
       "source": "The Hacker News",
       "published_pkt": "2027-01-01",
       "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and h..."
-    },
-    {
-      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-      "source": "The Hacker News",
-      "published_pkt": "2027-01-01",
-      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"..."
-    },
-    {
-      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-      "source": "The Hacker News",
-      "published_pkt": "2027-01-01",
-      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud preven..."
-    },
-    {
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "source": "The Hacker News",
-      "published_pkt": "2027-01-01",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including F..."
     }
   ]
 }
